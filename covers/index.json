@@ -363,5 +363,10 @@
     "src": "covers/atmospheric-measurement-techniques.jpg",
     "kind": "cover",
     "credit": "Journal cover · Atmospheric Measurement Techniques"
+  },
+  "chemical society reviews": {
+    "src": "covers/chemical-society-reviews.jpg",
+    "kind": "cover",
+    "credit": "Journal cover · Chemical Society reviews"
   }
 }
