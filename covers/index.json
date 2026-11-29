@@ -368,5 +368,10 @@
     "src": "covers/chemical-society-reviews.jpg",
     "kind": "cover",
     "credit": "Journal cover · Chemical Society reviews"
+  },
+  "journal of optical communications": {
+    "src": "covers/journal-of-optical-communications.jpg",
+    "kind": "cover",
+    "credit": "Journal cover · Journal of Optical Communications"
   }
 }

@@ -1,0 +1,280 @@
+{
+  "id": "2026-11-30",
+  "number": 5,
+  "date": "2026-11-30",
+  "window": [
+    "2026-11-30",
+    "2026-11-30"
+  ],
+  "articles": [
+    {
+      "id": "10-1515-joc-2026-0544-85a201",
+      "date": "2026-11-30",
+      "title": "Design and analysis of a high-contrast, high-transmittance all-optical 2 × 4 decoder for fast optical computing networks",
+      "authors": "Yarrareddy Akash, Dalai Gowri Sankar Rao, Haraprasad Mondal, Mohammad Soroosh, Mohammad Danaie, Sandip Swarnakar",
+      "institutions": [
+        "Ravindra College of Engineering for Women",
+        "Dibrugarh University",
+        "Shahid Chamran University of Ahvaz"
+      ],
+      "journal": "Journal of Optical Communications",
+      "doi": "10.1515/joc-2026-0544",
+      "url": "https://doi.org/10.1515/joc-2026-0544",
+      "oa": false,
+      "license": "",
+      "categories": [
+        "Other Imaging"
+      ],
+      "glyph": "cell",
+      "summary": "In this paper, optical 2 × 4 decoder is realized using two-dimensional (2D) structure with photonic crystals (PhCs). This structure is operated using linear interference phenomena with phase and path length, and their functionality is verified using finite difference time domain (FDTD) process. Photonic bandgap (PBG) of the design was found out using planewave expansion approach. Design realized without need of optical-electrical conversion and consists of silicon crystal rods within dimension of 17 a × 23 a . The proposed structure operates across communication wavelength of 1,550 nm. …",
+      "why": "",
+      "pick": false,
+      "feature": false,
+      "fig": {
+        "src": "covers/journal-of-optical-communications.jpg",
+        "kind": "cover",
+        "credit": "Journal cover · Journal of Optical Communications"
+      },
+      "source": "crossref"
+    },
+    {
+      "id": "10-1002-tox-70216-23f348",
+      "date": "2026-11-28",
+      "title": "Applications of Label-Free Imaging for Tracking Particulate Matter and Environmental Exposures in Inflammatory Airway Disease: A Scoping Review",
+      "authors": "Tullis B, Shipman P, Smith CM, Mucha M, Alt J, Hollon T, Walter NG, Gill AS",
+      "institutions": [
+        "University of Utah",
+        "Burrell College of Osteopathic Medicine",
+        "University of Michigan"
+      ],
+      "journal": "Environmental toxicology",
+      "doi": "10.1002/tox.70216",
+      "url": "https://doi.org/10.1002/tox.70216",
+      "oa": true,
+      "license": "CC BY 4.0",
+      "categories": [
+        "Fluorescence Lifetime & Spectral",
+        "Label-Free Phase & Holographic",
+        "Cell Biology",
+        "Reviews"
+      ],
+      "glyph": "flim",
+      "summary": "Environmental exposures, including particulate matter (PM), are linked to adverse upper and lower airway health outcomes. A challenge in studying relevant disease mechanisms has been a lack of imaging tools that can track particles through airway tissue in real-time, without damaging the structural integrity of airway tissue. Using the Preferred Reporting Items for Systematic Reviews and Meta-Analyses extension for Scoping Reviews guideline, this review summarizes current applications of label-free Raman spectroscopy (RS) and fluorescence lifetime imaging microscopy (FLIM) in human airway research and explores their potential for investigating PM toxicology. …",
+      "why": "",
+      "pick": false,
+      "feature": false,
+      "fig": null,
+      "source": "europepmc"
+    },
+    {
+      "id": "10-1111-exsy-70499-403aa7",
+      "date": "2026-11-28",
+      "title": "Microscopy‐Centred Knowledge‐Enabled and Explainable Artificial Intelligence for Bio‐Image Analysis",
+      "authors": "Wajid Zaman, SeonJoo Park",
+      "institutions": [
+        "Department of Life Sciences Yeungnam University Gyeongsan Republic of Korea"
+      ],
+      "journal": "Expert Systems",
+      "doi": "10.1111/exsy.70499",
+      "url": "https://doi.org/10.1111/exsy.70499",
+      "oa": false,
+      "license": "",
+      "categories": [
+        "AI, Denoising & Restoration",
+        "Oncology & Pathology"
+      ],
+      "glyph": "ai",
+      "summary": "Artificial intelligence (AI) is increasingly used to segment, classify, track and quantify microscopy data, yet reliable analysis depends on more than benchmark accuracy. This critical narrative review examines microscopy‐centred bio‐image analysis as a knowledge‐enabled system linking acquisition, provenance, learned perception, explainable artificial intelligence (XAI), uncertainty and expert review. The evidence search was conducted through 30 September 2026 using structured PubMed searches and targeted checks of primary papers, preprints, benchmark reports, standards and model repositories. …",
+      "why": "",
+      "tier": "notable",
+      "pick": false,
+      "feature": false,
+      "fig": null,
+      "source": "crossref"
+    },
+    {
+      "id": "10-1186-s12886-026-05582-2-f7f874",
+      "date": "2026-11-28",
+      "title": "Microscope-integrated intraoperative optical coherence tomography in retinal detachment surgery: a systematic review with narrative synthesis",
+      "authors": "Qihui Sun, Chang Li, Ying Zhang, Shan He",
+      "institutions": [],
+      "journal": "BMC Ophthalmology",
+      "doi": "10.1186/s12886-026-05582-2",
+      "url": "https://doi.org/10.1186/s12886-026-05582-2",
+      "oa": true,
+      "license": "CC BY-NC-ND 4.0",
+      "categories": [
+        "OCT & OCM",
+        "Ophthalmology"
+      ],
+      "glyph": "oct",
+      "summary": "",
+      "why": "",
+      "pick": false,
+      "feature": false,
+      "fig": null,
+      "source": "crossref"
+    },
+    {
+      "id": "10-1007-s11483-026-10249-y-5db936",
+      "date": "2026-11-27",
+      "title": "Photoacoustic Spectroscopy for Optical Discrimination of Commercially Treated and Untreated Corn Seeds",
+      "authors": "Sindy Janneth Olvera Vazquez, Alfredo Cruz Orea, Sergio Armando Tomás",
+      "institutions": [],
+      "journal": "Food Biophysics",
+      "doi": "10.1007/s11483-026-10249-y",
+      "url": "https://doi.org/10.1007/s11483-026-10249-y",
+      "oa": true,
+      "license": "CC BY 4.0",
+      "categories": [
+        "Photoacoustic & Optoacoustic",
+        "Probes & Contrast Agents"
+      ],
+      "glyph": "pa",
+      "summary": "Commercial corn seeds are frequently coated with insecticide- and fungicide-containing formulations to protect seedlings during early development. This study evaluated photoacoustic spectroscopy (PAS) for optical characterization and discrimination of three untreated corn samples (white, yellow, and blue) and three commercially treated hybrids (CB-28, PW-404, and Teniente). Five independent seeds of each corn type were analyzed ( n = 30). …",
+      "why": "",
+      "pick": false,
+      "feature": false,
+      "fig": {
+        "src": "covers/food-biophysics.jpg",
+        "kind": "cover",
+        "credit": "Journal cover · Food Biophysics"
+      },
+      "source": "crossref"
+    },
+    {
+      "id": "10-1002-advs-78973-38b476",
+      "date": "2026-11-27",
+      "title": "A Seal Whisker‐Inspired Optical Flow Sensor Array for Vortex Source Tracking",
+      "authors": "Bowei Wan, Zhiqiang Ma, Zheng Gong, Xiaochang Yang, Yudong Cao, Xinning Hu, Yonggang Jiang",
+      "institutions": [
+        "School of Mechanical Engineering and Automation Beihang University Beijing China"
+      ],
+      "journal": "Advanced Science",
+      "doi": "10.1002/advs.78973",
+      "url": "https://doi.org/10.1002/advs.78973",
+      "oa": true,
+      "license": "CC BY 4.0",
+      "categories": [
+        "AI, Denoising & Restoration",
+        "Neuroscience"
+      ],
+      "glyph": "ai",
+      "summary": "Flow sensors endow underwater robots with ‘hydrodynamic imaging’ capabilities, facilitating exploration in complex aquatic environments, such as tracking ubiquitous vortex sources. However, existing underwater flow sensors suffer from low resolution and cannot independently extract critical parameters related to vortex sources, severely limiting practical applicability. Here, inspired by harbor seal whiskers, we report a highly sensitive bionic optical flow sensor (BOFS) array for high‐precision vortex source tracking. …",
+      "why": "",
+      "pick": false,
+      "feature": false,
+      "fig": null,
+      "source": "crossref"
+    },
+    {
+      "id": "https-europepmc-org-article-pmc-pmc13815274-ed3815",
+      "date": "2026-11-18",
+      "title": "Multiparametric photoacoustic imaging for detecting and grading of prostatic inflammation in a rat model of chronic prostatitis/chronic pelvic pain syndrome",
+      "authors": "Zhu Y, Li B, Ye J, Li Y, Guan W, Xia H, Ta D, Chen Y",
+      "institutions": [
+        "Xinhua Hospital",
+        "College of Future Information Technology"
+      ],
+      "journal": "Photoacoustics",
+      "doi": null,
+      "url": "https://europepmc.org/article/PMC/PMC13815274",
+      "oa": true,
+      "license": "CC BY-NC",
+      "categories": [
+        "Photoacoustic & Optoacoustic",
+        "Immunology & Inflammation"
+      ],
+      "glyph": "pa",
+      "summary": "",
+      "why": "",
+      "pick": false,
+      "feature": false,
+      "fig": null,
+      "source": "europepmc"
+    },
+    {
+      "id": "https-europepmc-org-article-pmc-pmc13815644-88a2a2",
+      "date": "2026-11-18",
+      "title": "Channel-scalable quadrant-interleaved ring-array photoacoustic tomography enables sound-speed-adaptive whole-body imaging of native and transplanted organs☆",
+      "authors": "Song S, Zhou W, Lin H, Yang B, Liu Y, Xu M, Chen Y, Yi Z, Ke H, Chen H, Jin Q, Zhang Y",
+      "institutions": [
+        "The School of Biomedical Engineering (Suzhou)",
+        "Union Hospital",
+        "Biomedical Basic Research Center (BBRC) of Jiangsu"
+      ],
+      "journal": "Photoacoustics",
+      "doi": null,
+      "url": "https://europepmc.org/article/PMC/PMC13815644",
+      "oa": true,
+      "license": "CC BY-NC-ND",
+      "categories": [
+        "Photoacoustic & Optoacoustic"
+      ],
+      "glyph": "pa",
+      "summary": "",
+      "why": "",
+      "pick": false,
+      "feature": false,
+      "fig": null,
+      "source": "europepmc"
+    },
+    {
+      "id": "https-europepmc-org-article-pmc-pmc13815422-35a846",
+      "date": "2026-11-03",
+      "title": "In vivo intravesical photoacoustic imaging via catheter-based light delivery: A porcine feasibility study with gold nanoconstructs",
+      "authors": "Armanetti P, Di Franco C, Giannini V, Trono C, Locatelli E, Catarinicchia C, Maturi M, Terlizzi D, Nocera I, Paganelli A, Cavallini C, Locatelli I, Venegoni C, Ripoli A, Burchielli S, Baldini F, Franchini M, Jose J, Alfano M, Menichetti L",
+      "institutions": [
+        "CNR – Institute of Clinical Physiology (IFC)",
+        "University of Pisa",
+        "Instituto de Estructura de la Materia (IEM-CSIC)"
+      ],
+      "journal": "Photoacoustics",
+      "doi": null,
+      "url": "https://europepmc.org/article/PMC/PMC13815422",
+      "oa": true,
+      "license": "CC BY-NC-ND",
+      "categories": [
+        "Photoacoustic & Optoacoustic",
+        "Endoscopy & Fiber Imaging"
+      ],
+      "glyph": "pa",
+      "summary": "",
+      "why": "",
+      "pick": false,
+      "feature": false,
+      "fig": null,
+      "source": "europepmc"
+    },
+    {
+      "id": "https-europepmc-org-article-pmc-pmc13816137-440582",
+      "date": "2026-11-01",
+      "title": "Miniaturized IVUS-OCT-OCE catheter for multimodal structural and mechanical characterization of atherosclerotic plaques",
+      "authors": "Song Y, Liu X, Hong J, Wu Z, Wang D, Ma T",
+      "institutions": [
+        "Harbin Institute of Technology",
+        "Shenzhen Institutes of Advanced Technology",
+        "National Innovation Center for Advanced Medical Devices"
+      ],
+      "journal": "Journal of biomedical optics",
+      "doi": null,
+      "url": "https://europepmc.org/article/PMC/PMC13816137",
+      "oa": true,
+      "license": "CC BY",
+      "categories": [
+        "OCT & OCM",
+        "Endoscopy & Fiber Imaging",
+        "Cardiovascular & Hemodynamics"
+      ],
+      "glyph": "oct",
+      "summary": "",
+      "why": "",
+      "pick": false,
+      "feature": false,
+      "fig": null,
+      "source": "europepmc"
+    }
+  ],
+  "removed": [],
+  "updated": "2026-11-30"
+}
