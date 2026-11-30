@@ -373,5 +373,15 @@
     "src": "covers/journal-of-optical-communications.jpg",
     "kind": "cover",
     "credit": "Journal cover · Journal of Optical Communications"
+  },
+  "african journal of applied research": {
+    "src": "covers/african-journal-of-applied-research.jpg",
+    "kind": "cover",
+    "credit": "Journal cover · AFRICAN JOURNAL OF APPLIED RESEARCH"
+  },
+  "indian journal of ophthalmology": {
+    "src": "covers/indian-journal-of-ophthalmology.jpg",
+    "kind": "cover",
+    "credit": "Journal cover · Indian Journal of Ophthalmology"
   }
 }

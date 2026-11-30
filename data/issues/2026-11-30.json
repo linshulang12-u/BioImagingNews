@@ -4,9 +4,248 @@
   "date": "2026-11-30",
   "window": [
     "2026-11-30",
-    "2026-11-30"
+    "2026-12-01"
   ],
   "articles": [
+    {
+      "id": "10-1016-j-rio-2026-101229-0b5ad4",
+      "date": "2027-03-01",
+      "title": "Topologically protected and electrically tunable photonic crystal all-optical diode",
+      "authors": "Ramin Zohrabi, Samad Roshan Entezar, Iman Chaharmahali",
+      "institutions": [],
+      "journal": "Results in Optics",
+      "doi": "10.1016/j.rio.2026.101229",
+      "url": "https://doi.org/10.1016/j.rio.2026.101229",
+      "oa": true,
+      "license": "CC BY 4.0",
+      "categories": [
+        "Other Imaging"
+      ],
+      "glyph": "cell",
+      "summary": "",
+      "why": "",
+      "pick": false,
+      "feature": false,
+      "fig": null,
+      "source": "crossref"
+    },
+    {
+      "id": "10-1016-j-optlastec-2026-117218-98c587",
+      "date": "2027-03-01",
+      "title": "Hybrid modulation-assisted single-pixel imaging with joint constraints",
+      "authors": "Haoyu Zhang, Jie Cao, Chang Zhou, Haifeng Yao, Xinrui Wang, Qun Hao",
+      "institutions": [],
+      "journal": "Optics &amp; Laser Technology",
+      "doi": "10.1016/j.optlastec.2026.117218",
+      "url": "https://doi.org/10.1016/j.optlastec.2026.117218",
+      "oa": false,
+      "license": "",
+      "categories": [
+        "Computational Imaging"
+      ],
+      "glyph": "comp",
+      "summary": "",
+      "why": "",
+      "pick": false,
+      "feature": false,
+      "fig": null,
+      "source": "crossref"
+    },
+    {
+      "id": "10-1061-jccee5-cpeng-8081-7eb152",
+      "date": "2027-03-01",
+      "title": "Human–AI Collaborative Thermal Anomaly Detection: Active Learning Frameworks for Adaptive Infrared Diagnostics",
+      "authors": "Yining Wen, Kaiwen Chen, Tarek Rakha, Jiannan Cai",
+      "institutions": [
+        "Georgia Institute of Technology"
+      ],
+      "journal": "Journal of Computing in Civil Engineering",
+      "doi": "10.1061/jccee5.cpeng-8081",
+      "url": "https://doi.org/10.1061/jccee5.cpeng-8081",
+      "oa": false,
+      "license": "",
+      "categories": [
+        "Endoscopy & Fiber Imaging",
+        "AI, Denoising & Restoration"
+      ],
+      "glyph": "endo",
+      "summary": "Infrared thermography (IRT) is a popular tool for diagnosing thermal anomalies in building envelopes, but its practical application is hindered by inconsistent imaging conditions and ill-defined anomaly boundaries. Training a unified, robust model that can adapt to diverse building scenarios and conditions is particularly challenging, leading to high costs associated with pixel-level annotation. …",
+      "why": "",
+      "pick": false,
+      "feature": false,
+      "fig": null,
+      "source": "crossref"
+    },
+    {
+      "id": "10-1162-imag-a-1502-09ddf2",
+      "date": "2026-12-30",
+      "title": "Dynamic Co-Modulation (DyCoM): A Unified Operator Framework for Dynamic Connectivity in Neuroimaging",
+      "authors": "Sir-Lord Wiafe, Najme Soleimani, Armin Iraji, Tülay Adali, Vince D. Calhoun",
+      "institutions": [
+        "University of Maryland"
+      ],
+      "journal": "Imaging Neuroscience",
+      "doi": "10.1162/imag.a.1502",
+      "url": "https://doi.org/10.1162/imag.a.1502",
+      "oa": true,
+      "license": "CC BY 4.0",
+      "categories": [
+        "Quantitative Analysis & Modeling",
+        "Neuroscience"
+      ],
+      "glyph": "model",
+      "summary": "Dynamic connectivity is central to understanding time-varying interactions between brain regions. Despite decades of methodological development, approaches to measuring dynamic connectivity remain fragmented, leading to inconsistent findings, limited comparability across studies, and difficulty attributing observed effects to computational choices. Here, we introduce dynamic co-modulation (DyCoM), a compact operator-level framework that expresses dynamic connectivity estimators as compositions of a small set of fundamental signal processing operations. …",
+      "why": "",
+      "pick": false,
+      "feature": false,
+      "fig": null,
+      "source": "crossref"
+    },
+    {
+      "id": "10-21037-qims-2026-1014-4e3b88",
+      "date": "2026-12-01",
+      "title": "Three-wavelength dual-modality ultrasound/photoacoustic tomography: StO2 kurtosis for intraoperative diagnosis of anastomotic ischemic necrosis",
+      "authors": "欧梦川, Yanting Ma, Jun Zhang, Bo Yuan, Jie Zhou",
+      "institutions": [],
+      "journal": "Quantitative Imaging in Medicine and Surgery",
+      "doi": "10.21037/qims-2026-1014",
+      "url": "https://doi.org/10.21037/qims-2026-1014",
+      "oa": true,
+      "license": "CC BY-NC-ND",
+      "categories": [
+        "Photoacoustic & Optoacoustic",
+        "Probes & Contrast Agents",
+        "Oncology & Pathology"
+      ],
+      "glyph": "pa",
+      "summary": "Background: Anastomotic ischemia is a major cause of anastomotic leakage (AL) after gastrointestinal surgery, but intraoperative perfusion assessment remains subjective and inaccurate. This study aimed to utilize a three-wavelength ultrasound/photoacoustic tomography (US/PAT) system to assess tissue oxygen saturation (StO 2 ) in small intestinal anastomoses under different perfusion states and to investigate the correlation between its spatial distribution characteristics and tissue hypoxia/injury, thereby validating the accuracy of this technique for the intraoperative diagnosis of anastomotic ischemic necrosis. …",
+      "why": "",
+      "pick": false,
+      "feature": false,
+      "fig": {
+        "src": "covers/quantitative-imaging-in-medicine-and-surgery.jpg",
+        "kind": "cover",
+        "credit": "Journal cover · Quantitative Imaging in Medicine and Surgery"
+      },
+      "source": "openalex"
+    },
+    {
+      "id": "10-3389-fphy-2026-1872373-bfd695",
+      "date": "2026-12-01",
+      "title": "A Ward-balanced Δ–Σ fixed point and the emergence of a light cone and the arrow of time",
+      "authors": "Leif Pettersson",
+      "institutions": [],
+      "journal": "Frontiers in Physics",
+      "doi": "10.3389/fphy.2026.1872373",
+      "url": "https://doi.org/10.3389/fphy.2026.1872373",
+      "oa": true,
+      "license": "CC BY 4.0",
+      "categories": [
+        "Other Imaging"
+      ],
+      "glyph": "cell",
+      "summary": "We present a minimal pre-geometric framework built from two opposing vacuum sectors, Δ (contractive) and Σ (expansive). Ward consistency constrains the renormalization-group flow of their ratio α ≡ Δ/Σ, while structural stability selects the non-trivial infrared-stable fixed point α * = 3/2 within the minimal Ward-balanced framework developed in this work. This value is not introduced phenomenologically but emerges from the combined Ward-constrained renormalization group (RG) structure and structural stability analysis. A concrete microscopic realization compatible with the effective Ward-balanced framework is presented in the Supplementary Information. …",
+      "why": "",
+      "tier": "notable",
+      "pick": false,
+      "feature": false,
+      "fig": null,
+      "source": "crossref"
+    },
+    {
+      "id": "10-4244-eij-e-26-00016-04960a",
+      "date": "2026-12-01",
+      "title": "Intracoronary optical coherence tomography-near-infrared autofluorescence imaging reveals new features of coronary atherosclerosis pathobiology",
+      "authors": "Farouc A. Jaffer, Alessandro Maino",
+      "institutions": [],
+      "journal": "EuroIntervention",
+      "doi": "10.4244/eij-e-26-00016",
+      "url": "https://doi.org/10.4244/eij-e-26-00016",
+      "oa": false,
+      "license": "",
+      "categories": [
+        "Confocal & Widefield Fluorescence",
+        "OCT & OCM"
+      ],
+      "glyph": "oct",
+      "summary": "",
+      "why": "",
+      "pick": false,
+      "feature": false,
+      "fig": null,
+      "source": "crossref"
+    },
+    {
+      "id": "10-3928-23258160-20261111-02-a44736",
+      "date": "2026-12-01",
+      "title": "Visualization of Scleral-fixated Intraocular Lens Surface With Triamcinolone Using Intraoperative Optical Coherence Tomography Imaging",
+      "authors": "Fukutaro Mano, Peter Szurman, Shunji Kusaka",
+      "institutions": [
+        "Kindai University Faculty of Medicine"
+      ],
+      "journal": "Ophthalmic Surgery, Lasers and Imaging Retina",
+      "doi": "10.3928/23258160-20261111-02",
+      "url": "https://doi.org/10.3928/23258160-20261111-02",
+      "oa": false,
+      "license": "",
+      "categories": [
+        "OCT & OCM",
+        "Dermatology & Surgery"
+      ],
+      "glyph": "oct",
+      "summary": "",
+      "why": "",
+      "pick": false,
+      "feature": false,
+      "fig": null,
+      "source": "crossref"
+    },
+    {
+      "id": "10-4244-eij-d-26-00249-3d2328",
+      "date": "2026-12-01",
+      "title": "Clinical evaluation of a combined optical coherence tomography and near-infrared autofluorescence imaging catheter",
+      "authors": "Taishi Yonetsu, Tomoyo Sugiyama, Eisuke Usui, Makoto Araki, Masahiro Hoshino, Yoshihisa Kanaji, Masahiro Hada, Tatsuhiro Nagamine, Hiroki Ueno, Kodai Sayama, Mirei Setoguchi, Hikaru Shimosato, Takahiro Watanabe, Tomoyuki Umemoto, Yuji Matsuda, Yosuke Yamakami, Takayuki Niida, Yoshinori Kanno, Mari Ohmori, Hiroshi Yoshikawa et al.",
+      "institutions": [],
+      "journal": "EuroIntervention",
+      "doi": "10.4244/eij-d-26-00249",
+      "url": "https://doi.org/10.4244/eij-d-26-00249",
+      "oa": false,
+      "license": "",
+      "categories": [
+        "Confocal & Widefield Fluorescence",
+        "OCT & OCM",
+        "Clinical Translation"
+      ],
+      "glyph": "oct",
+      "summary": "",
+      "why": "",
+      "pick": false,
+      "feature": false,
+      "fig": null,
+      "source": "crossref"
+    },
+    {
+      "id": "10-1186-s44331-026-00039-1-71d4df",
+      "date": "2026-12-01",
+      "title": "Surface-enhanced Raman scattering (SERS)-based bioimaging strategies and applications",
+      "authors": "Zehra Köse, Zeynep Derin, Gülsen Betül Aktas, Deniz Yilmaz",
+      "institutions": [],
+      "journal": "Bioscience Nanotechnology",
+      "doi": "10.1186/s44331-026-00039-1",
+      "url": "https://doi.org/10.1186/s44331-026-00039-1",
+      "oa": true,
+      "license": "CC BY 4.0",
+      "categories": [
+        "Other Imaging"
+      ],
+      "glyph": "cell",
+      "summary": "",
+      "why": "",
+      "pick": false,
+      "feature": false,
+      "fig": null,
+      "source": "crossref"
+    },
     {
       "id": "10-1515-joc-2026-0544-85a201",
       "date": "2026-11-30",
@@ -35,6 +274,908 @@
         "kind": "cover",
         "credit": "Journal cover · Journal of Optical Communications"
       },
+      "source": "crossref"
+    },
+    {
+      "id": "10-1038-s41566-026-02066-z-26fc89",
+      "date": "2026-11-30",
+      "title": "When a super-resolution microscope becomes a teacher",
+      "authors": "Sang-Hee Shim",
+      "institutions": [],
+      "journal": "Nature Photonics",
+      "doi": "10.1038/s41566-026-02066-z",
+      "url": "https://doi.org/10.1038/s41566-026-02066-z",
+      "oa": false,
+      "license": "",
+      "categories": [
+        "Super-Resolution & Nanoscopy"
+      ],
+      "glyph": "superres",
+      "summary": "",
+      "why": "",
+      "pick": false,
+      "feature": false,
+      "fig": {
+        "src": "covers/nature-photonics.jpg",
+        "kind": "cover",
+        "credit": "Journal cover · Nature Photonics"
+      },
+      "source": "crossref"
+    },
+    {
+      "id": "10-1364-oe-625719-aafd53",
+      "date": "2026-11-30",
+      "title": "High-fidelity Optical Sectioning Structured Illumination Microscopy with Wavelet-based HiLo Reconstruction",
+      "authors": "Kai Wen, Qin Chen, Caixia Wu, Tomasz Kozacki, Peng Gao, Juanjuan Zheng, Sha An, Peng Gao",
+      "institutions": [],
+      "journal": "Optics Express",
+      "doi": "10.1364/oe.625719",
+      "url": "https://doi.org/10.1364/oe.625719",
+      "oa": false,
+      "license": "",
+      "categories": [
+        "Super-Resolution & Nanoscopy"
+      ],
+      "glyph": "superres",
+      "summary": "",
+      "why": "",
+      "pick": false,
+      "feature": false,
+      "fig": null,
+      "source": "crossref"
+    },
+    {
+      "id": "10-1364-ao-620207-64e985",
+      "date": "2026-11-30",
+      "title": "Biophysical and biomechanical characterization of healthy and sickle cell disease red blood cells using lateral shearing digital holographic microscopy",
+      "authors": "Chetna Patel, Jignasha Dangar, Vani chhaniwal, Gyanendra Sheoran, Bahram Javidi, Arun Anand",
+      "institutions": [],
+      "journal": "Applied Optics",
+      "doi": "10.1364/ao.620207",
+      "url": "https://doi.org/10.1364/ao.620207",
+      "oa": false,
+      "license": "",
+      "categories": [
+        "Label-Free Phase & Holographic"
+      ],
+      "glyph": "qpi",
+      "summary": "",
+      "why": "",
+      "pick": false,
+      "feature": false,
+      "fig": null,
+      "source": "crossref"
+    },
+    {
+      "id": "10-1002-pamm-70296-c821f2",
+      "date": "2026-11-30",
+      "title": "An Automated Tensile Bioreactor‐Microscopy Platform Toward Mechanics‐Informed Chondrocyte Morphometry: Development and Feasibility Assessment",
+      "authors": "Hyun Lee, Nikolai Panitschewski, Rutwik Gulakala, Uwe Navrath, Marcus Stoffel",
+      "institutions": [
+        "Institute of General Mechanics RWTH Aachen University Aachen Germany"
+      ],
+      "journal": "Proceedings in Applied Mathematics and Mechanics",
+      "doi": "10.1002/pamm.70296",
+      "url": "https://doi.org/10.1002/pamm.70296",
+      "oa": true,
+      "license": "CC BY 4.0",
+      "categories": [
+        "Quantitative Analysis & Modeling",
+        "Cell Biology"
+      ],
+      "glyph": "model",
+      "summary": "Studying the mechanical regulation of chondrocyte morphology requires experimental platforms that combine controlled substrate deformation with repeated, label‐free cellular observation. Here, we present the development and component‐level feasibility assessment of an automated tensile bioreactor–microscopy platform intended for future time‐resolved mechanobiological experiments. The experimental system incorporates a motorized tensile module, automated stage positioning, and Laplacian‐variance‐based autofocus for repeated in‐incubator imaging. …",
+      "why": "",
+      "pick": false,
+      "feature": false,
+      "fig": null,
+      "source": "crossref"
+    },
+    {
+      "id": "10-1002-micr-70352-ad7b75",
+      "date": "2026-11-30",
+      "title": "Triceps Motor Branch Anatomy for Nerve Transfer: A Cadaveric and Light‐Sheet Microscopy Study",
+      "authors": "Guillermo José Tarnawski‐Español, Jorge Ripoll Lorenzo, Juan Diego Álvarez Román, Pablo Martínez‐Collado, Manuel Llusá‐Pérez, Maria Rosa Morro‐Martí",
+      "institutions": [
+        "Faculty of Medicine and Health Sciences University of Barcelona Barcelona Spain",
+        "Hospital Fraternidad‐Muprespa Habana Madrid Spain",
+        "Department of Bioengineering Carlos III University of Madrid Madrid Spain"
+      ],
+      "journal": "Microsurgery",
+      "doi": "10.1002/micr.70352",
+      "url": "https://doi.org/10.1002/micr.70352",
+      "oa": true,
+      "license": "CC BY 4.0",
+      "categories": [
+        "Light-Sheet & Oblique Plane",
+        "Neuroscience"
+      ],
+      "glyph": "lightsheet",
+      "summary": "Background The anatomy of radial nerve motor branches to the triceps has received interest in the past due to its relevance in upper limb reconstructive procedures. Available literature focuses on morphological differences between branches and the relative advantages they provide for axillary nerve neurotization. Evidence comparing the clinical effectiveness of each branch and the role played by morphological factors in determining outcomes is limited. …",
+      "why": "",
+      "pick": false,
+      "feature": false,
+      "fig": null,
+      "source": "crossref"
+    },
+    {
+      "id": "10-34133-bmef-0352-00f974",
+      "date": "2026-11-30",
+      "title": "Rapid slide-free analysis of colon polyp surface histology with fibre-optic ultraviolet-C microscopy",
+      "authors": "Alexander Yong, Ko Hui Tan, Nazihah Husna, Gaurav Manek, Rachel Rui Yi Sim, Rachel May Ling Loi, Oswald Zhao Jian Lee, Sarah Shuyun Tang, Gwyneth Shook Ting Soon, Dedrick Kok Hong Chan, Kaicheng Liang",
+      "institutions": [
+        "Nanyang Technological University",
+        "School of Chemistry",
+        "Institute of Molecular and Cell Biology"
+      ],
+      "journal": "BME Frontiers",
+      "doi": "10.34133/bmef.0352",
+      "url": "https://doi.org/10.34133/bmef.0352",
+      "oa": false,
+      "license": "",
+      "categories": [
+        "Other Imaging"
+      ],
+      "glyph": "cell",
+      "summary": "",
+      "why": "",
+      "pick": false,
+      "feature": false,
+      "fig": null,
+      "source": "crossref"
+    },
+    {
+      "id": "10-1038-s41377-026-02492-2-88e9e7",
+      "date": "2026-11-30",
+      "title": "Panoramic photoacoustic mapping: seeing the big picture without external trackers",
+      "authors": "Chuqi Yuan, Chi Man Woo, Tianting Zhong, Puxiang Lai",
+      "institutions": [],
+      "journal": "Light: Science &amp; Applications",
+      "doi": "10.1038/s41377-026-02492-2",
+      "url": "https://doi.org/10.1038/s41377-026-02492-2",
+      "oa": true,
+      "license": "CC BY 4.0",
+      "categories": [
+        "Photoacoustic & Optoacoustic",
+        "Label-Free Phase & Holographic",
+        "Probes & Contrast Agents",
+        "Cardiovascular & Hemodynamics"
+      ],
+      "glyph": "pa",
+      "summary": "High-resolution photoacoustic angiography provides label-free, microvascular detail, but its narrow instantaneous field of view had hindered intraoperative use. Xin et al. recently reported a framework that derives probe motion from the vasculature’s own geometry and intensity patterns, enabling real-time, freehand three-dimensional panoramic mapping without external tracking hardware.",
+      "why": "",
+      "pick": false,
+      "feature": false,
+      "fig": null,
+      "source": "crossref"
+    },
+    {
+      "id": "10-3390-photonics13121134-4d305c",
+      "date": "2026-11-30",
+      "title": "Evaluation of IGBT Bonding Wire Profiles with Deep Learning Object Detection-Assisted Optical Coherence Tomography",
+      "authors": "Yue Dong, Mengyu Fu, Dongjie Qian, Guoling Xiao, Weilin Yang",
+      "institutions": [
+        "School of Integrated Circuits",
+        "School of Advanced Manufacturing",
+        "School of Internet of Things Engineering"
+      ],
+      "journal": "Photonics",
+      "doi": "10.3390/photonics13121134",
+      "url": "https://doi.org/10.3390/photonics13121134",
+      "oa": true,
+      "license": "CC BY 4.0",
+      "categories": [
+        "OCT & OCM",
+        "AI, Denoising & Restoration"
+      ],
+      "glyph": "oct",
+      "summary": "Aging tests identify bonding wire failure as the leading cause of power module degradation. Spectral-domain optical coherence tomography (SD-OCT) offers a powerful solution for profiling wire dynamics and deformation, providing high spatial resolution and rapid acquisition. However, a fundamental limitation of SD-OCT is the mirrored artifacts resulting from Hermitian symmetry in the Fourier transform, which reduces the usable axial range by half. In this work, we present a method that employs deep learning-based object detection to autonomously differentiate between true and mirrored wire features in OCT cross-sectional images. …",
+      "why": "",
+      "tier": "notable",
+      "pick": false,
+      "feature": false,
+      "fig": null,
+      "source": "crossref"
+    },
+    {
+      "id": "10-4103-ijo-ijo-2811-25-323686",
+      "date": "2026-11-30",
+      "title": "Macular microvascular stability following pediatric strabismus surgery: Insights from optical coherence tomography angiography",
+      "authors": "Devika Vasudevan, Rajesh Prabu, Jagadeesh K Reddy, Suruthi Nagarajan, Mithun Thulasidas",
+      "institutions": [
+        "Sankara Eye Hospital"
+      ],
+      "journal": "Indian Journal of Ophthalmology",
+      "doi": "10.4103/ijo.ijo_2811_25",
+      "url": "https://doi.org/10.4103/ijo.ijo_2811_25",
+      "oa": true,
+      "license": "CC BY-NC-ND 4.0",
+      "categories": [
+        "OCT & OCM",
+        "Ophthalmology"
+      ],
+      "glyph": "oct",
+      "summary": "",
+      "why": "",
+      "pick": false,
+      "feature": false,
+      "fig": {
+        "src": "covers/indian-journal-of-ophthalmology.jpg",
+        "kind": "cover",
+        "credit": "Journal cover · Indian Journal of Ophthalmology"
+      },
+      "source": "crossref"
+    },
+    {
+      "id": "10-1021-acsanm-6c03885-93f7df",
+      "date": "2026-11-30",
+      "title": "High Nonlinear Optical Response Probed by Spatial Self-Phase Modulation in Mott Insulator Sr2CuO3 Nanoparticles for All-Optical Device Applications",
+      "authors": "Bhaswati Das, Nabamita Chakraborty, Piyali Dey, Souvik Bhattacharjee, Sreya Das, Biswajit Das, Subrata Sarkar, Kalyan Kumar Chattopadhyay",
+      "institutions": [
+        "Jadavpur University"
+      ],
+      "journal": "ACS Applied Nano Materials",
+      "doi": "10.1021/acsanm.6c03885",
+      "url": "https://doi.org/10.1021/acsanm.6c03885",
+      "oa": false,
+      "license": "",
+      "categories": [
+        "Probes & Contrast Agents"
+      ],
+      "glyph": "probe",
+      "summary": "The confined charge carrier motion along the quasi-one-dimensional Cu−O chain axis of Mott insulator Sr2CuO3, originating from the structural anisotropy and the strong electron correlations, provides an ideal platform for light−matter interactions manifesting high nonlinear optical responses that demand adequate exploration necessary for photonic applications. Herein, the nonlinear optical properties of Sr2CuO3 nanoparticles are investigated through the spatial self-phase modulation method based on the optical Kerr effect. …",
+      "why": "",
+      "pick": false,
+      "feature": false,
+      "fig": null,
+      "source": "crossref"
+    },
+    {
+      "id": "10-1002-mop-70903-fe95b6",
+      "date": "2026-11-30",
+      "title": "A Novel ANN‐Based Approach for Real‐Time Reconstruction of Dielectric Elliptical Objects' Parameters from Electromagnetic Pulse Scattering",
+      "authors": "Emre İşcan, Vasil Tabatadze, Kamil Karaçuha, Ertuğrul Karaçuha",
+      "institutions": [
+        "Informatics Institute Istanbul Technical University Istanbul Türkiye",
+        "Electrical Engineering Department Istanbul Technical University Istanbul Türkiye"
+      ],
+      "journal": "Microwave and Optical Technology Letters",
+      "doi": "10.1002/mop.70903",
+      "url": "https://doi.org/10.1002/mop.70903",
+      "oa": false,
+      "license": "",
+      "categories": [
+        "AI, Denoising & Restoration",
+        "Neuroscience",
+        "Protocols & Resources"
+      ],
+      "glyph": "ai",
+      "summary": "This study presents a novel artificial neural network (ANN)‐based framework for reconstructing the shape, permittivity, and rotation angle parameters of dielectric elliptical objects. The proposed framework integrates the Method of Auxiliary Sources (MAS) to efficiently solve the direct scattering problem, eliminating field singularities and ensuring highly efficient solution, while Gaussian periodic pulse feedbacks provide inputs for ANN‐based predictions. With 524,288 distinct samples produced by high‐performance computing, the dataset provides reliable training for a multi‐layer ANN architecture that is tuned for accuracy and generalization. …",
+      "why": "",
+      "tier": "notable",
+      "pick": false,
+      "feature": false,
+      "fig": null,
+      "source": "crossref"
+    },
+    {
+      "id": "10-1364-optcon-612517-cb9830",
+      "date": "2026-11-30",
+      "title": "Effective Imaging Depth and Its Measurement Method for Photoacoustic Tomography in Early Breast Cancer Screening",
+      "authors": "Jian Hu, ying chen, lin wang, yanan liu, jie zhan, yang cai, Kai Liu",
+      "institutions": [],
+      "journal": "Optics Continuum",
+      "doi": "10.1364/optcon.612517",
+      "url": "https://doi.org/10.1364/optcon.612517",
+      "oa": false,
+      "license": "",
+      "categories": [
+        "Photoacoustic & Optoacoustic",
+        "Oncology & Pathology"
+      ],
+      "glyph": "pa",
+      "summary": "",
+      "why": "",
+      "pick": false,
+      "feature": false,
+      "fig": null,
+      "source": "crossref"
+    },
+    {
+      "id": "10-3724-pxlife-2026-0016-274f0c",
+      "date": "2026-11-30",
+      "title": "Optical tissue clearing as photonic sample engineering for scalable volumetric bioimaging",
+      "authors": "Lijuan Du, Penghe Ren, Mengjiao Han, Ke Si, Wei Gong",
+      "institutions": [],
+      "journal": "PhotoniX Life",
+      "doi": "10.3724/pxlife.2026-0016",
+      "url": "https://doi.org/10.3724/pxlife.2026-0016",
+      "oa": false,
+      "license": "",
+      "categories": [
+        "Other Imaging"
+      ],
+      "glyph": "cell",
+      "summary": "",
+      "why": "",
+      "tier": "notable",
+      "pick": false,
+      "feature": false,
+      "fig": null,
+      "source": "crossref"
+    },
+    {
+      "id": "10-1103-1wvv-vgjb-3af4ff",
+      "date": "2026-11-30",
+      "title": "Wave optical imaging of an oscillating electric dipole orbiting a black hole",
+      "authors": "Filipe Nazaré, João S. Santos, Vitor Cardoso, José Natário",
+      "institutions": [],
+      "journal": "Physical Review D",
+      "doi": "10.1103/1wvv-vgjb",
+      "url": "https://doi.org/10.1103/1wvv-vgjb",
+      "oa": false,
+      "license": "",
+      "categories": [
+        "Other Imaging"
+      ],
+      "glyph": "cell",
+      "summary": "",
+      "why": "",
+      "pick": false,
+      "feature": false,
+      "fig": null,
+      "source": "crossref"
+    },
+    {
+      "id": "10-1021-acssensors-6c02984-fc34a2",
+      "date": "2026-11-30",
+      "title": "A DEP-Concentrated AuNP-RT-LAMP EIS Platform with MCR-ALS-Based Impedimetric-Optical Fusion and Decomposition for Specific Clinical HCV Diagnosis",
+      "authors": "Ranamay Saha, Sagnik Sarma Choudhury, Priyanka Sharma, Ekta Gupta, Shantanu Bhattacharya",
+      "institutions": [
+        "Indian Institute of Technology Kanpur",
+        "Institute of Liver and Biliary Sciences"
+      ],
+      "journal": "ACS Sensors",
+      "doi": "10.1021/acssensors.6c02984",
+      "url": "https://doi.org/10.1021/acssensors.6c02984",
+      "oa": false,
+      "license": "",
+      "categories": [
+        "Miniaturized & Wearable",
+        "AI, Denoising & Restoration",
+        "Clinical Translation"
+      ],
+      "glyph": "mini",
+      "summary": "Electrochemical biosensing platforms, while instrumentally simple, often lack acceptable clinical performance due to baseline drift, surface contamination, and nonspecific interactions that generate overlapping signals. Here, we develop an integrated on-chip dielectrophoresis (DEP)-enhanced impedimetric platform utilizing gold nanoparticle (AuNP)-labeled primers for loop-mediated isothermal amplification (DEI-LAMP) as an easy-to-use and cost-effective microfluidic device for HCV detection in 60 min achieving a limit of detection of 10 IU/mL at the point of care. …",
+      "why": "",
+      "tier": "notable",
+      "pick": false,
+      "feature": false,
+      "fig": null,
+      "source": "crossref"
+    },
+    {
+      "id": "10-1038-s41467-026-80000-1-6604a3",
+      "date": "2026-11-30",
+      "title": "Author Correction: All-optical temporal integration mediated by subwavelength heat antennas",
+      "authors": "Yi Zhang, Nikolaos Farmakidis, Ioannis Roumpos, Miltiadis Moralis-Pegios, Apostolos Tsakyridis, June Sang Lee, Bowei Dong, Yuhan He, Samarth Aggarwal, Nikos Pleros, Harish Bhaskaran",
+      "institutions": [],
+      "journal": "Nature Communications",
+      "doi": "10.1038/s41467-026-80000-1",
+      "url": "https://doi.org/10.1038/s41467-026-80000-1",
+      "oa": true,
+      "license": "CC BY 4.0",
+      "categories": [
+        "Other Imaging"
+      ],
+      "glyph": "cell",
+      "summary": "",
+      "why": "",
+      "pick": false,
+      "feature": false,
+      "fig": null,
+      "source": "crossref"
+    },
+    {
+      "id": "10-1364-ol-618197-89a508",
+      "date": "2026-11-30",
+      "title": "Simultaneous speckle tweezers and hyperspectral imaging for micro-particle identification",
+      "authors": "Ramin Jamali, Ali Bayat",
+      "institutions": [],
+      "journal": "Optics Letters",
+      "doi": "10.1364/ol.618197",
+      "url": "https://doi.org/10.1364/ol.618197",
+      "oa": false,
+      "license": "",
+      "categories": [
+        "Fluorescence Lifetime & Spectral"
+      ],
+      "glyph": "flim",
+      "summary": "",
+      "why": "",
+      "pick": false,
+      "feature": false,
+      "fig": null,
+      "source": "crossref"
+    },
+    {
+      "id": "10-1186-s11658-026-01064-x-f55c0d",
+      "date": "2026-11-30",
+      "title": "A genetically encoded indirect sensor for in vivo imaging of mitochondrial membrane potential",
+      "authors": "Ji-Yun Jang, Seok-Yong Choi",
+      "institutions": [],
+      "journal": "Cellular &amp; Molecular Biology Letters",
+      "doi": "10.1186/s11658-026-01064-x",
+      "url": "https://doi.org/10.1186/s11658-026-01064-x",
+      "oa": true,
+      "license": "CC BY-NC-ND 4.0",
+      "categories": [
+        "Cell Biology"
+      ],
+      "glyph": "cell",
+      "summary": "",
+      "why": "",
+      "pick": false,
+      "feature": false,
+      "fig": null,
+      "source": "crossref"
+    },
+    {
+      "id": "10-1038-s41598-026-82074-9-1c0cca",
+      "date": "2026-11-30",
+      "title": "Imaging analysis of a trapezoidal divergent GRIN lens with axial gradient variation",
+      "authors": "Hengjie Chen, Xiang Shou, Jason Chang, Hesong Xu, Zuochao Zhou, Fei Tao",
+      "institutions": [],
+      "journal": "Scientific Reports",
+      "doi": "10.1038/s41598-026-82074-9",
+      "url": "https://doi.org/10.1038/s41598-026-82074-9",
+      "oa": true,
+      "license": "CC BY-NC-ND 4.0",
+      "categories": [
+        "Endoscopy & Fiber Imaging"
+      ],
+      "glyph": "endo",
+      "summary": "",
+      "why": "",
+      "pick": false,
+      "feature": false,
+      "fig": null,
+      "source": "crossref"
+    },
+    {
+      "id": "10-1088-2040-8986-aec7e7-5ba099",
+      "date": "2026-11-30",
+      "title": "Full-Field Metasurface Characterization with Polarization Sensitive Coherent Modulation Imaging",
+      "authors": "Xinjie Sun, Miao Yu, Xin Liu, Zixin Cai, Yanghui Li, Xu Liu, Xiang Hao",
+      "institutions": [
+        "Zhejiang University",
+        "The University of Hong Kong",
+        "China Jiliang University"
+      ],
+      "journal": "Journal of Optics",
+      "doi": "10.1088/2040-8986/aec7e7",
+      "url": "https://doi.org/10.1088/2040-8986/aec7e7",
+      "oa": false,
+      "license": "",
+      "categories": [
+        "Other Imaging"
+      ],
+      "glyph": "cell",
+      "summary": "Characterizing the intensity, phase, and polarization of engineered light is fundamental to understanding and applying metasurfaces. However, existing characterization frameworks are hindered by several limitations, most notably their inability to account for the polarization of the field. Here, we report polarization sensitive coherent modulation imaging (PS-CMI), a light-weight but robust, high-resolution platform for the full-field characterization of metasurface-modulated light. By introducing an additional 45° polarization component, this approach eliminates the relative phase offset between the independently reconstructed x- and y-polarized complex amplitude components. …",
+      "why": "",
+      "pick": false,
+      "feature": false,
+      "fig": {
+        "src": "covers/journal-of-optics.jpg",
+        "kind": "cover",
+        "credit": "Journal cover · Journal of Optics"
+      },
+      "source": "crossref"
+    },
+    {
+      "id": "10-1371-journal-pcbi-1013738-fbae18",
+      "date": "2026-11-30",
+      "title": "Microbial cell-adaptive segmentation in quantitative phase imaging",
+      "authors": "Sabrina J. Tuson, Shahla Nemati, Alexander B. Alleman, Christopher J. Marx, Andreas E. Vasdekis",
+      "institutions": [
+        "University of Idaho",
+        "Western Colorado University"
+      ],
+      "journal": "PLOS Computational Biology",
+      "doi": "10.1371/journal.pcbi.1013738",
+      "url": "https://doi.org/10.1371/journal.pcbi.1013738",
+      "oa": true,
+      "license": "CC BY 4.0",
+      "categories": [
+        "Label-Free Phase & Holographic",
+        "AI, Denoising & Restoration",
+        "Cell Biology",
+        "Protocols & Resources"
+      ],
+      "glyph": "qpi",
+      "summary": "Quantitative phase imaging (QPI) enables label-free microscopy with exceptional signal-to-background contrast and provides direct measurements of key biophysical parameters such as cell mass. Despite these advantages, QPI lacks a modular, accurate, and computationally efficient segmentation method, limiting its use in high-throughput single-cell biology. Here, we introduce microbial Cell-Adaptive Segmentation (mCAS), a purpose-built framework for microbial QPI data. mCAS is an object-based, modular pipeline that leverages the robust phase-edge signal to achieve accurate segmentation without Fourier filtering, deconvolution, or deep learning. …",
+      "why": "",
+      "pick": false,
+      "feature": false,
+      "fig": null,
+      "source": "crossref"
+    },
+    {
+      "id": "10-3389-feart-2026-2053863-9be605",
+      "date": "2026-11-30",
+      "title": "Broadband near-surface shear-wave velocity imaging using combined active–passive surface waves and traffic-enhanced stationary-phase noise",
+      "authors": "Chunsong Guo, Leilei Tang, Dong Zou, Qiaomu Qi",
+      "institutions": [
+        "Ltd",
+        "Chengdu University of Technology"
+      ],
+      "journal": "Frontiers in Earth Science",
+      "doi": "10.3389/feart.2026.2053863",
+      "url": "https://doi.org/10.3389/feart.2026.2053863",
+      "oa": true,
+      "license": "CC BY 4.0",
+      "categories": [
+        "Quantitative Analysis & Modeling"
+      ],
+      "glyph": "model",
+      "summary": "Accurate near-surface shear-wave velocity (Vs) imaging is essential for geotechnical characterization and hazard assessment in complex geological settings. Conventional active-source surface-wave surveys are dominated by high-frequency energy and often provide limited resolution below approximately 10–15 m, whereas passive-source surveys can recover lower-frequency dispersion but suffer from unknown source locations and azimuths. We develop a combined active–passive surface-wave workflow that uses a linear seismic array for active multi-shot acquisition and deliberately exploits vehicle traffic along the survey line to enhance ambient-noise energy in the stationary-phase zone. …",
+      "why": "",
+      "tier": "notable",
+      "pick": false,
+      "feature": false,
+      "fig": null,
+      "source": "crossref"
+    },
+    {
+      "id": "10-1097-j-jcrs-0000000000002122-8ed063",
+      "date": "2026-11-30",
+      "title": "Semi-Automated Intraocular Lens Defocus Curve Assessment Using Near-Infrared Retinal Imaging: A Prospective Pilot Observational Study",
+      "authors": "Umit Yasar Guleser, Cem Kesim, Murat Hasanreisoglu, Afsun Sahin",
+      "institutions": [
+        "Istanbul University - Cerrahpaşa",
+        "Koç University",
+        "Koç University Research Center for Translational Medicine"
+      ],
+      "journal": "Journal of Cataract &amp; Refractive Surgery",
+      "doi": "10.1097/j.jcrs.0000000000002122",
+      "url": "https://doi.org/10.1097/j.jcrs.0000000000002122",
+      "oa": false,
+      "license": "",
+      "categories": [
+        "Confocal & Widefield Fluorescence",
+        "Instrumentation & Optical Design",
+        "Ophthalmology"
+      ],
+      "glyph": "confocal",
+      "summary": "Purpose: To develop and evaluate a semi-automated image-based method for assessing defocus-related retinal image quality using near-infrared (NIR) retinal imaging as an objective surrogate for conventional subjective defocus curve assessment. Setting: Single-center academic university hospital. Design: Prospective observational pilot study. Methods: Thirty eyes of 15 patients with bilateral monofocal IOL implantation were evaluated. Subjective defocus curves were obtained by measuring visual acuity (VA) at defocus levels from +1.50 to −3.00 D in 0.50 D increments. NIR retinal images were acquired at simulated defocus levels using a confocal scanning laser ophthalmoscope. …",
+      "why": "",
+      "pick": false,
+      "feature": false,
+      "fig": {
+        "src": "covers/journal-of-cataract-amp-refractive-surgery.jpg",
+        "kind": "cover",
+        "credit": "Journal cover · Journal of Cataract &amp; Refractive Surgery"
+      },
+      "source": "crossref"
+    },
+    {
+      "id": "10-1021-acssensors-6c03970-b2d745",
+      "date": "2026-11-30",
+      "title": "A Nitroreductase-Responsive Dual-Modal Imaging Probe for the Early Detection of Acute Kidney Injury",
+      "authors": "Xingdong Zhao, Zhanpeng Wang, Yichun He, Jian Zhang, Yudun Liu, Zhaoqing Liu, Xiaoxun Liu, Sha Li, Shizhen Chen, Bin Liu, Lei Zhang",
+      "institutions": [
+        "China-Japan Union Hospital of Jilin University",
+        "Wuhan Institute of Physics and Mathematics",
+        "University of Chinese Academy of Sciences"
+      ],
+      "journal": "ACS Sensors",
+      "doi": "10.1021/acssensors.6c03970",
+      "url": "https://doi.org/10.1021/acssensors.6c03970",
+      "oa": false,
+      "license": "",
+      "categories": [
+        "Probes & Contrast Agents",
+        "Clinical Translation"
+      ],
+      "glyph": "probe",
+      "summary": "Acute kidney injury (AKI) involves molecular and cellular alterations that can precede measurable loss of renal function, providing an opportunity for early intervention. However, conventional clinical markers, including serum creatinine (Scr) and blood urea nitrogen (BUN), may remain unchanged during early renal injury. Here, we developed NO2-Cy-Gd, an activatable near-infrared fluorescence/magnetic resonance (NIR FL/MR) probe capable of activation-induced covalent protein anchoring for noninvasive molecular imaging of AKI. …",
+      "why": "",
+      "pick": false,
+      "feature": false,
+      "fig": null,
+      "source": "crossref"
+    },
+    {
+      "id": "10-1063-5-0356306-52a29e",
+      "date": "2026-11-30",
+      "title": "Time-lagged laser speckle contrast imaging for time-resolved flow-speed and flow-pattern quantification in complex flows",
+      "authors": "Xin Jin, Mengdi Ma, Yifan Ge, Ruobing Zhang, Tinghua Gao, Qiuxian Mei, Wei Liu, Weihao Lin, Min Xu",
+      "institutions": [
+        "Institute of Lasers and Biophotonics",
+        "Hangzhou TCM Hospital Affiliated to Zhejiang Chinese Medical University 2",
+        "Hunter College"
+      ],
+      "journal": "Applied Physics Letters",
+      "doi": "10.1063/5.0356306",
+      "url": "https://doi.org/10.1063/5.0356306",
+      "oa": false,
+      "license": "",
+      "categories": [
+        "Diffuse Optics & NIR-II",
+        "Quantitative Analysis & Modeling",
+        "Cardiovascular & Hemodynamics"
+      ],
+      "glyph": "diffuse",
+      "summary": "Laser speckle contrast imaging (LSCI) is widely used for noninvasive, wide-field flow measurement but is fundamentally limited by assumptions about the flow model that are difficult to characterize and can introduce substantial errors. We introduce time-lagged LSCI (TL-LSCI), a correlation-based framework that replaces exposure-dependent coincidence speckle contrast with time-lagged speckle contrast computed from single-exposure image sequences. This formulation directly measures temporal speckle decorrelation and eliminates the need for a predetermined stretching exponent or calibration of temporally uncorrelated detection noise. …",
+      "why": "",
+      "pick": false,
+      "feature": false,
+      "fig": null,
+      "source": "crossref"
+    },
+    {
+      "id": "10-1002-adfm-79974-4eed65",
+      "date": "2026-11-30",
+      "title": "Broadband High‐Efficiency Cascaded Polarization Grating Metasurfaces for LWIR Polarization Imaging",
+      "authors": "Xinye He, Tianhang Li, Qi Zhang, Fei Zhang, Jinjin Jin, Jian Lei, Yuan Ke, Xuefei Niu, Qiong He, Guo Bai, Yinhui Liu, Mingbo Pu, Xiangang Luo",
+      "institutions": [
+        "Sichuan Provincial Engineering Research Center of Digital Materials Chengdu China",
+        "Tianfu Xinglong Lake Laboratory Chengdu China"
+      ],
+      "journal": "Advanced Functional Materials",
+      "doi": "10.1002/adfm.79974",
+      "url": "https://doi.org/10.1002/adfm.79974",
+      "oa": false,
+      "license": "",
+      "categories": [
+        "Quantitative Analysis & Modeling"
+      ],
+      "glyph": "model",
+      "summary": "Long‐wave infrared) meta‐optics offers a compelling route toward ultrathin, lightweight, and highly integrated alternatives to conventional bulk optics. However, the practical deployment of transmissive LWIR meta‐optical devices remains severely constrained by the strong impedance mismatch at interfaces between high‐index dielectric structures and air, which induces substantial Fresnel reflection losses and degrades optical throughput. Here, we report a broadband, high‐efficiency LWIR polarization imaging system based on cascaded polarization grating metasurfaces (PGMSs). …",
+      "why": "",
+      "tier": "notable",
+      "pick": false,
+      "feature": false,
+      "fig": null,
+      "source": "crossref"
+    },
+    {
+      "id": "10-1002-cpz1-70525-d5f87b",
+      "date": "2026-11-30",
+      "title": "A Standardized Workflow for Multimarker Immunohistochemistry and Quantitative Fiber Analysis in Human Peripheral Nerve Tissue",
+      "authors": "Ronja Lohmann, Maria Luque, Annabella Knab, Christof Seifarth, Romed Hörmann, Marko Konschake",
+      "institutions": [
+        "Department of Cardiac Surgery Medical University of Innsbruck Innsbruck Austria"
+      ],
+      "journal": "Current Protocols",
+      "doi": "10.1002/cpz1.70525",
+      "url": "https://doi.org/10.1002/cpz1.70525",
+      "oa": true,
+      "license": "CC BY 4.0",
+      "categories": [
+        "Quantitative Analysis & Modeling",
+        "Neuroscience",
+        "Protocols & Resources"
+      ],
+      "glyph": "model",
+      "summary": "Advanced immunohistochemical approaches allow simultaneous visualization of distinct peripheral nerve fiber populations within human tissue. Such multiplexed staining strategies are essential for accurately characterizing the cellular composition of complex nerve branches and for probing potential interactions between autonomic, sensory, and motor pathways. Comprehensive quantification requires robust protocols capable of resolving multiple fiber types while maintaining specificity and reproducibility. …",
+      "why": "",
+      "pick": false,
+      "feature": false,
+      "fig": null,
+      "source": "crossref"
+    },
+    {
+      "id": "10-17576-jkukm-2026-38-8-11-c210fa",
+      "date": "2026-11-30",
+      "title": "CFD-ECT Modelling of Oil-Water-Sludge Phase Separation in a Palm Oil Clarifier",
+      "authors": "Nur Tantiyani Ali Othman, Rohani Arpa",
+      "institutions": [
+        "Universiti Kebangsaan Malaysia"
+      ],
+      "journal": "Jurnal Kejuruteraan",
+      "doi": "10.17576/jkukm-2026-38(8)-11",
+      "url": "https://doi.org/10.17576/jkukm-2026-38(8)-11",
+      "oa": false,
+      "license": "",
+      "categories": [
+        "Super-Resolution & Nanoscopy",
+        "Miniaturized & Wearable",
+        "Quantitative Analysis & Modeling"
+      ],
+      "glyph": "superres",
+      "summary": "Electrical capacitance tomography (ECT) is a low-cost, non-invasive technique for imaging multiphase flows in industrial processes. However, its application to oil-water-sludge phase separation in palm oil clarification remains limited because industrial clarifiers employ large rectangular geometries, internal heating systems, and temperature-dependent dielectric properties that strongly influence electric field distribution. …",
+      "why": "",
+      "tier": "notable",
+      "pick": false,
+      "feature": false,
+      "fig": null,
+      "source": "crossref"
+    },
+    {
+      "id": "10-1364-ol-618606-f6a69e",
+      "date": "2026-11-30",
+      "title": "Mirror-state-guided polarization state tracing for robust birefringence reconstruction in polarization-sensitive OCT",
+      "authors": "zhuoqun yuan, Zhaodong Lu, Ruikang Wang",
+      "institutions": [],
+      "journal": "Optics Letters",
+      "doi": "10.1364/ol.618606",
+      "url": "https://doi.org/10.1364/ol.618606",
+      "oa": false,
+      "license": "",
+      "categories": [
+        "OCT & OCM"
+      ],
+      "glyph": "oct",
+      "summary": "",
+      "why": "",
+      "pick": false,
+      "feature": false,
+      "fig": null,
+      "source": "crossref"
+    },
+    {
+      "id": "10-1364-ao-616361-28e9b4",
+      "date": "2026-11-30",
+      "title": "Non-invasive blood glucose calibration and calculation method with OCT image features and SVR",
+      "authors": "Zhijie Guo, Ziyan Liu, Yinuo Li, Ting Pan, Ya Su, PENG HAO, Run Zhang, X Yao",
+      "institutions": [],
+      "journal": "Applied Optics",
+      "doi": "10.1364/ao.616361",
+      "url": "https://doi.org/10.1364/ao.616361",
+      "oa": false,
+      "license": "",
+      "categories": [
+        "OCT & OCM"
+      ],
+      "glyph": "oct",
+      "summary": "",
+      "why": "",
+      "pick": false,
+      "feature": false,
+      "fig": null,
+      "source": "crossref"
+    },
+    {
+      "id": "10-1364-boe-622660-10b3c2",
+      "date": "2026-11-30",
+      "title": "Depth-resolved in vivo cutaneous microvascular responses to controlled constant-temperature water immersion assessed by OCT angiography",
+      "authors": "Shengkai Yang, Zhaodong Lu, Xiheng Chen, Kun Chen, Peijun Tang, Lan Gongpu, Yanping Huang, Jia Qin, Lin An, Haixia Qiu, YiDi Liu, Jingjiang Xu",
+      "institutions": [],
+      "journal": "Biomedical Optics Express",
+      "doi": "10.1364/boe.622660",
+      "url": "https://doi.org/10.1364/boe.622660",
+      "oa": false,
+      "license": "",
+      "categories": [
+        "OCT & OCM",
+        "Instrumentation & Optical Design",
+        "Cardiovascular & Hemodynamics"
+      ],
+      "glyph": "oct",
+      "summary": "",
+      "why": "",
+      "pick": false,
+      "feature": false,
+      "fig": null,
+      "source": "crossref"
+    },
+    {
+      "id": "10-1002-jemt-70207-4aed27",
+      "date": "2026-11-29",
+      "title": "Comparative Study of Microscopy Methods to Assess Fish Intestinal Microvilli",
+      "authors": "Butola A, Villegas-Hernández LE, Thiyagarajan DB, Zapotoczny B, Dalmo RA, Ahluwalia BS",
+      "institutions": [
+        "UiT the Arctic University of Norway",
+        "Norwegian College of Fishery Science",
+        "Institute of Nuclear Physics"
+      ],
+      "journal": "Microscopy research and technique",
+      "doi": "10.1002/jemt.70207",
+      "url": "https://doi.org/10.1002/jemt.70207",
+      "oa": false,
+      "license": "",
+      "categories": [
+        "Super-Resolution & Nanoscopy",
+        "Confocal & Widefield Fluorescence",
+        "Quantitative Analysis & Modeling"
+      ],
+      "glyph": "superres",
+      "summary": "The primary function of intestinal microvilli is to increase the surface area of the intestinal lining to maximize nutrient absorption. This is especially important as fish, like other animals, need to efficiently absorb proteins, carbohydrates, lipids, vitamins, and minerals from their digested food to support their growth and energy needs. Despite its importance to fish health, the small size and dense footprint of microvilli hinder its investigation and necessitate the need for advanced microscopy methods for its visualization. …",
+      "why": "",
+      "tier": "notable",
+      "pick": false,
+      "feature": false,
+      "fig": null,
+      "source": "europepmc"
+    },
+    {
+      "id": "10-26437-bh1ept13-54f458",
+      "date": "2026-11-29",
+      "title": "Transformer-Based Image Enhancement and Restoration under Low-Light and Noisy Conditions",
+      "authors": "M. L. Keote, A. Mahalle, J. M. Bhattad, R. S. Keote, B. Y. Masram, S. S. Chiwande, V. Lande, D. B. Bhoyar",
+      "institutions": [
+        "Yeshwantrao Chavan College of Engineering",
+        "Datta Meghe Institute of Management Studies",
+        "Priyadarshini College of Engineering"
+      ],
+      "journal": "AFRICAN JOURNAL OF APPLIED RESEARCH",
+      "doi": "10.26437/bh1ept13",
+      "url": "https://doi.org/10.26437/bh1ept13",
+      "oa": true,
+      "license": "CC BY-NC 4.0",
+      "categories": [
+        "AI, Denoising & Restoration",
+        "Protocols & Resources"
+      ],
+      "glyph": "ai",
+      "summary": "Purpose: This study aims to develop a unified, three-stage transformer-based framework that integrates pre-processing with patch embeddings, feature-aware multi-head self-attention, and global reconstruction for joint illumination correction and noise suppression. Design/Methodology/Approach: This is based on two paired datasets (Low-Light (LOL) and Seeing in the Dark (SID)) which include both added synthetic noise (Gaussian/Poisson) and authentic low-light conditions. Data preparation involves patch size normalisation (to 256x256), brightness randomisation, and degradation-informed linear patch mapping. …",
+      "why": "",
+      "tier": "notable",
+      "pick": false,
+      "feature": false,
+      "fig": {
+        "src": "covers/african-journal-of-applied-research.jpg",
+        "kind": "cover",
+        "credit": "Journal cover · AFRICAN JOURNAL OF APPLIED RESEARCH"
+      },
+      "source": "crossref"
+    },
+    {
+      "id": "10-3390-photonics13121132-cd4716",
+      "date": "2026-11-29",
+      "title": "Influences of Tissue Optical Properties on Diffuse Correlation Tomography Blood Flow Imaging",
+      "authors": "Xiaojuan Zhang, Dalin Cheng, Lu Zhang, Jinwei Fan, Yu Shang",
+      "institutions": [
+        "Lvliang First People’s Hospital",
+        "Taiyuan Institute of Technology",
+        "Taiyuan Normal University"
+      ],
+      "journal": "Photonics",
+      "doi": "10.3390/photonics13121132",
+      "url": "https://doi.org/10.3390/photonics13121132",
+      "oa": true,
+      "license": "CC BY 4.0",
+      "categories": [
+        "Diffuse Optics & NIR-II",
+        "Quantitative Analysis & Modeling",
+        "Oncology & Pathology"
+      ],
+      "glyph": "diffuse",
+      "summary": "Diffuse correlation tomography (DCT) enables tumour assessment by imaging tissue blood flow index (BFI). A key challenge lies in its reliance on accurate tissue optical properties (μ′s and μa), which are essential yet often misestimated in practice. To this end, this study establishes explicit quantitative mathematical models correlating variations in optical properties with imaged BFI, with particular emphasis on how optical property misestimation affects spatial reconstruction and the anomaly-to-background contrast. …",
+      "why": "",
+      "pick": false,
+      "feature": false,
+      "fig": null,
+      "source": "crossref"
+    },
+    {
+      "id": "10-3390-agriculture16232631-821395",
+      "date": "2026-11-29",
+      "title": "CFNet: A Convolutional Fuzzy Network for Nondestructive Vigor Assessment of Naturally Aged Rice Seeds Using Hyperspectral Imaging",
+      "authors": "Shuqi Tang, Yuhao Zhou, Jinpeng Yang, Zequan Chen, Zijun Qin, Haochen Wu, Nan Zhong, Long Qi, Xiao Feng",
+      "institutions": [
+        "College of Engineering",
+        "The University of British Columbia",
+        "School of Intelligent Manufacturing and Equipment"
+      ],
+      "journal": "Agriculture",
+      "doi": "10.3390/agriculture16232631",
+      "url": "https://doi.org/10.3390/agriculture16232631",
+      "oa": true,
+      "license": "CC BY 4.0",
+      "categories": [
+        "Fluorescence Lifetime & Spectral",
+        "Diffuse Optics & NIR-II",
+        "AI, Denoising & Restoration",
+        "Neuroscience"
+      ],
+      "glyph": "flim",
+      "summary": "Accurate, non-destructive assessment of rice seed vigor is challenging because natural aging causes gradual and heterogeneous deterioration. Although hyperspectral imaging offers a means of assessing vigor, overlapping spectral responses between vigor classes complicate their discrimination. To address this ambiguity, this study proposed a Convolutional Fuzzy Network (CFNet) that integrates one-dimensional convolutional feature extraction with fuzzy membership-based representation to model uncertainty near class boundaries. …",
+      "why": "",
+      "pick": false,
+      "feature": false,
+      "fig": null,
       "source": "crossref"
     },
     {
@@ -116,6 +1257,33 @@
       "source": "crossref"
     },
     {
+      "id": "10-64898-2026-11-27-769830-bd5e59",
+      "date": "2026-11-28",
+      "title": "Oxygen-enhanced photoacoustic tomography of cerebral hemodynamics in the aging mouse brain, validated against microvascular and microglial histology",
+      "authors": "Parameswaran R, Thamaraiselvi B, Mandal A, Sardella T, Sinharay S",
+      "institutions": [
+        "Indian Institute of Science Bangalore",
+        "iThera Medical (Germany)"
+      ],
+      "journal": "bioRxiv",
+      "doi": "10.64898/2026.11.27.769830",
+      "url": "https://doi.org/10.64898/2026.11.27.769830",
+      "oa": false,
+      "license": "",
+      "categories": [
+        "Fluorescence Lifetime & Spectral",
+        "Photoacoustic & Optoacoustic",
+        "Neuroscience"
+      ],
+      "glyph": "pa",
+      "summary": "Microvascular rarefaction and impaired cerebral oxygen delivery are hallmark features of the aging brain, linked to age-related cognitive decline and increased stroke susceptibility. Yet noninvasive methods to track them in preclinical models remain limited. We used photoacoustic tomography, which combines label-free molecular contrast from endogenous hemoglobin in its oxygenated and deoxygenated forms with ultrasound-defined spatial resolution, to obtain surrogate markers of brain hemodynamics. …",
+      "why": "",
+      "pick": false,
+      "feature": false,
+      "fig": null,
+      "source": "europepmc"
+    },
+    {
       "id": "10-1007-s11483-026-10249-y-5db936",
       "date": "2026-11-27",
       "title": "Photoacoustic Spectroscopy for Optical Discrimination of Commercially Treated and Untreated Corn Seeds",
@@ -161,6 +1329,88 @@
       ],
       "glyph": "ai",
       "summary": "Flow sensors endow underwater robots with ‘hydrodynamic imaging’ capabilities, facilitating exploration in complex aquatic environments, such as tracking ubiquitous vortex sources. However, existing underwater flow sensors suffer from low resolution and cannot independently extract critical parameters related to vortex sources, severely limiting practical applicability. Here, inspired by harbor seal whiskers, we report a highly sensitive bionic optical flow sensor (BOFS) array for high‐precision vortex source tracking. …",
+      "why": "",
+      "pick": false,
+      "feature": false,
+      "fig": null,
+      "source": "crossref"
+    },
+    {
+      "id": "10-64898-2026-11-25-769092-7a7069",
+      "date": "2026-11-26",
+      "title": "Three-Dimensional Network Topology of Irradiated Cancer Spheroids Revealed by Optical Coherence Tomography",
+      "authors": "Arndt MD, Hansler R, Tirinato L, Seco J, Nahm W, Schepers U, Spadea MF",
+      "institutions": [
+        "Karlsruhe Institute of Technology",
+        "Magna Graecia University",
+        "German Cancer Research Center"
+      ],
+      "journal": "bioRxiv",
+      "doi": "10.64898/2026.11.25.769092",
+      "url": "https://doi.org/10.64898/2026.11.25.769092",
+      "oa": false,
+      "license": "",
+      "categories": [
+        "OCT & OCM",
+        "Label-Free Phase & Holographic",
+        "AI, Denoising & Restoration",
+        "Oncology & Pathology"
+      ],
+      "glyph": "oct",
+      "summary": "Radiation therapy is central to cancer treatment, yet label-free quantification of tumour radiation response in three dimensions (3D) is lacking. Cell-graph topology relates to radiation response in monolayers; here we extend this to 3D tumour spheroids using optical coherence tomography. SAS spheroids were irradiated with 0-12 Gy and imaged at days~8 and 11. High-backscattering subregions from watershed segmentation served as nodes of a proximity graph, yielding eleven network metrics for N=197 spheroids. Ten of eleven metrics differed between doses (Kruskal-Wallis, all p = 0.21). …",
+      "why": "",
+      "pick": false,
+      "feature": false,
+      "fig": null,
+      "source": "europepmc"
+    },
+    {
+      "id": "10-1364-opticaopen-35107576-v1-dbd058",
+      "date": "2026-11-25",
+      "title": "Signal-to-noise ratio scaling in VIPA-based and heterodyne Brillouin microscopy",
+      "authors": "Li Zhang, Noemi D’Abbondanza, Emanuele Pontecorvo, Chiara Bartoli, Fabrizio Gala, Giulia Zanini, giancarlo ruocco, Claudia Testi",
+      "institutions": [
+        "Italian Institute of Technology",
+        "Sapienza University of Rome",
+        "Istituto Nazionale per l'Assicurazione Contro gli Infortuni sul Lavoro"
+      ],
+      "journal": "",
+      "doi": "10.1364/opticaopen.35107576.v1",
+      "url": "https://doi.org/10.1364/opticaopen.35107576.v1",
+      "oa": false,
+      "license": "",
+      "categories": [
+        "Quantitative Analysis & Modeling"
+      ],
+      "glyph": "model",
+      "summary": "Brillouin microscopy (BM) has shown significant potential for non-contact biomechanical characterization; however, the inherently weak spontaneous scattering signal limits imaging throughput and necessitates long exposure times. While conventional virtually imaged phased array (VIPA) spectrometers provide high speed, their limited spectral resolution (>500 MHz) makes it challenging to resolve minute mechanical variations in predominantly water-like biological samples. To overcome these constraints, heterodyne detection has emerged as an attractive single-ended alternative offering sub-natural-linewidth spectral specificity. …",
+      "why": "",
+      "pick": false,
+      "feature": false,
+      "fig": {
+        "src": "covers/journal.jpg",
+        "kind": "cover",
+        "credit": "Journal cover · "
+      },
+      "source": "openalex"
+    },
+    {
+      "id": "10-2196-99002-1595e6",
+      "date": "2026-11-25",
+      "title": "Identity-Centric Blockchain Framework for Medical Imaging Data Governance in Intensive Care Unit Patients With COVID-19–Associated Acute Respiratory Distress Syndrome: Development and Usability Study",
+      "authors": "Elder Bruno Evaristo Correa Sr, João Carlos Amaro Ferreira Sr 2nd, Antonio Jorge Gomes Abelém Sr 3rd",
+      "institutions": [],
+      "journal": "JMIR Formative Research",
+      "doi": "10.2196/99002",
+      "url": "https://doi.org/10.2196/99002",
+      "oa": false,
+      "license": "",
+      "categories": [
+        "Instrumentation & Optical Design",
+        "Clinical Translation"
+      ],
+      "glyph": "instrument",
+      "summary": "Background The management of multimodal health data in intensive care units (ICUs) remains a significant challenge due to system fragmentation, reliance on manual consent processes, and limited mechanisms for patient-controlled data access. Objective This study aimed to propose and validate a patient-centric framework integrating Fast Healthcare Interoperability Resources (FHIR) with blockchain-based BioWallets, a Flutter-based BioWallet application developed by the authors, and an identity-centric governance model. …",
       "why": "",
       "pick": false,
       "feature": false,
@@ -273,8 +1523,202 @@
       "feature": false,
       "fig": null,
       "source": "europepmc"
+    },
+    {
+      "id": "10-18860-icied-v11i1-3985-e256d2",
+      "date": "2026-11-01",
+      "title": "Constructing Indicators of Mathematical Proof Reasoning for the Topic of Sytems of Linear Equations in Two Variables Based on Hanna-Raman Theory",
+      "authors": "Zahrotul Fajriyah, Abdussakir Abdussakir, Elly Susanti",
+      "institutions": [],
+      "journal": "Proceeding of International Conference on Islamic Education (ICIED)",
+      "doi": "10.18860/icied.v11i1.3985",
+      "url": "https://doi.org/10.18860/icied.v11i1.3985",
+      "oa": true,
+      "license": "CC BY-NC-ND 4.0",
+      "categories": [
+        "Probes & Contrast Agents"
+      ],
+      "glyph": "probe",
+      "summary": "This study aims to build a framework of indicators for mathematical proof reasoning grounded in Hanna-Raman theory, applied to the topic of Systems of Linear Equations in Two Variables (SLETV) at the senior high school level. Hanna-Raman theory draws a distinction between proof that proves, which functions to verify the truth of a statement, and proof that explains, which reveals why the statement holds. …",
+      "why": "",
+      "pick": false,
+      "feature": false,
+      "fig": null,
+      "source": "crossref"
+    },
+    {
+      "id": "10-1016-j-microc-2026-120480-efb7e1",
+      "date": "2026-11-01",
+      "title": "Near-infrared fluorescence and photoacoustic tracking of hydrazine in environmental matrices and deep tissues",
+      "authors": "Yao Meng, Chen Wang, Yan Yang, Yifan Wan, Yongquan Hu, Lijuan Hu, Wanxia Gao, Wenqian Xing, Yifan Xiao, Xiji Shu, Jinting Shang",
+      "institutions": [],
+      "journal": "Microchemical Journal",
+      "doi": "10.1016/j.microc.2026.120480",
+      "url": "https://doi.org/10.1016/j.microc.2026.120480",
+      "oa": false,
+      "license": "",
+      "categories": [
+        "Photoacoustic & Optoacoustic",
+        "Adaptive Optics & Deep Tissue"
+      ],
+      "glyph": "pa",
+      "summary": "",
+      "why": "",
+      "pick": false,
+      "feature": false,
+      "fig": null,
+      "source": "crossref"
+    },
+    {
+      "id": "10-1016-j-snb-2026-141333-d43661",
+      "date": "2026-11-01",
+      "title": "A T-type integrating sphere differential Helmholtz photoacoustic sensor for high-sensitivity gas detection",
+      "authors": "Jinghao Yang, Yafei Li, Zhengqiang Yan, Shuo Yang, Chen Huang, Zhuobei Deng, Yanyu Jiang, Yanxiong Guan, Yifan Wang, Xiuxu Fan, Wanling Deng, Junkai Huang, Chuantao Zheng, Tuan Guo",
+      "institutions": [],
+      "journal": "Sensors and Actuators B: Chemical",
+      "doi": "10.1016/j.snb.2026.141333",
+      "url": "https://doi.org/10.1016/j.snb.2026.141333",
+      "oa": false,
+      "license": "",
+      "categories": [
+        "Photoacoustic & Optoacoustic"
+      ],
+      "glyph": "pa",
+      "summary": "",
+      "why": "",
+      "pick": false,
+      "feature": false,
+      "fig": null,
+      "source": "crossref"
+    },
+    {
+      "id": "10-1016-j-aca-2026-346600-72dea5",
+      "date": "2026-11-01",
+      "title": "Cascade-activated fluorescent probe for imaging of inflammatory bowel disease",
+      "authors": "Ruiyao Zhang, Minghui Yu, Wenbin Liu, Xingxing Ren, Jin Li, Zijuan Hai",
+      "institutions": [],
+      "journal": "Analytica Chimica Acta",
+      "doi": "10.1016/j.aca.2026.346600",
+      "url": "https://doi.org/10.1016/j.aca.2026.346600",
+      "oa": false,
+      "license": "",
+      "categories": [
+        "Probes & Contrast Agents",
+        "Immunology & Inflammation"
+      ],
+      "glyph": "probe",
+      "summary": "",
+      "why": "",
+      "pick": false,
+      "feature": false,
+      "fig": null,
+      "source": "crossref"
+    },
+    {
+      "id": "10-1088-1742-6596-3341-1-012124-49a6ae",
+      "date": "2026-10-01",
+      "title": "Dual-comb photoacoustic Brillouin spectroscopy in a gas-filled hollow-core optical fiber",
+      "authors": "Zihang Peng, Hanyu Liao, Haihong Bao, Yingying Wang, Wei Jin",
+      "institutions": [
+        "Department of Electrical and Electronic Engineering and Photonics Research Institute",
+        "The Hong Kong Polytechnic University Shenzhen Research Institute",
+        "Institute of Photonics Technology"
+      ],
+      "journal": "Journal of Physics: Conference Series",
+      "doi": "10.1088/1742-6596/3341/1/012124",
+      "url": "https://doi.org/10.1088/1742-6596/3341/1/012124",
+      "oa": true,
+      "license": "CC BY 4.0",
+      "categories": [
+        "Photoacoustic & Optoacoustic",
+        "Computational Imaging"
+      ],
+      "glyph": "pa",
+      "summary": "We report the demonstration of dual-comb photoacoustic Brillouin spectroscopy, establishing it as a scan-free spectroscopic platform for time-resolved interrogation of dynamic gas–microstructure optomechanical interaction and for gas sensing. Exploiting the resonantly enhanced photoacoustic interaction in an anti-resonant hollow-core fiber sensitive trace-gas detection at parts-per-billion (ppb) level is achieved. We also demonstrate real-time inversion of the internal gas pressure under rapid pressure variations by probing the acoustic resonance with millisecond temporal resolution.",
+      "why": "",
+      "pick": false,
+      "feature": false,
+      "fig": null,
+      "source": "crossref"
+    },
+    {
+      "id": "10-1088-1742-6596-3341-1-012011-2cd562",
+      "date": "2026-10-01",
+      "title": "Ultrabroadband fiber-optic ultrasound sensor for microscale photoacoustic imaging",
+      "authors": "Haohao Mo, Ziyang Ma, Xiaoxuan Zhong, Long Jin",
+      "institutions": [
+        "South China Normal University",
+        "Jinan University",
+        "The Hong Kong Polytechnic University"
+      ],
+      "journal": "Journal of Physics: Conference Series",
+      "doi": "10.1088/1742-6596/3341/1/012011",
+      "url": "https://doi.org/10.1088/1742-6596/3341/1/012011",
+      "oa": true,
+      "license": "CC BY 4.0",
+      "categories": [
+        "Photoacoustic & Optoacoustic"
+      ],
+      "glyph": "pa",
+      "summary": "We demonstrate near-300-MHz fiber-optic ultrasound detection and microscale photoacoustic imaging with ∼6 μm axial resolution, using RF-carrier PDH interrogation that stabilizes resonant readout and converts acoustically induced resonance perturbations into I/Q-demodulated phase signals.",
+      "why": "",
+      "pick": false,
+      "feature": false,
+      "fig": null,
+      "source": "crossref"
+    },
+    {
+      "id": "10-1186-s12348-026-00644-4-adb985",
+      "date": "2026-09-09",
+      "title": "Serial optical coherence tomography angiography reveals progressive retinal reperfusion and structural recovery following immunosuppressive therapy in pediatric bilateral occlusive retinal vasculitis",
+      "authors": "Tsutsumi Y, Tagami M, Higashida T, Kinari G, Hikita N, Honda S",
+      "institutions": [
+        "Osaka Metropolitan University"
+      ],
+      "journal": "Journal of ophthalmic inflammation and infection",
+      "doi": "10.1186/s12348-026-00644-4",
+      "url": "https://doi.org/10.1186/s12348-026-00644-4",
+      "oa": true,
+      "license": "CC BY",
+      "categories": [
+        "OCT & OCM",
+        "AI, Denoising & Restoration",
+        "Oncology & Pathology"
+      ],
+      "glyph": "oct",
+      "summary": "We report a case of bilateral occlusive retinal vasculitis in a previously healthy 6-year-old girl who developed severe visual loss 7 days after streptococcal infection. At presentation, best-corrected visual acuity was 0.125 in the right eye and 0.08 in the left eye. Fundus examination demonstrated extensive bilateral retinal vascular occlusion with retinal edema. Fluorescein angiography revealed widespread posterior pole nonperfusion, while optical coherence tomography angiography (OCTA) demonstrated extensive retinal capillary dropout corresponding to the ischemic areas. …",
+      "why": "",
+      "pick": false,
+      "feature": false,
+      "fig": null,
+      "source": "europepmc"
+    },
+    {
+      "id": "10-70917-ijcisim-2026-5542-5f908d",
+      "date": "2026-09-06",
+      "title": "Boundary-Aware Attention Guided 3D Residual Network for Accurate Cell Segmentation in Volumetric Microscopy Images",
+      "authors": "Steffi J, Merriliance K, Mary Immaculate Sheela Lourdusamy, Serina Hingis",
+      "institutions": [],
+      "journal": "International Journal of Computer Information Systems and Industrial Management Applications",
+      "doi": "10.70917/ijcisim-2026-5542",
+      "url": "https://doi.org/10.70917/ijcisim-2026-5542",
+      "oa": false,
+      "license": "",
+      "categories": [
+        "AI, Denoising & Restoration",
+        "Neuroscience",
+        "Protocols & Resources"
+      ],
+      "glyph": "ai",
+      "summary": "Cell segmentation in volumetric microscopy images is a challenging problem that is crucial for quantitative biomedical analysis, as it is affected by intensity variation, low resolution of cell boundaries, irregular shapes, sparse and densely overlapping cells, and the presence of noise in the images. Standard 3D segmentation networks used for a long time tend to lose some spatial detail in the down sampling process, leading to incomplete small-cell segmentation and separation of neighbouring structures. In this regard, we propose a Boundary-Aware Residual Attention Network for 3D Segmentation (BAR-Net3D), which is an improvement over these drawbacks. …",
+      "why": "",
+      "tier": "notable",
+      "pick": false,
+      "feature": false,
+      "fig": null,
+      "source": "crossref"
     }
   ],
   "removed": [],
-  "updated": "2026-11-30"
+  "updated": "2026-12-01"
 }
