@@ -383,5 +383,15 @@
     "src": "covers/indian-journal-of-ophthalmology.jpg",
     "kind": "cover",
     "credit": "Journal cover · Indian Journal of Ophthalmology"
+  },
+  "nature protocols": {
+    "src": "covers/nature-protocols.jpg",
+    "kind": "cover",
+    "credit": "Journal cover · Nature Protocols"
+  },
+  "plasmonics": {
+    "src": "covers/plasmonics.jpg",
+    "kind": "cover",
+    "credit": "Journal cover · Plasmonics"
   }
 }
