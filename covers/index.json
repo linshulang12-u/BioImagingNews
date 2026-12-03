@@ -393,5 +393,20 @@
     "src": "covers/plasmonics.jpg",
     "kind": "cover",
     "credit": "Journal cover · Plasmonics"
+  },
+  "journal of coatings technology and research": {
+    "src": "covers/journal-of-coatings-technology-and-research.jpg",
+    "kind": "cover",
+    "credit": "Journal cover · Journal of Coatings Technology and Research"
+  },
+  "3 biotech": {
+    "src": "covers/3-biotech.jpg",
+    "kind": "cover",
+    "credit": "Journal cover · 3 Biotech"
+  },
+  "memoria investigaciones en ingeniería": {
+    "src": "covers/memoria-investigaciones-en-ingenier-a.jpg",
+    "kind": "cover",
+    "credit": "Journal cover · Memoria Investigaciones en Ingeniería"
   }
 }
