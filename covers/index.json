@@ -413,5 +413,30 @@
     "src": "covers/flow.jpg",
     "kind": "cover",
     "credit": "Journal cover · Flow"
+  },
+  "analytical methods": {
+    "src": "covers/analytical-methods.jpg",
+    "kind": "cover",
+    "credit": "Journal cover · Analytical Methods"
+  },
+  "eye": {
+    "src": "covers/eye.jpg",
+    "kind": "cover",
+    "credit": "Journal cover · Eye"
+  },
+  "food and bioprocess technology": {
+    "src": "covers/food-and-bioprocess-technology.jpg",
+    "kind": "cover",
+    "credit": "Journal cover · Food and Bioprocess Technology"
+  },
+  "esophagus": {
+    "src": "covers/esophagus.jpg",
+    "kind": "cover",
+    "credit": "Journal cover · Esophagus"
+  },
+  "la matematica": {
+    "src": "covers/la-matematica.jpg",
+    "kind": "cover",
+    "credit": "Journal cover · La Matematica"
   }
 }
