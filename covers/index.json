@@ -408,5 +408,10 @@
     "src": "covers/memoria-investigaciones-en-ingenier-a.jpg",
     "kind": "cover",
     "credit": "Journal cover · Memoria Investigaciones en Ingeniería"
+  },
+  "flow": {
+    "src": "covers/flow.jpg",
+    "kind": "cover",
+    "credit": "Journal cover · Flow"
   }
 }
