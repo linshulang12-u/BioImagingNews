@@ -438,5 +438,15 @@
     "src": "covers/la-matematica.jpg",
     "kind": "cover",
     "credit": "Journal cover · La Matematica"
+  },
+  "computational geosciences": {
+    "src": "covers/computational-geosciences.jpg",
+    "kind": "cover",
+    "credit": "Journal cover · Computational Geosciences"
+  },
+  "journal of military science and technology": {
+    "src": "covers/journal-of-military-science-and-technology.jpg",
+    "kind": "cover",
+    "credit": "Journal cover · Journal of Military Science and Technology"
   }
 }
