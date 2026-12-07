@@ -1,0 +1,379 @@
+{
+  "id": "2026-12-07",
+  "number": 6,
+  "date": "2026-12-07",
+  "window": [
+    "2026-12-07",
+    "2026-12-07"
+  ],
+  "articles": [
+    {
+      "id": "10-1016-j-optlastec-2026-117321-9d0cb4",
+      "date": "2027-04-01",
+      "title": "Physics-constrained Zernike neural pupil regularization for large-defocus Fourier ptychographic microscopy",
+      "authors": "Huan Shi, Jufeng Zhao, Guangmang Cui",
+      "institutions": [],
+      "journal": "Optics &amp; Laser Technology",
+      "doi": "10.1016/j.optlastec.2026.117321",
+      "url": "https://doi.org/10.1016/j.optlastec.2026.117321",
+      "oa": false,
+      "license": "",
+      "categories": [
+        "Computational Imaging",
+        "Neuroscience"
+      ],
+      "glyph": "comp",
+      "summary": "",
+      "why": "",
+      "pick": false,
+      "feature": false,
+      "fig": null,
+      "source": "crossref"
+    },
+    {
+      "id": "10-1364-oe-615425-e0cbbb",
+      "date": "2026-12-06",
+      "title": "A framework for axial displacement in modulation-enhanced single-molecule localisation microscopy",
+      "authors": "Amir Rahmani, Aleks Ponjavic",
+      "institutions": [],
+      "journal": "Optics Express",
+      "doi": "10.1364/oe.615425",
+      "url": "https://doi.org/10.1364/oe.615425",
+      "oa": false,
+      "license": "",
+      "categories": [
+        "Other Imaging"
+      ],
+      "glyph": "cell",
+      "summary": "",
+      "why": "",
+      "pick": false,
+      "feature": false,
+      "fig": null,
+      "source": "crossref"
+    },
+    {
+      "id": "10-1021-acsphotonics-6c02708-0cdffa",
+      "date": "2026-12-06",
+      "title": "Wavelength-Polarization-Multiplexed Metasurface Enabling Dual-Mode Imaging with Suppressed Functional Crosstalk",
+      "authors": "Yang Xiao, Yuning Ye, Hongliang Li, Hao Zhou, Ting Wang, Duk-Yong Choi, Sang-Shin Lee, Fei Ding, Cuifang Kuang, Jisen Wen, Xuechao Yu",
+      "institutions": [
+        "Chinese Academy of Sciences",
+        "Zhejiang University",
+        "Australian National University"
+      ],
+      "journal": "ACS Photonics",
+      "doi": "10.1021/acsphotonics.6c02708",
+      "url": "https://doi.org/10.1021/acsphotonics.6c02708",
+      "oa": false,
+      "license": "",
+      "categories": [
+        "Other Imaging"
+      ],
+      "glyph": "cell",
+      "summary": "In advanced optical imaging applications, there is a growing demand for integrating distinct imaging modes to support the extraction of more diversified image feature information. However, maintaining distinct wavefront responses for the different imaging modes within one device remains challenging. Combining wavelength and polarization provides additional control over these responses, while realizing such control with lens-based refractive optics remains nontrivial, thereby motivating the adoption of metasurfaces. …",
+      "why": "",
+      "pick": false,
+      "feature": false,
+      "fig": null,
+      "source": "crossref"
+    },
+    {
+      "id": "10-1002-aisy-70635-d30df0",
+      "date": "2026-12-06",
+      "title": "Anatomy‐Adaptive Kinematics‐Informed Path Planning for Robot‐Assisted Transcatheter Edge‐to‐Edge Repair",
+      "authors": "Shaolong Tang, Xiu Zhang, Angela Peloso, Emiliano Votta, Peng Qi, Arianna Menciassi, Elena De Momi",
+      "institutions": [
+        "The BioRobotics Institute Scuola Superiore Sant’Anna Pisa Italy"
+      ],
+      "journal": "Advanced Intelligent Systems",
+      "doi": "10.1002/aisy.70635",
+      "url": "https://doi.org/10.1002/aisy.70635",
+      "oa": true,
+      "license": "CC BY 4.0",
+      "categories": [
+        "Endoscopy & Fiber Imaging",
+        "Quantitative Analysis & Modeling",
+        "Clinical Translation"
+      ],
+      "glyph": "endo",
+      "summary": "Transcatheter edge‐to‐edge repair (TEER) requires coordinated manipulation of a steerable sheath and delivery catheter to position a clip within the confined left atrium. Although robotic catheter systems improve manipulation stability, current workflows still rely on manual navigation and repeated pose adjustments for clip alignment. To improve autonomy in robot‐assisted TEER, this study presents an anatomy‐adaptive path‐planning framework for planning kinematically feasible catheter‐tip paths with tip collision avoidance in patient‐specific anatomical environments. …",
+      "why": "",
+      "tier": "notable",
+      "pick": false,
+      "feature": false,
+      "fig": null,
+      "source": "crossref"
+    },
+    {
+      "id": "10-1158-1557-3265-liverca26-a010-6f3423",
+      "date": "2026-12-06",
+      "title": "A010: Multi-Scale Computational Fluid-Dynamics and Agent-Based Framework Optimizes Surgical Resection Margins and Forecasts Adjuvant Immunotherapy Response in Intermediate Hepatocellular Carcinoma",
+      "authors": "Shivi Kumar, Philip Moheno",
+      "institutions": [
+        "University of Pennsylvania CHOP",
+        "University of California Berkeley"
+      ],
+      "journal": "Clinical Cancer Research",
+      "doi": "10.1158/1557-3265.liverca26-a010",
+      "url": "https://doi.org/10.1158/1557-3265.liverca26-a010",
+      "oa": false,
+      "license": "",
+      "categories": [
+        "Quantitative Analysis & Modeling",
+        "Oncology & Pathology"
+      ],
+      "glyph": "model",
+      "summary": "Introduction: Surgical resection for intermediate hepatocellular carcinoma (HCC) is frequently compromised by high early recurrence rates driven by occult microvascular invasion and local immunosuppression. Methods: We constructed a patient-specific computational fluid-dynamics and agent-based framework using pre-operative multiphasic imaging and single-cell RNA sequencing data from 58 intermediate HCC patients undergoing partial hepatectomy followed by adjuvant anti-programmed cell death protein 1 therapy. …",
+      "why": "",
+      "pick": false,
+      "feature": false,
+      "fig": null,
+      "source": "crossref"
+    },
+    {
+      "id": "10-1158-1557-3265-liverca26-a008-a9e861",
+      "date": "2026-12-06",
+      "title": "A008: A Novel Computational Fluid-Dynamics and Machine-Learning Model Predicts Surgical Resection Margins and Immunotherapy Response in Hepatocellular Carcinoma",
+      "authors": "Shivi Kumar, Philip Moheno, David Moza, Beverly Du",
+      "institutions": [
+        "University of Pennsylvania CHOP",
+        "University of California Berkeley"
+      ],
+      "journal": "Clinical Cancer Research",
+      "doi": "10.1158/1557-3265.liverca26-a008",
+      "url": "https://doi.org/10.1158/1557-3265.liverca26-a008",
+      "oa": false,
+      "license": "",
+      "categories": [
+        "Quantitative Analysis & Modeling",
+        "Oncology & Pathology"
+      ],
+      "glyph": "model",
+      "summary": "Introduction: Hepatocellular carcinoma (HCC) management relies heavily on surgical resection, yet recurrence rates remain high due to microvascular invasion and immunosuppressive tumor microenvironments. While immune checkpoint inhibitors show promise, predicting patient benefit post-surgery remains challenging. This study introduces a novel computational framework integrating patient-specific tumor geometry, biomechanical tissue properties, and immune cell infiltration kinetics to optimize surgical margins and simulate post-operative immunotherapy outcomes. …",
+      "why": "",
+      "tier": "notable",
+      "pick": false,
+      "feature": false,
+      "fig": null,
+      "source": "crossref"
+    },
+    {
+      "id": "10-1016-j-ultramic-2026-114486-96c426",
+      "date": "2026-12-01",
+      "title": "Conductivity-Independent Scanning Electrochemical Cell Microscopy via a Self-Referenced Modulation Feedback Strategy",
+      "authors": "Qiangqiang Zheng, Sheng Shi, Wenlin Wu, Zhimin Yuan, Xinglong Zheng, Jian Wang, Jian Zhuang",
+      "institutions": [],
+      "journal": "Ultramicroscopy",
+      "doi": "10.1016/j.ultramic.2026.114486",
+      "url": "https://doi.org/10.1016/j.ultramic.2026.114486",
+      "oa": false,
+      "license": "",
+      "categories": [
+        "Other Imaging"
+      ],
+      "glyph": "cell",
+      "summary": "",
+      "why": "",
+      "pick": false,
+      "feature": false,
+      "fig": null,
+      "source": "crossref"
+    },
+    {
+      "id": "10-1016-j-mimet-2026-107801-8c68e6",
+      "date": "2026-12-01",
+      "title": "AI-assisted fluorescence microscopy for the diagnosis of vaginal dysbiosis and vaginitis: A pilot comparative study",
+      "authors": "Valeria Gaspari, Tommaso Longobardi, Alessia Cantiani, Claudio Foschi, Tiziana Lazzarotto, Simone Ambretti",
+      "institutions": [],
+      "journal": "Journal of Microbiological Methods",
+      "doi": "10.1016/j.mimet.2026.107801",
+      "url": "https://doi.org/10.1016/j.mimet.2026.107801",
+      "oa": true,
+      "license": "CC BY 4.0",
+      "categories": [
+        "Confocal & Widefield Fluorescence",
+        "AI, Denoising & Restoration"
+      ],
+      "glyph": "confocal",
+      "summary": "",
+      "why": "",
+      "pick": false,
+      "feature": false,
+      "fig": null,
+      "source": "crossref"
+    },
+    {
+      "id": "10-1016-j-jneumeth-2026-110967-64a828",
+      "date": "2026-12-01",
+      "title": "Practical optimization of TIRF microscopy to image membrane‑proximal calcium microdomains in sensory neurons",
+      "authors": "Jianbo Zhao, Jingyu Yao, Jingxiao Huo, Qian Song, Huadong Xu, Zhuoyu Zhang, Changhe Wang, Rong Huang",
+      "institutions": [],
+      "journal": "Journal of Neuroscience Methods",
+      "doi": "10.1016/j.jneumeth.2026.110967",
+      "url": "https://doi.org/10.1016/j.jneumeth.2026.110967",
+      "oa": false,
+      "license": "",
+      "categories": [
+        "Neuroscience"
+      ],
+      "glyph": "cell",
+      "summary": "",
+      "why": "",
+      "pick": false,
+      "feature": false,
+      "fig": null,
+      "source": "crossref"
+    },
+    {
+      "id": "10-1016-j-jfutfo-2026-12-015-721754",
+      "date": "2026-12-01",
+      "title": "Dual-path deep learning DCGF-Net with hyperspectral imaging for simultaneous quantification of three saponins in Panax notoginseng toward intelligent quality monitoring in functional food materials",
+      "authors": "Jin Yang, Jinyang Xu, Zixin Tang, Qiang Li, Ruibin Bai, Liang Xu, Ying Liu, Xinyue Kang, Wensong Sun, Jian Yang, Youyou Wang",
+      "institutions": [],
+      "journal": "Journal of Future Foods",
+      "doi": "10.1016/j.jfutfo.2026.12.015",
+      "url": "https://doi.org/10.1016/j.jfutfo.2026.12.015",
+      "oa": true,
+      "license": "CC BY-NC-ND 4.0",
+      "categories": [
+        "Fluorescence Lifetime & Spectral",
+        "AI, Denoising & Restoration"
+      ],
+      "glyph": "flim",
+      "summary": "",
+      "why": "",
+      "pick": false,
+      "feature": false,
+      "fig": null,
+      "source": "crossref"
+    },
+    {
+      "id": "10-1016-j-ijleo-2026-173005-f5dc97",
+      "date": "2026-12-01",
+      "title": "Multiclass Non-Invasive Beauty Cream Contamination Identification Using Hyperspectral Imaging and Machine Learning",
+      "authors": "Muhammad Aqeel, Hafsa Tahir, Muhammad Iqbal",
+      "institutions": [],
+      "journal": "Optik",
+      "doi": "10.1016/j.ijleo.2026.173005",
+      "url": "https://doi.org/10.1016/j.ijleo.2026.173005",
+      "oa": false,
+      "license": "",
+      "categories": [
+        "Fluorescence Lifetime & Spectral",
+        "AI, Denoising & Restoration"
+      ],
+      "glyph": "flim",
+      "summary": "",
+      "why": "",
+      "pick": false,
+      "feature": false,
+      "fig": null,
+      "source": "crossref"
+    },
+    {
+      "id": "10-1016-j-biortech-2026-136424-b9930c",
+      "date": "2026-12-01",
+      "title": "A fluorescence imaging-based method for microalgal biomass quantification in activated sludge–microalgae mixed cultures",
+      "authors": "Ranbin Liu, Shuai Wang, Dingrong Han, Xiaodi Hao",
+      "institutions": [],
+      "journal": "Bioresource Technology",
+      "doi": "10.1016/j.biortech.2026.136424",
+      "url": "https://doi.org/10.1016/j.biortech.2026.136424",
+      "oa": false,
+      "license": "",
+      "categories": [
+        "Confocal & Widefield Fluorescence",
+        "Quantitative Analysis & Modeling"
+      ],
+      "glyph": "confocal",
+      "summary": "",
+      "why": "",
+      "pick": false,
+      "feature": false,
+      "fig": null,
+      "source": "crossref"
+    },
+    {
+      "id": "10-1016-j-sab-2026-107716-d84c7b",
+      "date": "2026-12-01",
+      "title": "Synchrotron-based elemental distribution analysis and ptychographic imaging for the retina of the Brazilian rock frog Thoropa miliaris (Amphibia: Anura: Cycloramphidae)",
+      "authors": "Tayane Tanure, Gustavo Colaço, Katrine Paiva, Samara Oliveira, Thaina Alvarenga, Elcio Ribeiro, André Almeida, Gabriela Sena, Alessandra Gianoncelli, Adriana Ventura, Hélio Silva, Marcos Vinicius Colaço, Regina Cely Barroso",
+      "institutions": [],
+      "journal": "Spectrochimica Acta Part B: Atomic Spectroscopy",
+      "doi": "10.1016/j.sab.2026.107716",
+      "url": "https://doi.org/10.1016/j.sab.2026.107716",
+      "oa": false,
+      "license": "",
+      "categories": [
+        "Computational Imaging",
+        "Ophthalmology"
+      ],
+      "glyph": "comp",
+      "summary": "",
+      "why": "",
+      "pick": false,
+      "feature": false,
+      "fig": null,
+      "source": "crossref"
+    },
+    {
+      "id": "10-21037-jtd-20262-22-9923fd",
+      "date": "2026-11-17",
+      "title": "Making airway imaging interpretable: histopathological correlates of endobronchial optical coherence tomography features in chronic obstructive pulmonary disease",
+      "authors": "Zeng G, Zhong N",
+      "institutions": [
+        "Guangzhou Institute of Respiratory Health"
+      ],
+      "journal": "Journal of thoracic disease",
+      "doi": "10.21037/jtd-20262-22",
+      "url": "https://doi.org/10.21037/jtd-20262-22",
+      "oa": true,
+      "license": "CC BY-NC-ND",
+      "categories": [
+        "OCT & OCM",
+        "Oncology & Pathology"
+      ],
+      "glyph": "oct",
+      "summary": "",
+      "why": "",
+      "pick": false,
+      "feature": false,
+      "fig": {
+        "src": "covers/journal-of-thoracic-disease.jpg",
+        "kind": "cover",
+        "credit": "Journal cover · Journal of thoracic disease"
+      },
+      "source": "europepmc"
+    },
+    {
+      "id": "10-1159-ore-aedag007-3182b6",
+      "date": "2026-10-01",
+      "title": "Incremental Predictive Value of Month-1 OCT and OCT Angiography for Residual Exudative Activity After Anti-VEGF Loading in Treatment-Naive Neovascular Age-Related Macular Degeneration",
+      "authors": "Li R, Yan M, Huang Z, Ye Y, Zhang X, Song Y",
+      "institutions": [
+        "The First School of Clinical Medicine",
+        "General Hospital of Central Theater Command"
+      ],
+      "journal": "Ophthalmic research",
+      "doi": "10.1159/ore/aedag007",
+      "url": "https://doi.org/10.1159/ore/aedag007",
+      "oa": true,
+      "license": "CC BY-NC",
+      "categories": [
+        "OCT & OCM",
+        "Quantitative Analysis & Modeling",
+        "Ophthalmology"
+      ],
+      "glyph": "oct",
+      "summary": "Introduction During the anti-vascular endothelial growth factor (anti-VEGF) loading phase for neovascular age-related macular degeneration (nAMD), the month-1 follow-up visit represents the earliest standardized imaging time point, yet whether month-1 optical coherence tomography (OCT) and OCT angiography (OCTA) improve prediction of short-term anatomical outcome beyond baseline OCT has not been formally tested. This study quantified the incremental predictive value of month-1 imaging using a nested-model framework that mirrors the sequential clinical workflow. …",
+      "why": "",
+      "pick": false,
+      "feature": false,
+      "fig": null,
+      "source": "europepmc"
+    }
+  ],
+  "removed": [],
+  "updated": "2026-12-07"
+}

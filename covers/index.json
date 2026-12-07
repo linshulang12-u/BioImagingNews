@@ -448,5 +448,10 @@
     "src": "covers/journal-of-military-science-and-technology.jpg",
     "kind": "cover",
     "credit": "Journal cover · Journal of Military Science and Technology"
+  },
+  "journal of thoracic disease": {
+    "src": "covers/journal-of-thoracic-disease.jpg",
+    "kind": "cover",
+    "credit": "Journal cover · Journal of thoracic disease"
   }
 }
