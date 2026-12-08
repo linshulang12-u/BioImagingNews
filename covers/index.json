@@ -453,5 +453,20 @@
     "src": "covers/journal-of-thoracic-disease.jpg",
     "kind": "cover",
     "credit": "Journal cover · Journal of thoracic disease"
+  },
+  "international journal of clinical pediatric dentistry": {
+    "src": "covers/international-journal-of-clinical-pediatric-dentistry.jpg",
+    "kind": "cover",
+    "credit": "Journal cover · International Journal of Clinical Pediatric Dentistry"
+  },
+  "nature": {
+    "src": "covers/nature.jpg",
+    "kind": "cover",
+    "credit": "Journal cover · Nature"
+  },
+  "neural computing and applications": {
+    "src": "covers/neural-computing-and-applications.jpg",
+    "kind": "cover",
+    "credit": "Journal cover · Neural Computing and Applications"
   }
 }
