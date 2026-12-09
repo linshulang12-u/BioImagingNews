@@ -468,5 +468,25 @@
     "src": "covers/neural-computing-and-applications.jpg",
     "kind": "cover",
     "credit": "Journal cover · Neural Computing and Applications"
+  },
+  "graefe's archive for clinical and experimental ophthalmology = albrecht von graefes archiv fur klinische und experimentelle ophthalmologie": {
+    "src": "covers/graefe-s-archive-for-clinical-and-experimental-ophthalmology.jpg",
+    "kind": "cover",
+    "credit": "Journal cover · Graefe's archive for clinical and experimental ophthalmology = Albrecht von Graefes Archiv fur klinische und experimentelle Ophthalmologie"
+  },
+  "anatomical science international": {
+    "src": "covers/anatomical-science-international.jpg",
+    "kind": "cover",
+    "credit": "Journal cover · Anatomical Science International"
+  },
+  "graefe's archive for clinical and experimental ophthalmology": {
+    "src": "covers/graefe-s-archive-for-clinical-and-experimental-ophthalmology.jpg",
+    "kind": "cover",
+    "credit": "Journal cover · Graefe's Archive for Clinical and Experimental Ophthalmology"
+  },
+  "journal of computational and cognitive engineering": {
+    "src": "covers/journal-of-computational-and-cognitive-engineering.jpg",
+    "kind": "cover",
+    "credit": "Journal cover · Journal of Computational and Cognitive Engineering"
   }
 }
