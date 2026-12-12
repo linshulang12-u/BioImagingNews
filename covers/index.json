@@ -493,5 +493,20 @@
     "src": "covers/european-journal-of-nuclear-medicine-and-molecular-imaging.jpg",
     "kind": "cover",
     "credit": "Journal cover · European Journal of Nuclear Medicine and Molecular Imaging"
+  },
+  "science china earth sciences": {
+    "src": "covers/science-china-earth-sciences.jpg",
+    "kind": "cover",
+    "credit": "Journal cover · Science China Earth Sciences"
+  },
+  "journal of electronics, electromedical engineering, and medical informatics": {
+    "src": "covers/journal-of-electronics-electromedical-engineering-and-medica.jpg",
+    "kind": "cover",
+    "credit": "Journal cover · Journal of Electronics, Electromedical Engineering, and Medical Informatics"
+  },
+  "chemical communications": {
+    "src": "covers/chemical-communications.jpg",
+    "kind": "cover",
+    "credit": "Journal cover · Chemical Communications"
   }
 }
