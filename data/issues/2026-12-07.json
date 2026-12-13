@@ -4,7 +4,7 @@
   "date": "2026-12-07",
   "window": [
     "2026-12-07",
-    "2026-12-12"
+    "2026-12-13"
   ],
   "articles": [
     {
@@ -282,6 +282,37 @@
       "source": "crossref"
     },
     {
+      "id": "10-1007-978-1-0716-5715-7-1-f7dfb0",
+      "date": "2027-01-01",
+      "title": "Anisotropic Gold Nanoparticles with Nanostar Cores and Polymeric Shells: One-Pot Synthesis, Characterization, and Application for Photoacoustic Imaging",
+      "authors": "Zhang R, Kiessling F, Lammers T, Pallares RM",
+      "institutions": [
+        "Institute for Experimental Molecular Imaging"
+      ],
+      "journal": "Methods in molecular biology (Clifton, N.J.)",
+      "doi": "10.1007/978-1-0716-5715-7_1",
+      "url": "https://doi.org/10.1007/978-1-0716-5715-7_1",
+      "oa": false,
+      "license": "",
+      "categories": [
+        "Photoacoustic & Optoacoustic",
+        "Probes & Contrast Agents",
+        "Clinical Translation"
+      ],
+      "glyph": "pa",
+      "summary": "Anisotropic gold nanoparticles, especially those with star-shaped cores, are highly effective probes for photoacoustic imaging. Nevertheless, their conventional synthesis often involves cytotoxic reagents that limit their biomedical applicability. Here, we present a method for synthesizing gold nanostars using biocompatible Good's buffers, followed by their functionalization with (pre)clinically relevant polymers to improve stability and imaging performance. We detail the physicochemical characterization of the nanoconstructs and their lyophilization to enhance shelf-life and simplify storage. …",
+      "why": "",
+      "tier": "notable",
+      "pick": false,
+      "feature": false,
+      "fig": {
+        "src": "covers/methods-in-molecular-biology-clifton-n-j.jpg",
+        "kind": "cover",
+        "credit": "Journal cover · Methods in molecular biology (Clifton, N.J.)"
+      },
+      "source": "europepmc"
+    },
+    {
       "id": "10-1002-nap2-70405-91a962",
       "date": "2026-12-12",
       "title": "Full‐Stokes Polarization Scanning Confocal Microscopy Enabled by a Meta‐Pinhole",
@@ -357,6 +388,61 @@
       ],
       "glyph": "pa",
       "summary": "Mitochondrial diseases are a diverse group of inherited neuromuscular disorders leading to progressive disability and early mortality. Mitochondrial myopathy is a common feature of mitochondrial disorders, affecting most patients. Assessment of disease progression and treatment efficacy in mitochondrial disease trials has often relied on muscle biopsies, however, these are increasingly considered unfavourable by patients. Imaging biomarkers of disease could reduce the patient burden, enabling non-invasive longitudinal monitoring of molecular information. …",
+      "why": "",
+      "pick": false,
+      "feature": false,
+      "fig": null,
+      "source": "crossref"
+    },
+    {
+      "id": "10-1021-acs-analchem-6c06628-57534c",
+      "date": "2026-12-12",
+      "title": "Fe2+-Activated Theranostic Platforms via Carbamoyl Oxime Cleavage Enable Near-Infrared Imaging and Precision Therapy of Parkinson’s Disease",
+      "authors": "Shunping Zang, Jia Ke, Hanbing Zheng, Benhua Wang, Xiangzhi Song, Qing Liu, Wei Wang",
+      "institutions": [
+        "Central South University",
+        "Affiliated Hospital of Zunyi Medical University",
+        "Eastern Institute of Technology"
+      ],
+      "journal": "Analytical Chemistry",
+      "doi": "10.1021/acs.analchem.6c06628",
+      "url": "https://doi.org/10.1021/acs.analchem.6c06628",
+      "oa": false,
+      "license": "",
+      "categories": [
+        "Probes & Contrast Agents",
+        "Neuroscience"
+      ],
+      "glyph": "probe",
+      "summary": "Parkinson’s disease (PD) is a progressive neurodegenerative disorder that remains incurable, hindered by a lack of tools for concurrent early diagnosis and targeted intervention. Reaction-based molecular systems, which integrate analyte-specific signaling with functional molecule release, offer a transformative approach to this challenge. Here, we report a series of Fe2+-activated theranostic probes utilizing carbamoyl oxime cleavage as a generalizable trigger for simultaneous fluorescence sensing and controlled drug release. To our knowledge, this represents the first description of Fe2+-responsive theranostic prodrugs tailored for PD. …",
+      "why": "",
+      "pick": false,
+      "feature": false,
+      "fig": null,
+      "source": "crossref"
+    },
+    {
+      "id": "10-1117-1-jbo-31-12-126002-78b334",
+      "date": "2026-12-12",
+      "title": "Portable programmable scanning diffuse speckle contrast imaging of blood flow distributions in rat skin flaps",
+      "authors": "Faezeh Akbari, Fatemeh Hamedi, Pegah Safavi, Nasibeh Asadi Isakan, Samaneh Rabienia Haratbar, Peiwen Zhang, Mehrana Mohtasebi, Li Chen, Lesley Wong, Lei Chen, Guoqiang Yu",
+      "institutions": [
+        "University of Kentucky",
+        "Advanced Science & Technology Commercialization Center (ASTeCC)"
+      ],
+      "journal": "Journal of Biomedical Optics",
+      "doi": "10.1117/1.jbo.31.12.126002",
+      "url": "https://doi.org/10.1117/1.jbo.31.12.126002",
+      "oa": true,
+      "license": "CC BY 4.0",
+      "categories": [
+        "Diffuse Optics & NIR-II",
+        "Miniaturized & Wearable",
+        "Probes & Contrast Agents",
+        "Cardiovascular & Hemodynamics"
+      ],
+      "glyph": "diffuse",
+      "summary": "SignificanceAccurate assessment of skin flap blood flow is critical for preventing flap necrosis during reconstructive surgery. Current clinical imaging methods are limited by the need for exogenous contrast agents, shallow imaging depth, and lack of continuous longitudinal monitoring.AimTo develop and validate a portable programmable scanning diffuse speckle contrast imaging (PS-DSCI) system for rapid, dye-free, depth-sensitive imaging of skin flap blood flow and identify an illumination strategy that improves imaging efficiency.ApproachThe portable system incorporated adaptive detection and noise correction (NC) processing. …",
       "why": "",
       "pick": false,
       "feature": false,
@@ -1065,6 +1151,35 @@
       "feature": false,
       "fig": null,
       "source": "crossref"
+    },
+    {
+      "id": "https-europepmc-org-article-pmc-pmc13862211-e529fa",
+      "date": "2026-12-11",
+      "title": "Design of a continuous-wave diffuse optical tomography array for volume quantification of epidural hematomas",
+      "authors": "Li X, Huang Y, Yang Z, Dong M, Ni J, Zhang Y, Zhang Y, Deng G, Liu Y, Yu M, Wang Y",
+      "institutions": [
+        "Anhui Medical University",
+        "Chinese Academy of Sciences",
+        "Systems Engineering Institute"
+      ],
+      "journal": "Journal of biomedical optics",
+      "doi": null,
+      "url": "https://europepmc.org/article/PMC/PMC13862211",
+      "oa": true,
+      "license": "CC BY",
+      "categories": [
+        "Diffuse Optics & NIR-II",
+        "Miniaturized & Wearable",
+        "Probes & Contrast Agents",
+        "Neuroscience"
+      ],
+      "glyph": "diffuse",
+      "summary": "SignificancePortable hematoma detection devices based on near-infrared spectroscopy are important for emergency screening of traumatic brain injury. However, current systems mainly provide qualitative assessment of hematoma presence or absence, limiting their ability to support quantitative evaluation and early clinical decision-making.AimWe aimed to develop and evaluate continuous-wave diffuse optical tomography array configurations for quantitative screening of epidural hematoma volume.ApproachThree diffuse optical tomography arrays were designed and evaluated numerically at different source–detector spacings. …",
+      "why": "",
+      "pick": false,
+      "feature": false,
+      "fig": null,
+      "source": "europepmc"
     },
     {
       "id": "10-1007-s13042-026-03413-w-65600c",
@@ -1810,6 +1925,33 @@
       "glyph": "probe",
       "summary": "Itaconate is an antimicrobial immunometabolite produced by activated macrophages. Although several intracellular pathogens possess systems that degrade itaconate, whether and how Brucella perceives this metabolite during infection remains unclear, and no reporter is currently available to monitor bacterial itaconate sensing directly. In this study, we experimentally validated and genetically characterized a conserved itaconate-responsive locus in Brucella melitensis that comprises the contiguous ict-ich-ccl gene cluster, encoding a predicted itaconate catabolic pathway, and a divergently oriented LysR-family transcriptional regulator gene (lysR). …",
       "why": "",
+      "pick": false,
+      "feature": false,
+      "fig": null,
+      "source": "crossref"
+    },
+    {
+      "id": "10-1021-acs-cgd-6c01362-d3c2ce",
+      "date": "2026-12-10",
+      "title": "Nitrate-Capped kgd Cu(II)-MOF Based CP/Cu-MOF-2/AC Electrode for Supercapacitive Energy Storage Application",
+      "authors": "Manish Kukreja, Musheer Ahmad, Muzaffar Iqbal, Ximena Zarate, Eduardo Schott, Kafeel Ahmad Siddiqui",
+      "institutions": [
+        "National Institute of Technology Raipur",
+        "Aligarh Muslim University",
+        "King Saud University"
+      ],
+      "journal": "Crystal Growth &amp; Design",
+      "doi": "10.1021/acs.cgd.6c01362",
+      "url": "https://doi.org/10.1021/acs.cgd.6c01362",
+      "oa": false,
+      "license": "",
+      "categories": [
+        "Diffuse Optics & NIR-II"
+      ],
+      "glyph": "diffuse",
+      "summary": "Metal−organic frameworks that combine photocatalytic and capacitive charge-storage functions within a single pristine phase remain scarce; most dual-functional systems rely on composites or dopants rather than the intrinsic chemistry of one framework. Here we report a new paddle wheel copper(II)-TCi metal−organic framework, {Cu2(TCi)(H2O)4(NO3)}n(Cu-MOF-2), synthesized via slow evaporation method. Single-crystal X-ray diffraction reveals a two-dimensional, kgd net built from Cu2(O2CR)4 paddle-wheel and six-coordinate Cu(II) nodes. …",
+      "why": "",
+      "tier": "notable",
       "pick": false,
       "feature": false,
       "fig": null,
@@ -4874,6 +5016,34 @@
       "source": "europepmc"
     },
     {
+      "id": "10-3390-diagnostics16234149-31b5d8",
+      "date": "2026-12-06",
+      "title": "Predicting Treatment Response in Exudative Age-Related Macular Degeneration Through OCT Biomarkers",
+      "authors": "Sousa VG, Martins M, Faria BM, Sousa A, Carneiro Â",
+      "institutions": [
+        "Technical University of Porto",
+        "Computer Science Laboratory (Member of LASI) of Porto",
+        "University of Porto"
+      ],
+      "journal": "Diagnostics (Basel, Switzerland)",
+      "doi": "10.3390/diagnostics16234149",
+      "url": "https://doi.org/10.3390/diagnostics16234149",
+      "oa": true,
+      "license": "CC BY",
+      "categories": [
+        "OCT & OCM",
+        "AI, Denoising & Restoration",
+        "Cell Biology"
+      ],
+      "glyph": "oct",
+      "summary": "Background/Objectives : Age-related macular degeneration (AMD) is a significant cause of vision loss, particularly in its exudative form. Anti-vascular endothelial growth factor (anti-VEGF) intravitreal injections have improved outcomes in exudative AMD. Although patient responses vary, the treatment burden is considerable due to frequent injections. This study aimed to identify optical coherence tomography (OCT) biomarkers and clinical factors that predict treatment response in exudative AMD. …",
+      "why": "",
+      "pick": false,
+      "feature": false,
+      "fig": null,
+      "source": "europepmc"
+    },
+    {
       "id": "10-3390-app162312081-cd45b2",
       "date": "2026-12-05",
       "title": "Parallel, Wide-Range, High-Precision, Bilateral Chromatic Differential Confocal Microscopy for 3D Surface Topography Measurement",
@@ -6783,6 +6953,103 @@
       "source": "crossref"
     },
     {
+      "id": "https-europepmc-org-article-pmc-pmc13858404-80bc80",
+      "date": "2026-12-01",
+      "title": "Choroidal and Retinal Changes in Preeclampsia Assessed by Optical-Coherence Tomography and OCT Angiography: A Systematic Review and Meta-Analysis",
+      "authors": "Dan A, Târtea G, Țieranu E, Târtea E, Moroșanu A, Hădăreanu D, Tudorașcu D, Dinu M, Pană R",
+      "institutions": [
+        "Experimental Research Centre for Normal and Pathological Aging"
+      ],
+      "journal": "Diagnostics (Basel, Switzerland)",
+      "doi": null,
+      "url": "https://europepmc.org/article/PMC/PMC13858404",
+      "oa": true,
+      "license": "CC BY",
+      "categories": [
+        "OCT & OCM",
+        "Instrumentation & Optical Design",
+        "Ophthalmology",
+        "Reviews"
+      ],
+      "glyph": "oct",
+      "summary": "Background/Objectives: Optical-coherence tomography (OCT) and OCT angiography (OCTA) give non-invasive access to the choroidal and retinal microcirculation in preeclampsia (PE). We synthesised OCT/OCTA findings in PE and other hypertensive disorders of pregnancy (HDP) versus normotensive pregnancy. Methods: PubMed, Web of Science, and Scopus were searched to 27 October 2026 (PRISMA 2020). Random-effects meta-analyses (REML, Hartung-Knapp-Sidik-Jonkman) pooled mean differences (MD) or Hedges' g; certainty was rated with GRADE. Results: We included 31 reports (28 populations; 1000 women with PE/HDP, 958 normotensive controls). …",
+      "why": "",
+      "pick": false,
+      "feature": false,
+      "fig": null,
+      "source": "europepmc"
+    },
+    {
+      "id": "https-europepmc-org-article-pmc-pmc13860142-7c2ab6",
+      "date": "2026-12-01",
+      "title": "Evaluation of Optic Nerve Head Connective Tissue in Acromegaly Using Enhanced Depth Imaging Optical Coherence Tomography",
+      "authors": "Mühürdaroğlu A, Küçükiba K, Fırat S",
+      "institutions": [
+        "Ankara Training and Research Hospital"
+      ],
+      "journal": "Journal of clinical medicine",
+      "doi": null,
+      "url": "https://europepmc.org/article/PMC/PMC13860142",
+      "oa": true,
+      "license": "CC BY",
+      "categories": [
+        "OCT & OCM",
+        "Instrumentation & Optical Design",
+        "Cell Biology"
+      ],
+      "glyph": "oct",
+      "summary": "Background/Objectives: Excess growth hormone (GH) and insulin-like growth factor-1 (IGF-1) in acromegaly drive connective tissue remodeling, but whether the lamina cribrosa, the load-bearing connective tissue of the optic nerve head, is affected is unknown. We compared lamina cribrosa parameters between patients with acromegaly and healthy controls and examined associations with disease characteristics. Methods: In this prospective case-control study, 23 consecutive patients with acromegaly and 23 healthy volunteers matched for age and sex distribution were evaluated (92 eyes). …",
+      "why": "",
+      "pick": false,
+      "feature": false,
+      "fig": null,
+      "source": "europepmc"
+    },
+    {
+      "id": "10-1016-j-ymeth-2026-12-003-90cd68",
+      "date": "2026-12-01",
+      "title": "Creating three-dimensional dermal-epidermal junction phantoms from optical coherence tomography images",
+      "authors": "Mina Aleemardani, Riya K.K. Chauhan, Robert A. Byers, Stephen J. Matcher, Nicola H. Green, Frederik Claeyssens",
+      "institutions": [],
+      "journal": "Methods",
+      "doi": "10.1016/j.ymeth.2026.12.003",
+      "url": "https://doi.org/10.1016/j.ymeth.2026.12.003",
+      "oa": true,
+      "license": "CC BY 4.0",
+      "categories": [
+        "OCT & OCM"
+      ],
+      "glyph": "oct",
+      "summary": "",
+      "why": "",
+      "pick": false,
+      "feature": false,
+      "fig": null,
+      "source": "crossref"
+    },
+    {
+      "id": "10-1016-j-phrs-2026-109828-4fd716",
+      "date": "2026-12-01",
+      "title": "Whole-body imaging of immunotherapy dynamics and lesion heterogeneity in non-small cell lung cancer",
+      "authors": "Huanli Huang, Yusheng Guo, Yi Ren, Bingxin Gong, Shu Peng, Jinxiao Li, Lian Yang",
+      "institutions": [],
+      "journal": "Pharmacological Research",
+      "doi": "10.1016/j.phrs.2026.109828",
+      "url": "https://doi.org/10.1016/j.phrs.2026.109828",
+      "oa": true,
+      "license": "CC BY-NC-ND 4.0",
+      "categories": [
+        "Oncology & Pathology"
+      ],
+      "glyph": "cell",
+      "summary": "",
+      "why": "",
+      "pick": false,
+      "feature": false,
+      "fig": null,
+      "source": "crossref"
+    },
+    {
       "id": "10-1364-opticaopen-35151787-v1-4c342c",
       "date": "2026-11-30",
       "title": "Multi-channel polarimetric stereo matching for three-dimensional reconstruction in Mueller matrix microscopy",
@@ -6836,6 +7103,58 @@
       "source": "crossref"
     },
     {
+      "id": "https-europepmc-org-article-pmc-pmc13862410-29f032",
+      "date": "2026-11-30",
+      "title": "Numerical speckle reduction for optical coherence tomography based on an analytical image formation model",
+      "authors": "Wang X, Makita S, Tateno N, Komeda S, Morishita R, Bao C, Furukawa A, Matsusaka S, Kobayashi M, Yasuno Y",
+      "institutions": [
+        "University of Tsukuba",
+        "Clinical Research and Regional Innovation",
+        "Institute of Medicine"
+      ],
+      "journal": "Biomedical optics express",
+      "doi": null,
+      "url": "https://europepmc.org/article/PMC/PMC13862410",
+      "oa": true,
+      "license": "",
+      "categories": [
+        "OCT & OCM"
+      ],
+      "glyph": "oct",
+      "summary": "",
+      "why": "",
+      "pick": false,
+      "feature": false,
+      "fig": null,
+      "source": "europepmc"
+    },
+    {
+      "id": "https-europepmc-org-article-pmc-pmc13862408-c1020e",
+      "date": "2026-11-25",
+      "title": "Extended-focus second-harmonic generation microscopy of biological tissues using a two-axicon Bessel-beam shaper",
+      "authors": "Bhawna B, Ehteshami F, Cardot J, Gierski E, Singh J, Brown C, Patten S, Plante I, Légaré F, Aghigh A",
+      "institutions": [
+        "INRS - Énergie Matériaux Télécommunications (EMT) Research Centre",
+        "INRS - Centre Armand Frappier Santé Biotechnologie (AFSB)",
+        "School of Mechanical"
+      ],
+      "journal": "Biomedical optics express",
+      "doi": null,
+      "url": "https://europepmc.org/article/PMC/PMC13862408",
+      "oa": true,
+      "license": "",
+      "categories": [
+        "Harmonic Generation"
+      ],
+      "glyph": "shg",
+      "summary": "",
+      "why": "",
+      "pick": false,
+      "feature": false,
+      "fig": null,
+      "source": "europepmc"
+    },
+    {
       "id": "https-europepmc-org-article-pmc-pmc13845899-159c82",
       "date": "2026-11-23",
       "title": "Augmented reality-assisted flexible transducer shape fitting for photoacoustic imaging☆☆☆",
@@ -6858,6 +7177,34 @@
       "summary": "Flexible array transducers conform to irregular anatomical surfaces without applied pressure, supporting ultrasound and photoacoustic imaging. However, accurate array geometry is critical for beamforming and remains challenging to estimate. We propose an augmented reality (AR)-assisted framework for non-contact transducer shape estimation using depth sensing. A head-mounted AR device acquired three-dimensional point clouds of the transducer back surface, which were processed using principal component analysis and iterative surface decomposition to correct residual rotation. Element locations and orientations were estimated through spline fitting. …",
       "why": "",
       "tier": "notable",
+      "pick": false,
+      "feature": false,
+      "fig": null,
+      "source": "europepmc"
+    },
+    {
+      "id": "10-3390-diagnostics16233936-3a4372",
+      "date": "2026-11-23",
+      "title": "When Does Multimodal Fusion Help? Cross-Domain Transfer, Joint Fusion, and Late Fusion of SLO and OCT for Glaucoma Detection Under an Analysis-Locked Evaluation",
+      "authors": "Cho HR, Lee CS, Kim WS",
+      "institutions": [
+        "Konyang University",
+        "Korea Research Institute of Bioscience and Biotechnology",
+        "University of Science & Technology (UST)"
+      ],
+      "journal": "Diagnostics (Basel, Switzerland)",
+      "doi": "10.3390/diagnostics16233936",
+      "url": "https://doi.org/10.3390/diagnostics16233936",
+      "oa": true,
+      "license": "CC BY",
+      "categories": [
+        "OCT & OCM",
+        "AI, Denoising & Restoration",
+        "Ophthalmology"
+      ],
+      "glyph": "oct",
+      "summary": "Background/Objectives: Multimodal deep learning for glaucoma detection often combines fundus imaging with optical coherence tomography (OCT), yet it is unclear when fusion adds information beyond OCT alone and how such models behave under domain shift. We compared joint and late fusion of scanning laser ophthalmoscopy (SLO) and OCT and their cross-domain transfer. Methods: Models trained on GAMMA (color fundus photographs and macular OCT; 99 cases) were applied without retraining to the Harvard-FairVision glaucoma test split (3000 patients; SLO and OCT). Unimodal and multimodal models were then trained on FairVision (6000 training and 1000 validation patients). …",
+      "why": "",
       "pick": false,
       "feature": false,
       "fig": null,
@@ -6893,6 +7240,33 @@
       "source": "europepmc"
     },
     {
+      "id": "https-europepmc-org-article-pmc-pmc13862415-4de980",
+      "date": "2026-11-16",
+      "title": "SRL-OCT: spatial-redundancy learning for self-supervised and rapid denoising of optical coherence tomography",
+      "authors": "Chen W, Wang Y, Gu Y, Li X, Zhang L, Leiliang X, Liu D, Song S, Wu H, Lu Z, Dong B",
+      "institutions": [
+        "Academy for Engineering and Technology",
+        "Ltd",
+        "Huashan Hospital"
+      ],
+      "journal": "Biomedical optics express",
+      "doi": null,
+      "url": "https://europepmc.org/article/PMC/PMC13862415",
+      "oa": true,
+      "license": "",
+      "categories": [
+        "OCT & OCM",
+        "AI, Denoising & Restoration"
+      ],
+      "glyph": "oct",
+      "summary": "",
+      "why": "",
+      "pick": false,
+      "feature": false,
+      "fig": null,
+      "source": "europepmc"
+    },
+    {
       "id": "10-35882-jeeemi-v9i1-2012-913a63",
       "date": "2026-11-11",
       "title": "AEPS-PINN: Adaptive Energy-Prior Scheduling with Superposed Multi-Harmonic Excitation for Physics-Informed Electrical Impedance Tomography",
@@ -6918,6 +7292,60 @@
         "credit": "Journal cover · Journal of Electronics, Electromedical Engineering, and Medical Informatics"
       },
       "source": "crossref"
+    },
+    {
+      "id": "https-europepmc-org-article-pmc-pmc13862405-aa23be",
+      "date": "2026-11-11",
+      "title": "Dual-channel confocal laser endomicroscopy for co-localized epithelial and microvascular imaging in experimental colitis",
+      "authors": "Zhang H, He Z, Xu Y, Yuan Y, Zhuo J, Li T, Zhou C, Liang B, Wang P, Yu L, Wang Y, Ye X",
+      "institutions": [
+        "Biosensor National Special Laboratory",
+        "Zhejiang University",
+        "Endoscopy Center"
+      ],
+      "journal": "Biomedical optics express",
+      "doi": null,
+      "url": "https://europepmc.org/article/PMC/PMC13862405",
+      "oa": true,
+      "license": "",
+      "categories": [
+        "Confocal & Widefield Fluorescence",
+        "Endoscopy & Fiber Imaging",
+        "Cardiovascular & Hemodynamics"
+      ],
+      "glyph": "endo",
+      "summary": "",
+      "why": "",
+      "pick": false,
+      "feature": false,
+      "fig": null,
+      "source": "europepmc"
+    },
+    {
+      "id": "https-europepmc-org-article-pmc-pmc13862414-a16c2e",
+      "date": "2026-11-09",
+      "title": "Biomechanical and structural characterization of collagenase-induced corneal ectasia using optical coherence elastography and second harmonic generation microscopy",
+      "authors": "Shajan S, Lopez A, Zevallos Delgado C, Schill A, Singh M, Aglyamov S, Larin K",
+      "institutions": [
+        "University of Houston"
+      ],
+      "journal": "Biomedical optics express",
+      "doi": null,
+      "url": "https://europepmc.org/article/PMC/PMC13862414",
+      "oa": true,
+      "license": "",
+      "categories": [
+        "Harmonic Generation",
+        "OCT & OCM",
+        "Ophthalmology"
+      ],
+      "glyph": "shg",
+      "summary": "",
+      "why": "",
+      "pick": false,
+      "feature": false,
+      "fig": null,
+      "source": "europepmc"
     },
     {
       "id": "10-1182-blood-2026-210-feba48",
@@ -7050,6 +7478,55 @@
       ],
       "glyph": "raman",
       "summary": "Introduction: The diagnosis and optimal management of acute leukemia (AL) is dependent on rapid laboratory techniques which conventionally include morphology, immunophenotyping, cytogenetics, and various molecular techniques. AL classification and access to targeted therapy are increasingly dependent on genomic biomarkers. Genomic abnormalities however are a surrogate measure of perturbed metabolic pathophysiology and closely related to drug resistance and susceptibilities for which current clinical laboratory standard of care approaches do not assess. …",
+      "why": "",
+      "tier": "notable",
+      "pick": false,
+      "feature": false,
+      "fig": null,
+      "source": "crossref"
+    },
+    {
+      "id": "10-1182-blood-2026-7227-c6e5fa",
+      "date": "2026-11-04",
+      "title": "Transcript-level resolution of acute myeloid leukemia by long-read sequencing: Identification of a novel RUNX1::srf fusion and of mutually exclusive FLT3 subclones",
+      "authors": "Saion Chatterjee, Albert Tsai, Bing Zhang",
+      "institutions": [
+        "Stanford University"
+      ],
+      "journal": "Blood",
+      "doi": "10.1182/blood-2026-7227",
+      "url": "https://doi.org/10.1182/blood-2026-7227",
+      "oa": false,
+      "license": "",
+      "categories": [
+        "Oncology & Pathology"
+      ],
+      "glyph": "cell",
+      "summary": "Introduction: Risk stratification in acute myeloid leukemia (AML) is based on specific cytogenetic abnormalities and somatic mutations. Karyotype, fluorescence in situ hybridization (FISH) and targeted DNA sequencing may detect an abnormality without defining the fusion partner, reading frame or clonal configuration needed to interpret it. However, there is minimal data on whether long-read RNA sequencing can resolve these features in adults with AML. Here we report untargeted whole-transcriptome long-read sequencing in 4 such patients. Methods: We investigated 4 adults with AML (3 male, 1 female; median age 60.5 years [range 48-80]; blast fraction 11.5-94.5%). …",
+      "why": "",
+      "pick": false,
+      "feature": false,
+      "fig": null,
+      "source": "crossref"
+    },
+    {
+      "id": "10-1182-blood-2026-4339-a039ab",
+      "date": "2026-11-04",
+      "title": "A tiered risk stratified artificial intelligence framework for clinical trial data monitoring: Prototyping AI tools for the phase II BRAVE study",
+      "authors": "Kyle Jones, Jinnie Ko, Yong Mun, Vivek S. Chopra, Darshna Desai, Dana Farinella, Richard H. Ko, Mina Shahkarami",
+      "institutions": [],
+      "journal": "Blood",
+      "doi": "10.1182/blood-2026-4339",
+      "url": "https://doi.org/10.1182/blood-2026-4339",
+      "oa": false,
+      "license": "",
+      "categories": [
+        "AI, Denoising & Restoration",
+        "Cell Biology",
+        "Reviews"
+      ],
+      "glyph": "ai",
+      "summary": "Background: Medical monitoring in clinical trials is bottlenecked by manual data processing, leaving teams reliant on labor intensive text reviews and overly complex eCRFs designed primarily for audit compliance. Workload analyses highlight an urgent need for automation: One clinical trial reported generating over 21,100 data queries, 36% (7,560) of which required manual execution. At a cost of ~160 per query, this added >1.2 million in operational costs (Bradford, J Clin Stud, 2021). …",
       "why": "",
       "tier": "notable",
       "pick": false,
@@ -7275,5 +7752,5 @@
     }
   ],
   "removed": [],
-  "updated": "2026-12-12"
+  "updated": "2026-12-13"
 }
