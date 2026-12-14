@@ -1,0 +1,744 @@
+{
+  "id": "2026-12-14",
+  "number": 7,
+  "date": "2026-12-14",
+  "window": [
+    "2026-12-14",
+    "2026-12-14"
+  ],
+  "articles": [
+    {
+      "id": "10-1016-j-optlastec-2026-117468-88d805",
+      "date": "2027-04-01",
+      "title": "Multi-scale detail–structure guided reconstruction with physics-informed high-fidelity weight generation for compressed hyperspectral imaging",
+      "authors": "Ruoyu Dong, Zhiguo Wang, Wei Wang, Rui Zheng",
+      "institutions": [],
+      "journal": "Optics &amp; Laser Technology",
+      "doi": "10.1016/j.optlastec.2026.117468",
+      "url": "https://doi.org/10.1016/j.optlastec.2026.117468",
+      "oa": false,
+      "license": "",
+      "categories": [
+        "Fluorescence Lifetime & Spectral",
+        "AI, Denoising & Restoration"
+      ],
+      "glyph": "flim",
+      "summary": "",
+      "why": "",
+      "pick": false,
+      "feature": false,
+      "fig": null,
+      "source": "crossref"
+    },
+    {
+      "id": "10-1016-j-optlaseng-2026-110316-e6d1f6",
+      "date": "2027-03-01",
+      "title": "WDNet: Wavelet-guided direction-decoupled network for unbounded phase retrieval in single-shot large-dynamic-range fringe patterns",
+      "authors": "Jiazu Xie, Yuran He, Cuiping Zhang, Min Xu",
+      "institutions": [],
+      "journal": "Optics and Lasers in Engineering",
+      "doi": "10.1016/j.optlaseng.2026.110316",
+      "url": "https://doi.org/10.1016/j.optlaseng.2026.110316",
+      "oa": false,
+      "license": "",
+      "categories": [
+        "Other Imaging"
+      ],
+      "glyph": "cell",
+      "summary": "",
+      "why": "",
+      "pick": false,
+      "feature": false,
+      "fig": null,
+      "source": "crossref"
+    },
+    {
+      "id": "10-1007-s10544-026-00861-7-2f4e9c",
+      "date": "2026-12-14",
+      "title": "Optical microscopy techniques for organ-on-a-chip systems",
+      "authors": "Ziyu Song, Xuan Du, Yuchen Li, Qiwei Li, Qikun Li, Yanhui Li, Zaozao Chen, Zhongze Gu",
+      "institutions": [],
+      "journal": "Biomedical Microdevices",
+      "doi": "10.1007/s10544-026-00861-7",
+      "url": "https://doi.org/10.1007/s10544-026-00861-7",
+      "oa": false,
+      "license": "",
+      "categories": [
+        "Other Imaging"
+      ],
+      "glyph": "cell",
+      "summary": "",
+      "why": "",
+      "pick": false,
+      "feature": false,
+      "fig": {
+        "src": "covers/biomedical-microdevices.jpg",
+        "kind": "cover",
+        "credit": "Journal cover · Biomedical Microdevices"
+      },
+      "source": "crossref"
+    },
+    {
+      "id": "10-1364-oe-618684-f10a06",
+      "date": "2026-12-14",
+      "title": "Dual-camera alternating acquisition optical sectioning structured illumination microscopy",
+      "authors": "Kai Wen, Qin Chen, Caixia Wu, Rui Yan, ZiYang Liao, Jiahui Lu, Tiangang shen, Tomasz Kozacki, Peng Gao, Sha An, Peng Gao, Juanjuan Zheng",
+      "institutions": [],
+      "journal": "Optics Express",
+      "doi": "10.1364/oe.618684",
+      "url": "https://doi.org/10.1364/oe.618684",
+      "oa": false,
+      "license": "",
+      "categories": [
+        "Super-Resolution & Nanoscopy",
+        "Instrumentation & Optical Design"
+      ],
+      "glyph": "superres",
+      "summary": "",
+      "why": "",
+      "pick": false,
+      "feature": false,
+      "fig": null,
+      "source": "crossref"
+    },
+    {
+      "id": "10-1002-anie-26-25279-36c0f4",
+      "date": "2026-12-14",
+      "title": "Locate the Glycan Attachment Site of Native GlycoRNA on Live Cells by Cascade FRET Imaging",
+      "authors": "Yi Ren, Mengke Liang, Bing Xiao, Chengyao Geng, Jun Zhou, Yunlong Chen, Huangxian Ju",
+      "institutions": [
+        "School of Chemistry Nanjing University Nanjing China"
+      ],
+      "journal": "Angewandte Chemie International Edition",
+      "doi": "10.1002/anie-26-25279",
+      "url": "https://doi.org/10.1002/anie-26-25279",
+      "oa": false,
+      "license": "",
+      "categories": [
+        "Fluorescence Lifetime & Spectral",
+        "Probes & Contrast Agents",
+        "Cell Biology"
+      ],
+      "glyph": "flim",
+      "summary": "Recent studies have revealed the glycan‐RNA linkage structure of glycoRNAs, while the location of the glycan attachment site of native glycoRNA is an urgent issue to be revealed. This study designs a cascade FRET (cFRET) imaging system, which utilizes cascade fluorescence energy transfer from donor to relayor and then to acceptor. The cFRET system respectively labels the fucose within N‐glycan with cyanine 5 as the fluorescence acceptor, the glycan‐RNA linkage structure 3‐(3‐amino‐3‐carboxypropyl) uridine with Rhodamine X as the fluorescence acceptor relayor, and a series of DNA probes complementary to the target RNA with 5‐carboxyfluorescein at different sites as the donor. …",
+      "why": "",
+      "pick": false,
+      "feature": false,
+      "fig": null,
+      "source": "crossref"
+    },
+    {
+      "id": "10-64898-2026-12-10-26369468-edabdd",
+      "date": "2026-12-13",
+      "title": "MOCHA: open-source software for quantitative analysis of anterior segment optical coherence tomography",
+      "authors": "Yii F, Lee J",
+      "institutions": [],
+      "journal": "medRxiv",
+      "doi": "10.64898/2026.12.10.26369468",
+      "url": "https://doi.org/10.64898/2026.12.10.26369468",
+      "oa": false,
+      "license": "",
+      "categories": [
+        "OCT & OCM",
+        "AI, Denoising & Restoration",
+        "Cell Biology",
+        "Protocols & Resources"
+      ],
+      "glyph": "oct",
+      "summary": "Purpose: To introduce Multipurpose Ocular Characteristics and Health Analyser (MOCHA)—an open-source, standalone desktop application that offers end-to-end workflows for extracting quantitative features from anterior segment optical coherence tomography (AS-OCT) scans. Methods: MOCHA automatically delineates anatomical boundaries and localises the scleral spur (SS) using deep learning (DL) and classical image processing pipelines, with interactive tools available for manual refinement when needed. It also supports refraction correction and an 'ancillary' mode for ciliary muscle analysis. …",
+      "why": "",
+      "pick": false,
+      "feature": false,
+      "fig": null,
+      "source": "europepmc"
+    },
+    {
+      "id": "10-1364-oe-623272-744d06",
+      "date": "2026-12-13",
+      "title": "Closed-Loop 3D Multiphoton Targeting Enabled by Real-Time Light-Field Microscopy",
+      "authors": "Van-Tung Nguyen, Feng‐Chun Hsu, En-Jia Chiang, HSIEN-LUNG LIU, Chi-Hsiang Lien, Ann‐Shyn Chiang, Shean-Jen Chen",
+      "institutions": [],
+      "journal": "Optics Express",
+      "doi": "10.1364/oe.623272",
+      "url": "https://doi.org/10.1364/oe.623272",
+      "oa": false,
+      "license": "",
+      "categories": [
+        "Multiphoton Microscopy",
+        "Computational Imaging"
+      ],
+      "glyph": "multiphoton",
+      "summary": "",
+      "why": "",
+      "pick": false,
+      "feature": false,
+      "fig": null,
+      "source": "openalex"
+    },
+    {
+      "id": "10-1002-prep-70338-38f07c",
+      "date": "2026-12-13",
+      "title": "A Methodological Approach to Determine Nucleation, Melting, and Crystallization Temperatures using Temperature‐Dependent Polarization Microscopy on the TNT/HNS System",
+      "authors": "Fabian F. Grieser, Peter F. Schultz, Thomas M. Klapötke, Jasmin T. Lechner",
+      "institutions": [
+        "Energetic Materials Fraunhofer Institute for Chemical Technology Pfinztal Germany",
+        "Department of Chemistry Ludwig‐Maximilian University of Munich Munich Germany"
+      ],
+      "journal": "Propellants, Explosives, Pyrotechnics",
+      "doi": "10.1002/prep.70338",
+      "url": "https://doi.org/10.1002/prep.70338",
+      "oa": true,
+      "license": "CC BY 4.0",
+      "categories": [
+        "Other Imaging"
+      ],
+      "glyph": "cell",
+      "summary": "Temperature‐dependent polarization microscopy (TDPM) is a powerful technique for the direct observation of phase transition, nucleation and crystallization phenomena. By coupling controlled thermal treatment with polarized light microscopy, TDPM enables in situ and real‐time visualization of crystalline structure transformations. The experimental configuration consists of a heating stage integrated into an optical microscope equipped with crossed polarizers and a digital imaging system. The phase transition from the usually optically anisotropic, ordered crystalline state to the optically isotropic, molten state is directly reflected by the loss of birefringence contrast. …",
+      "why": "",
+      "pick": false,
+      "feature": false,
+      "fig": null,
+      "source": "crossref"
+    },
+    {
+      "id": "10-1117-1-jbo-31-12-127003-a3ae75",
+      "date": "2026-12-13",
+      "title": "Comparing in vivo cutaneous melanin quantification between two diffuse reflectance spectroscopy detection systems across anatomical sites",
+      "authors": "Amir Pourghadiri, Tashmeeta Ahad, Jianhua Zhao, Harvey Lui, Haishan Zeng, Tim K. Lee, Sunil Kalia",
+      "institutions": [
+        "University of British Columbia",
+        "Photomedicine Institute"
+      ],
+      "journal": "Journal of Biomedical Optics",
+      "doi": "10.1117/1.jbo.31.12.127003",
+      "url": "https://doi.org/10.1117/1.jbo.31.12.127003",
+      "oa": true,
+      "license": "CC BY 4.0",
+      "categories": [
+        "Diffuse Optics & NIR-II",
+        "Endoscopy & Fiber Imaging",
+        "Probes & Contrast Agents",
+        "Dermatology & Surgery"
+      ],
+      "glyph": "diffuse",
+      "summary": "SignificanceDiffuse reflectance spectroscopy (DRS) is commonly used for noninvasive quantification of cutaneous melanin, but measurements may vary across detection systems.AimThe objective of this study is to characterize and evaluate the relationship between melanin indices derived from a compact oblique-incident optical fiber probe (OFP) and an integrating sphere probe (ISP) across anatomical sites.ApproachIn vivo DRS measurements of human skin were conducted using OFP and ISP on 16 anatomical regions in 41 participants. Melanin index was quantified using the empirical Stamatas–Kollias algorithm. …",
+      "why": "",
+      "pick": false,
+      "feature": false,
+      "fig": null,
+      "source": "crossref"
+    },
+    {
+      "id": "10-1002-advs-79320-bc0e15",
+      "date": "2026-12-13",
+      "title": "Real‐Time, Single‐Cell Imaging of Translation Regulation by Nuclear Electrophilic Stress With Genetic Code Expansion",
+      "authors": "Nattawat Piyaprapranpong, Warunya Onchan, Chananya Suwathep, Chadaporn Attakitbancha, Kansinee Jeungsathapatchai, Khomkrit Sappakhaw, Dalu Chang, Yimon Aye, Chayasith Uttamapinant",
+      "institutions": [
+        "Department of Chemistry University of Oxford Oxford United Kingdom"
+      ],
+      "journal": "Advanced Science",
+      "doi": "10.1002/advs.79320",
+      "url": "https://doi.org/10.1002/advs.79320",
+      "oa": true,
+      "license": "CC BY 4.0",
+      "categories": [
+        "Probes & Contrast Agents",
+        "Neuroscience"
+      ],
+      "glyph": "probe",
+      "summary": "Protein synthesis is sensitive to stress responses, yet methods for monitoring stress‐induced changes in translation in living cells with high temporal resolution remain limited. Here, we develop a genetic code expansion (GCE)‐based luciferase reporter that enables real‐time visualization of protein synthesis in cells. In this system, an inserted amber codon acts as a translational switch that gates production of NanoLuc (NLuc) fusion proteins; a non‐canonical amino acid (ncAA) opens this switch by enabling amber suppression, thereby coupling reporter output to translation events. …",
+      "why": "",
+      "tier": "notable",
+      "pick": false,
+      "feature": false,
+      "fig": null,
+      "source": "crossref"
+    },
+    {
+      "id": "10-1117-1-jbo-31-12-125002-f6ff39",
+      "date": "2026-12-13",
+      "title": "Absorption coefficient and reduced scattering coefficient spectra for assessing light distributions in human and porcine posterior ocular tissues",
+      "authors": "Gen Kinari, Manabu Yamamoto, Shigeru Honda",
+      "institutions": [
+        "Osaka Metropolitan University"
+      ],
+      "journal": "Journal of Biomedical Optics",
+      "doi": "10.1117/1.jbo.31.12.125002",
+      "url": "https://doi.org/10.1117/1.jbo.31.12.125002",
+      "oa": true,
+      "license": "CC BY 4.0",
+      "categories": [
+        "Quantitative Analysis & Modeling",
+        "Ophthalmology"
+      ],
+      "glyph": "model",
+      "summary": "SignificanceAlthough porcine eyes are widely used in preclinical studies, their ability to reproduce light distributions in human eyes during laser treatment has not been sufficiently validated.AimWe aim to measure the absorption coefficient and reduced scattering coefficient spectra of human and porcine posterior ocular tissues and to assess the suitability of porcine eyes as a model for human ocular light distributions.ApproachOptical properties were measured in the retina, retinal pigment epithelium–choroid complex (RCC), and sclera using a double-integrating-sphere system and inverse Monte Carlo analysis. …",
+      "why": "",
+      "pick": false,
+      "feature": false,
+      "fig": null,
+      "source": "crossref"
+    },
+    {
+      "id": "10-1002-advs-78998-2eaf43",
+      "date": "2026-12-13",
+      "title": "From Agricultural Waste to Reversible Optical Thermal Sensing: Unraveling the Structure–Property Relationship in Humic Acid‐Based Carbon Quantum Dots",
+      "authors": "Yuchao Shao, Wei Xiong, Guohan Sun, Jiangdong Dai, Puranjan Mishra, Kwang Leong Choy, Jun Zhao",
+      "institutions": [
+        "College of Environmental and Resource Sciences Zhejiang A &amp"
+      ],
+      "journal": "Advanced Science",
+      "doi": "10.1002/advs.78998",
+      "url": "https://doi.org/10.1002/advs.78998",
+      "oa": true,
+      "license": "CC BY 4.0",
+      "categories": [
+        "Probes & Contrast Agents"
+      ],
+      "glyph": "probe",
+      "summary": "Agricultural waste‐derived carbon quantum dots (CQDs) offer significant potential for optical sensing, yet the structure–property relationships governing their temperature sensitivity remain underexplored. Here, pioneering the direct utilization of corn‐straw‐derived hydrothermal humic acid (HHA), this study synthesized HHA‐based CQDs with tunable oxidation states via oxygen‐pressure‐controlled hydrothermal treatment (HA‐0 Bar, HA‐5 Bar, HA‐10 Bar, and HA‐20 Bar), and embedded them into a polyvinyl alcohol (PVA) matrix to construct temperature‐sensing nanocomposite films. …",
+      "why": "",
+      "pick": false,
+      "feature": false,
+      "fig": null,
+      "source": "crossref"
+    },
+    {
+      "id": "10-1002-jbio-70413-c0e2ea",
+      "date": "2026-12-13",
+      "title": "Selective Photothermolysis of Sebaceous Glands Using a 1726 nm Q‐Switched Fiber Laser: Optical–Thermal Modeling and Biological Validation",
+      "authors": "Yi Zhong, Chenyang Wang, Yunzhou Liao, Tianpei Zhang, Bei Wang, Ming Wang, Yuxiang Wu, Liuqing Chen, Du Wang",
+      "institutions": [
+        "School of Integrated Circuits Wuhan University Wuhan China",
+        "Department of Dermatology Wuhan No. 1 Hospital Wuhan China",
+        "Tongji Medical College"
+      ],
+      "journal": "Journal of Biophotonics",
+      "doi": "10.1002/jbio.70413",
+      "url": "https://doi.org/10.1002/jbio.70413",
+      "oa": false,
+      "license": "",
+      "categories": [
+        "Quantitative Analysis & Modeling",
+        "Dermatology & Surgery"
+      ],
+      "glyph": "model",
+      "summary": "The preferential absorption of 1726 nm light by lipid‐rich sebaceous glands provides an optical basis for selective photothermolysis of acne. However, the photothermal mechanisms of nanosecond Q‐switched 1726 nm irradiation remain insufficiently understood. Here, we combined multiphysics modeling with ex vivo porcine tissue experiments and an in vivo rabbit acne model to investigate sebaceous‐gland‐selective responses induced by a Q‐switched 1726 nm fiber laser. Simulations demonstrated localized gland heating, achieving 99.7°C and 91.4% predicted thermal damage while maintaining the dermal–epidermal junction below 50°C. …",
+      "why": "",
+      "pick": false,
+      "feature": false,
+      "fig": null,
+      "source": "crossref"
+    },
+    {
+      "id": "10-1177-10406387261493973-a8592a",
+      "date": "2026-12-13",
+      "title": "Development of a fluorescence real-time PCR triplex assay for the simultaneous detection of the P72 , MGF360-14L , and CD2V genes of African swine fever virus",
+      "authors": "Xidong Liu, Yajuan Sun, Shuaishuai Jin, Rui Yin, Yansong Liu, Peng Li, Hui Jin, Huijie Chen",
+      "institutions": [
+        "School of Biological and Pharmaceutical Engineering",
+        "China-Japan Union Hospital of Jilin University",
+        "College of Veterinary Medicine"
+      ],
+      "journal": "Journal of Veterinary Diagnostic Investigation",
+      "doi": "10.1177/10406387261493973",
+      "url": "https://doi.org/10.1177/10406387261493973",
+      "oa": false,
+      "license": "",
+      "categories": [
+        "Probes & Contrast Agents",
+        "Microbiology & Plants"
+      ],
+      "glyph": "probe",
+      "summary": "The emergence of African swine fever virus (ASFV) gene-deletion strains poses unprecedented challenges to diagnosis and epidemic control. To address the urgent need for early, rapid, and accurate detection of ASFV—especially for distinguishing wild-type and gene-deletion strains—we designed 3 pairs of specific primers and TaqMan probes targeting the conserved regions of the ASFV P72 (universal marker), MGF360-14L , and CD2V (gene deletions) genes. We developed a fluorescence quantitative real-time PCR (qPCR) triplex assay via systematic optimization of the reaction system and thermal cycling parameters. …",
+      "why": "",
+      "pick": false,
+      "feature": false,
+      "fig": null,
+      "source": "crossref"
+    },
+    {
+      "id": "10-64898-2026-12-10-773053-81dc2a",
+      "date": "2026-12-12",
+      "title": "Super-resolution imaging of flat-mounted whole mouse retinal pigment epithelium using single-molecule localization microscopy",
+      "authors": "Xingyue Delan Hao, Benjamin Brenner, Hao F. Zhang",
+      "institutions": [
+        "Northwestern University"
+      ],
+      "journal": "bioRxiv (Cold Spring Harbor Laboratory)",
+      "doi": "10.64898/2026.12.10.773053",
+      "url": "https://doi.org/10.64898/2026.12.10.773053",
+      "oa": false,
+      "license": "",
+      "categories": [
+        "Super-Resolution & Nanoscopy",
+        "Confocal & Widefield Fluorescence",
+        "Cell Biology",
+        "Protocols & Resources"
+      ],
+      "glyph": "superres",
+      "summary": "Applications of single-molecule localization microscopy (SMLM) in ophthalmic research have been limited to individual cells, and effective staining protocols SMLM on tissue samples are lacking. We present the first optimized protocol for imaging flat-mounted whole mouse retinal pigment epithelium (RPE) using SMLM. We focused on immunofluorescence staining of selected intracellular targets, including microtubules, actin fibers, mitochondria, tight junctions, and histones, and optimized protocols for β-Tubulin, phalloidin, TOMM20, ZO-1, and histone H3K27me3 in the RPE cells. …",
+      "why": "",
+      "pick": false,
+      "feature": false,
+      "fig": null,
+      "source": "openalex"
+    },
+    {
+      "id": "https-arxiv-org-abs-2612-18172-b0120b",
+      "date": "2026-12-11",
+      "title": "A novel photon-counting-based quantumness quantifier for multimode optical fields",
+      "authors": "Ivo Pietro Degiovanni",
+      "institutions": [
+        "Istituto Nazionale di Ricerca Metrologica"
+      ],
+      "journal": "arXiv",
+      "doi": null,
+      "url": "https://arxiv.org/abs/2612.18172",
+      "oa": false,
+      "license": "",
+      "categories": [
+        "Super-Resolution & Nanoscopy",
+        "Quantitative Analysis & Modeling"
+      ],
+      "glyph": "superres",
+      "summary": "We introduce the novel photon-counting-based quantumness quantifier for optical-field d(k), k is the \"order\" of the quantifier. d(k) retains the advantages of the Glauber autocorrelation functions g(k)(0), namely, the independence from overall optical losses, with some remarkable advantages, e.g., a simpler decomposition in terms of contributions from the individual optical modes and the insensitivity to Poissonian noise. Furthermore, we present exemplary applications in the field of photon-statistics-based super-resolution microscopy, and characterisations of photon sources where d(k) provide substantial advantage with respect to g(k)(0).",
+      "why": "",
+      "pick": false,
+      "feature": false,
+      "fig": null,
+      "source": "openalex"
+    },
+    {
+      "id": "10-48550-arxiv-2612-18968-fc13b5",
+      "date": "2026-12-11",
+      "title": "Laser Background Suppression in High-NA Resonant Dark-Field Microscopy through Controlled Pupil Underfilling",
+      "authors": "Fabian Maier, Martin Kernbach, Andreas W. Schell",
+      "institutions": [],
+      "journal": "arXiv (preprint)",
+      "doi": "10.48550/arxiv.2612.18968",
+      "url": "https://arxiv.org/abs/2612.18968",
+      "oa": true,
+      "license": "",
+      "categories": [
+        "Confocal & Widefield Fluorescence",
+        "Label-Free Phase & Holographic",
+        "Instrumentation & Optical Design"
+      ],
+      "glyph": "qpi",
+      "summary": "Resonant spectroscopy of solid-state quantum emitters typically requires rejection of laser light at the same wavelength as the desired optical signal. Polarization-based confocal dark-field microscopy addresses this problem by employing crossed polarizations for excitation and detection. At high numerical aperture, however, part of the excitation laser light is converted into the nominally dark detection polarization and therefore limits laser rejection. Here we develop an end-to-end vectorial model that tracks the excitation laser through the complete high-NA resonant dark-field microscope. …",
+      "why": "",
+      "pick": false,
+      "feature": false,
+      "fig": null,
+      "source": "arxiv"
+    },
+    {
+      "id": "10-48550-arxiv-2612-18895-75984d",
+      "date": "2026-12-11",
+      "title": "Neural Single-Pixel Imaging Turning Motion into Information with Sub-Pixel Precision",
+      "authors": "Yunong Sun, Joonhyuk Seo, Fei Xia",
+      "institutions": [],
+      "journal": "arXiv (preprint)",
+      "doi": "10.48550/arxiv.2612.18895",
+      "url": "https://arxiv.org/abs/2612.18895",
+      "oa": true,
+      "license": "",
+      "categories": [
+        "Computational Imaging",
+        "AI, Denoising & Restoration",
+        "Neuroscience"
+      ],
+      "glyph": "comp",
+      "summary": "Motion is ubiquitous in real-world imaging and poses a fundamental challenge for systems that acquire spatial information sequentially. Single-pixel imaging and sensing are particularly attractive in spectral ranges, photon regimes, and system configurations where conventional cameras are inefficient or impractical, but their sequential spatial encoding makes them intrinsically sensitive to relative motion between the object and illumination patterns. Such motion corrupts the measurement process, causing motion blur, artifacts, and loss of fine spatial information. …",
+      "why": "",
+      "pick": false,
+      "feature": false,
+      "fig": null,
+      "source": "arxiv"
+    },
+    {
+      "id": "10-1016-j-isci-2026-118461-ea83d8",
+      "date": "2026-12-10",
+      "title": "Snow phenology dynamics on the Qinghai-Tibetan plateau reveal dual elevation thresholds and LST control",
+      "authors": "Zhijian Zhao, Hui Lin, Li Wang, Lei Wu, Wei Li, Xunyan Jiang, Xin Xiao",
+      "institutions": [
+        "Xinyu University",
+        "Jiangxi Normal University"
+      ],
+      "journal": "iScience",
+      "doi": "10.1016/j.isci.2026.118461",
+      "url": "https://doi.org/10.1016/j.isci.2026.118461",
+      "oa": true,
+      "license": "CC BY",
+      "categories": [
+        "Super-Resolution & Nanoscopy",
+        "Adaptive Optics & Deep Tissue",
+        "Probes & Contrast Agents",
+        "Cell Biology",
+        "Protocols & Resources"
+      ],
+      "glyph": "superres",
+      "summary": "Super-resolution microscopy has revolutionized biological imaging by enabling visualization of cellular structures beyond the diffraction limit. Yet, applying 3D single-molecule localization microscopy bacterial cells, remains highly challenging. In highly confined samples asymmetric point spread functions overlap is predominant, causing significant loss of localizations, thus affecting structure sampling and the final image resolution. Here, we present a novel approach combining photo-activated localization microscopy (PALM) with expansion microscopy (ExM), termed Ex-PALM, to achieve multicolor 3D super-resolution imaging in Escherichia coli . …",
+      "why": "",
+      "tier": "notable",
+      "pick": false,
+      "feature": false,
+      "fig": null,
+      "source": "openalex"
+    },
+    {
+      "id": "10-64898-2026-12-08-771730-091bbf",
+      "date": "2026-12-10",
+      "title": "Optical Assessment of Egg Nutritional Content from Carotenoid Green-Light Spectroscopy",
+      "authors": "Zijia Jin, Katarina Kondratowicz, Anna Nemenov, Zhenyu Dong, Carol W. Readhead, Paresh Kumar Samantaray, Santosh Kumar, Simon Mahler",
+      "institutions": [
+        "Stevens Institute of Technology",
+        "California Institute of Technology",
+        "University of Alabama in Huntsville"
+      ],
+      "journal": "bioRxiv (Cold Spring Harbor Laboratory)",
+      "doi": "10.64898/2026.12.08.771730",
+      "url": "https://doi.org/10.64898/2026.12.08.771730",
+      "oa": false,
+      "license": "",
+      "categories": [
+        "Miniaturized & Wearable",
+        "Instrumentation & Optical Design",
+        "Immunology & Inflammation"
+      ],
+      "glyph": "mini",
+      "summary": "Eggs are among the most widely consumed foods worldwide, with more than 3.5 billion eggs per day. To meet the demand, production often relies on intensive farming practices (cage confinement, high-density housing, and low-cost diet), raising animal welfare concerns and diminishing nutritional quality. Yolk carotenoids content which contributes antioxidant and anti-inflammatory health benefits, depends on the hens genetics flock, housing, and diet. However, its measurement requires breaking the egg. We present a rapid, fully non-invasive, all-optical method for assessing carotenoid content without compromising edibility. …",
+      "why": "",
+      "tier": "notable",
+      "pick": false,
+      "feature": false,
+      "fig": null,
+      "source": "openalex"
+    },
+    {
+      "id": "10-52215-rev-bgs-2026-87-2-149-4fab9f",
+      "date": "2026-12-10",
+      "title": "Application of 2D Electrical Resistivity Tomography for drainage and consolidation assessment in the integrated mine waste facility of Ada Tepe mine, Eastern Rhodopes, Bulgaria",
+      "authors": "Bogdana Milenkovic",
+      "institutions": [
+        "University of Mining and Geology \"Saint Ivan Rilski\""
+      ],
+      "journal": "Review of the Bulgarian Geological Society",
+      "doi": "10.52215/rev.bgs.2026.87.2.149",
+      "url": "https://doi.org/10.52215/rev.bgs.2026.87.2.149",
+      "oa": false,
+      "license": "",
+      "categories": [
+        "Other Imaging"
+      ],
+      "glyph": "cell",
+      "summary": "The assessment of drainage efficiency and consolidation processes in mine waste storage facilities is essential for ensuring their long-term stability and safe operation. This study presents the application of two-dimensional Electrical Resistivity Tomography (ERT) for investigating the internal structure, water saturation, drainage conditions, and consolidation of deposited materials within the Integrated Mine Waste Facility (IMWF) of the Ada Tepe gold mine, Eastern Rhodopes, Bulgaria. …",
+      "why": "",
+      "pick": false,
+      "feature": false,
+      "fig": null,
+      "source": "crossref"
+    },
+    {
+      "id": "10-1002-mgg3-70263-923919",
+      "date": "2026-12-10",
+      "title": "Optical Genome Mapping for Identifying Rare Cryptic Variants: Analytical Strategy and Application in a Cohort of 20 Patients With Hematological Malignancies",
+      "authors": "Ariane Mahieux, Corinne Mercier, Nadia Gueganic, Thomas Ludwig, Selina Balikel, Séverine Commet, Steven Richebourg, Audrey Basinko, Frédéric Morel, Marie‐Bérengère Troadec, Nathalie Douet‐Guilbert",
+      "institutions": [
+        "Centre De Ressources Biologiques",
+        "Inserm"
+      ],
+      "journal": "Molecular Genetics &amp; Genomic Medicine",
+      "doi": "10.1002/mgg3.70263",
+      "url": "https://doi.org/10.1002/mgg3.70263",
+      "oa": true,
+      "license": "CC BY 4.0",
+      "categories": [
+        "Ophthalmology"
+      ],
+      "glyph": "cell",
+      "summary": "Introduction Optical genome mapping (OGM) is an advanced technology that significantly improves the resolution of structural variant detection compared to conventional cytogenetic methods such as karyotyping and fluorescence in situ hybridization (FISH). Its integration into routine diagnostics offers the potential to overcome the limitations of traditional approaches and enhance genomic analysis. In this study, we assess the feasibility of implementing OGM in a routine diagnostic laboratory for hematologic malignancies. We establish a standardized analytical workflow and validate its performance for clinical applications. …",
+      "why": "",
+      "tier": "notable",
+      "pick": false,
+      "feature": false,
+      "fig": null,
+      "source": "crossref"
+    },
+    {
+      "id": "10-26599-nr-2027-94909399-ffd5b8",
+      "date": "2026-12-07",
+      "title": "A unimolecular dual-organelle fluorescent probe for nanoscale imaging of mitochondrion–lipid droplet contacts during ferroptosis",
+      "authors": "Qian Liu, Wei Li, Na Xu, Xueyi Ji, Tianen Sun, Yuhan Wei, Xiuzhi Yang, Yan Su, Zhirong Zhu, Hongbao Fang, Yuncong Chen, Zhi Su",
+      "institutions": [],
+      "journal": "Nano Research",
+      "doi": "10.26599/nr.2027.94909399",
+      "url": "https://doi.org/10.26599/nr.2027.94909399",
+      "oa": true,
+      "license": "CC BY",
+      "categories": [
+        "Super-Resolution & Nanoscopy",
+        "Probes & Contrast Agents",
+        "Cell Biology"
+      ],
+      "glyph": "superres",
+      "summary": "Ferroptosis is an iron-dependent form of cell death associated with mitochondrial dysfunction, disrupted lipid metabolism, and oxidative stress. Inter-organelle crosstalk, particularly mitochondrion–lipid droplet contact (MLDC), is thought to regulate this process, yet it has been difficult to study because suitable molecular tools are lacking. Here we report IndoBDP, a unimolecular dual-organelle fluorescent probe designed around the distinct microenvironments of mitochondria and lipid droplets. …",
+      "why": "",
+      "pick": false,
+      "feature": false,
+      "fig": {
+        "src": "covers/nano-research.jpg",
+        "kind": "cover",
+        "credit": "Journal cover · Nano Research"
+      },
+      "source": "crossref"
+    },
+    {
+      "id": "10-1016-j-jfoodeng-2026-113420-1dd7ba",
+      "date": "2026-12-01",
+      "title": "Non-destructive prediction of dough hardness and resilience via constant-airflow 3D imaging and a multi-kernel Gaussian process ensemble",
+      "authors": "Jiaqi Xu, Feng Yang, Shi Yu, Meng He, Xiuying Tang",
+      "institutions": [],
+      "journal": "Journal of Food Engineering",
+      "doi": "10.1016/j.jfoodeng.2026.113420",
+      "url": "https://doi.org/10.1016/j.jfoodeng.2026.113420",
+      "oa": false,
+      "license": "",
+      "categories": [
+        "Other Imaging"
+      ],
+      "glyph": "cell",
+      "summary": "",
+      "why": "",
+      "pick": false,
+      "feature": false,
+      "fig": null,
+      "source": "crossref"
+    },
+    {
+      "id": "10-1016-j-jafr-2026-103506-61c460",
+      "date": "2026-12-01",
+      "title": "Hyperspectral Imaging for Early-Stage Plant Disease Detection: Trends, Methods, and Deployment Challenges — A Review",
+      "authors": "Satyam Kakkar, Bright Mensah, Jarrad Prasifka, Brent Hulke, Ewumbua Monono, Xin Sun",
+      "institutions": [],
+      "journal": "Journal of Agriculture and Food Research",
+      "doi": "10.1016/j.jafr.2026.103506",
+      "url": "https://doi.org/10.1016/j.jafr.2026.103506",
+      "oa": true,
+      "license": "CC BY-NC-ND 4.0",
+      "categories": [
+        "Fluorescence Lifetime & Spectral",
+        "Microbiology & Plants",
+        "Reviews"
+      ],
+      "glyph": "flim",
+      "summary": "",
+      "why": "",
+      "pick": false,
+      "feature": false,
+      "fig": null,
+      "source": "crossref"
+    },
+    {
+      "id": "10-1016-j-rineng-2026-114754-46edad",
+      "date": "2026-12-01",
+      "title": "Design of an ultra-wide-angle polarization imaging system based on a dual-channel catadioptric architecture with a focal-plane polarization-sensitive metalens",
+      "authors": "Song Liu, Yiruo Wang, Zijun He, Jiaxing Hao, Shan Mao",
+      "institutions": [],
+      "journal": "Results in Engineering",
+      "doi": "10.1016/j.rineng.2026.114754",
+      "url": "https://doi.org/10.1016/j.rineng.2026.114754",
+      "oa": true,
+      "license": "CC BY-NC-ND 4.0",
+      "categories": [
+        "Other Imaging"
+      ],
+      "glyph": "cell",
+      "summary": "",
+      "why": "",
+      "pick": false,
+      "feature": false,
+      "fig": null,
+      "source": "crossref"
+    },
+    {
+      "id": "10-1016-j-pacs-2026-100920-468b40",
+      "date": "2026-12-01",
+      "title": "CLARITY: Closed-Loop Adaptive Reliability-Integrated Thermotherapy for Intravascular Photoacoustic Endoscopic Intervention",
+      "authors": "Dongjian Wu, Jianwu Zhu, Xiaozhou Xiao, Kaicheng Yu, Yi Shen, He Zhang, Puxiang Lai, Mingjian Sun",
+      "institutions": [],
+      "journal": "Photoacoustics",
+      "doi": "10.1016/j.pacs.2026.100920",
+      "url": "https://doi.org/10.1016/j.pacs.2026.100920",
+      "oa": true,
+      "license": "CC BY-NC 4.0",
+      "categories": [
+        "Photoacoustic & Optoacoustic",
+        "Endoscopy & Fiber Imaging",
+        "Cardiovascular & Hemodynamics"
+      ],
+      "glyph": "pa",
+      "summary": "",
+      "why": "",
+      "pick": false,
+      "feature": false,
+      "fig": null,
+      "source": "crossref"
+    },
+    {
+      "id": "10-1364-boe-619830-d3f03f",
+      "date": "2026-11-05",
+      "title": "Extraction of thin orthokeratology lens surfaces in spectral-domain OCT using prior-guided signed-distance regression",
+      "authors": "Xie H, Li M, Xu P, Ye J, Yao C, Jia G, An L",
+      "institutions": [
+        "School of Computer Science and Technology",
+        "School of Business Intelligence",
+        "Eye Center"
+      ],
+      "journal": "Biomedical optics express",
+      "doi": "10.1364/boe.619830",
+      "url": "https://doi.org/10.1364/boe.619830",
+      "oa": false,
+      "license": "",
+      "categories": [
+        "OCT & OCM"
+      ],
+      "glyph": "oct",
+      "summary": "Accurate extraction of inner surfaces of dry, isolated orthokeratology (OK) lenses from spectral-domain optical coherence tomography (SD-OCT) images is challenging because the target is a thin reflective interface affected by speckle noise, signal attenuation, and reflection artifacts. Missing segments can leave gaps across radial views, making surface coverage an important consideration alongside localization accuracy. We propose PG-SDFNet, which combines continuous signed-distance field (SDF) regression with a coarse geometric prior generated automatically from each OCT B-scan. …",
+      "why": "",
+      "pick": false,
+      "feature": false,
+      "fig": null,
+      "source": "europepmc"
+    },
+    {
+      "id": "10-32010-iard5763-b6d4f0",
+      "date": "2026-10-10",
+      "title": "INTELLIGENT ENDOSCOPIC DIAGNOSTIC SYSTEM FOR MINIMIZING BIOPSY ERRORS IN EARLY PATHOLOGIES OF THE GASTROINTESTNAL TRACT",
+      "authors": "Rafer SABIROV",
+      "institutions": [
+        "Azerbaijan State Oil and Industry University"
+      ],
+      "journal": "Proceedings of Azerbaijan High Technical Educational Institutions PAHTEI",
+      "doi": "10.32010/iard5763",
+      "url": "https://doi.org/10.32010/iard5763",
+      "oa": false,
+      "license": "",
+      "categories": [
+        "Endoscopy & Fiber Imaging",
+        "AI, Denoising & Restoration",
+        "Neuroscience"
+      ],
+      "glyph": "endo",
+      "summary": "Timely and accurate detection of early-stage gastrointestinal diseases remains a major challenge in modern endoscopic diagnostics. Traditional approaches using visual inspection, NBI, and random biopsies often lead to false negative outcomes, since at an early stage of inflammation or neoplasia there are no macroscopic changes that can be identified. In order to solve the aforementioned problem, we propose integrating infrared thermal sensors and pH/ammonia sensors into endoscopic systems. The tissue suffering from the disease has a changed microcirculation and metabolism, which results in formation of local temperature gradients (ΔT). …",
+      "why": "",
+      "pick": false,
+      "feature": false,
+      "fig": null,
+      "source": "crossref"
+    }
+  ],
+  "removed": [],
+  "updated": "2026-12-14"
+}

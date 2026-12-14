@@ -508,5 +508,10 @@
     "src": "covers/chemical-communications.jpg",
     "kind": "cover",
     "credit": "Journal cover · Chemical Communications"
+  },
+  "biomedical microdevices": {
+    "src": "covers/biomedical-microdevices.jpg",
+    "kind": "cover",
+    "credit": "Journal cover · Biomedical Microdevices"
   }
 }
