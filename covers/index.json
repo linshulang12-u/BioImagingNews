@@ -513,5 +513,25 @@
     "src": "covers/biomedical-microdevices.jpg",
     "kind": "cover",
     "credit": "Journal cover · Biomedical Microdevices"
+  },
+  "nature biotechnology": {
+    "src": "covers/nature-biotechnology.jpg",
+    "kind": "cover",
+    "credit": "Journal cover · Nature Biotechnology"
+  },
+  "topics in current chemistry": {
+    "src": "covers/topics-in-current-chemistry.jpg",
+    "kind": "cover",
+    "credit": "Journal cover · Topics in Current Chemistry"
+  },
+  "seismica": {
+    "src": "covers/seismica.jpg",
+    "kind": "cover",
+    "credit": "Journal cover · Seismica"
+  },
+  "interpore journal": {
+    "src": "covers/interpore-journal.jpg",
+    "kind": "cover",
+    "credit": "Journal cover · InterPore Journal"
   }
 }
