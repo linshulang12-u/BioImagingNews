@@ -533,5 +533,10 @@
     "src": "covers/interpore-journal.jpg",
     "kind": "cover",
     "credit": "Journal cover · InterPore Journal"
+  },
+  "oral and maxillofacial surgery": {
+    "src": "covers/oral-and-maxillofacial-surgery.jpg",
+    "kind": "cover",
+    "credit": "Journal cover · Oral and Maxillofacial Surgery"
   }
 }

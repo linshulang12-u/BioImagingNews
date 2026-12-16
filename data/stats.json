@@ -858,5 +858,25 @@
   "relevant": 423,
   "added": 88,
   "venue_rejected": 18
+ },
+ {
+  "date": "2026-12-16 17:57",
+  "issue": "2026-12-14",
+  "window": [
+   "2026-12-13",
+   "2026-12-16"
+  ],
+  "sources": {
+   "europepmc": 0,
+   "openalex": 1787,
+   "crossref": 10864,
+   "crossref_core_journals": 18,
+   "arxiv": 9
+  },
+  "raw": 12678,
+  "unique": 7518,
+  "relevant": 459,
+  "added": 37,
+  "venue_rejected": 22
  }
 ]
