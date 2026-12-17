@@ -538,5 +538,20 @@
     "src": "covers/oral-and-maxillofacial-surgery.jpg",
     "kind": "cover",
     "credit": "Journal cover · Oral and Maxillofacial Surgery"
+  },
+  "nature reviews molecular cell biology": {
+    "src": "covers/nature-reviews-molecular-cell-biology.jpg",
+    "kind": "cover",
+    "credit": "Journal cover · Nature Reviews Molecular Cell Biology"
+  },
+  "computational visual media": {
+    "src": "covers/computational-visual-media.jpg",
+    "kind": "cover",
+    "credit": "Journal cover · Computational Visual Media"
+  },
+  "journal of high energy physics": {
+    "src": "covers/journal-of-high-energy-physics.jpg",
+    "kind": "cover",
+    "credit": "Journal cover · Journal of High Energy Physics"
   }
 }
