@@ -553,5 +553,15 @@
     "src": "covers/journal-of-high-energy-physics.jpg",
     "kind": "cover",
     "credit": "Journal cover · Journal of High Energy Physics"
+  },
+  "bmc bioinformatics": {
+    "src": "covers/bmc-bioinformatics.jpg",
+    "kind": "cover",
+    "credit": "Journal cover · BMC Bioinformatics"
+  },
+  "bmc cancer": {
+    "src": "covers/bmc-cancer.jpg",
+    "kind": "cover",
+    "credit": "Journal cover · BMC Cancer"
   }
 }
