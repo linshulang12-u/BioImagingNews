@@ -563,5 +563,10 @@
     "src": "covers/bmc-cancer.jpg",
     "kind": "cover",
     "credit": "Journal cover · BMC Cancer"
+  },
+  "nature computational science": {
+    "src": "covers/nature-computational-science.jpg",
+    "kind": "cover",
+    "credit": "Journal cover · Nature Computational Science"
   }
 }
