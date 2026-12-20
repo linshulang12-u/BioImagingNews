@@ -4,7 +4,7 @@
   "date": "2026-12-14",
   "window": [
     "2026-12-14",
-    "2026-12-19"
+    "2026-12-20"
   ],
   "articles": [
     {
@@ -98,6 +98,52 @@
       "source": "crossref"
     },
     {
+      "id": "10-1016-j-optlastec-2026-117499-092c07",
+      "date": "2027-05-01",
+      "title": "Label-free multiphoton microscopy-based virtual myoepithelial immunostaining for identifying breast ductal carcinoma in situ with microinvasion",
+      "authors": "Yihui Zheng, Xiahui Han, Xuan Tao, Huaihao Zheng, Pengfei Zhao, Lianhuang Li, Liqin Zheng, Jianhua Chen, Xiaoqin Zhu, Jianxin Chen, Deyong Kang",
+      "institutions": [],
+      "journal": "Optics &amp; Laser Technology",
+      "doi": "10.1016/j.optlastec.2026.117499",
+      "url": "https://doi.org/10.1016/j.optlastec.2026.117499",
+      "oa": false,
+      "license": "",
+      "categories": [
+        "Multiphoton Microscopy",
+        "Label-Free Phase & Holographic",
+        "Oncology & Pathology"
+      ],
+      "glyph": "multiphoton",
+      "summary": "",
+      "why": "",
+      "pick": false,
+      "feature": false,
+      "fig": null,
+      "source": "crossref"
+    },
+    {
+      "id": "10-1016-j-optlastec-2026-117507-bb4c82",
+      "date": "2027-05-01",
+      "title": "Robust phase retrieval of complex-valued wavefields based on cascaded support constraints",
+      "authors": "Zhuo Wang, Yuxuan Liu, Hanxiao Zhang, Ziyang Wang, Xu Liu, Fucai Zhang",
+      "institutions": [],
+      "journal": "Optics &amp; Laser Technology",
+      "doi": "10.1016/j.optlastec.2026.117507",
+      "url": "https://doi.org/10.1016/j.optlastec.2026.117507",
+      "oa": false,
+      "license": "",
+      "categories": [
+        "Other Imaging"
+      ],
+      "glyph": "cell",
+      "summary": "",
+      "why": "",
+      "pick": false,
+      "feature": false,
+      "fig": null,
+      "source": "crossref"
+    },
+    {
       "id": "10-1016-j-optlastec-2026-117468-88d805",
       "date": "2027-04-01",
       "title": "Multi-scale detail–structure guided reconstruction with physics-informed high-fidelity weight generation for compressed hyperspectral imaging",
@@ -158,6 +204,29 @@
         "AI, Denoising & Restoration"
       ],
       "glyph": "endo",
+      "summary": "",
+      "why": "",
+      "pick": false,
+      "feature": false,
+      "fig": null,
+      "source": "crossref"
+    },
+    {
+      "id": "10-1016-j-dyepig-2026-114476-dd74c4",
+      "date": "2027-04-01",
+      "title": "10-ns-scale organic fluorescent probes: Design strategies and FLIM imaging applications",
+      "authors": "Xiaofei Tian, Jionghao Wang, Hongling Li, Qi Ai, Shenghua Zhou, Baoxiang Gao",
+      "institutions": [],
+      "journal": "Dyes and Pigments",
+      "doi": "10.1016/j.dyepig.2026.114476",
+      "url": "https://doi.org/10.1016/j.dyepig.2026.114476",
+      "oa": false,
+      "license": "",
+      "categories": [
+        "Fluorescence Lifetime & Spectral",
+        "Probes & Contrast Agents"
+      ],
+      "glyph": "flim",
       "summary": "",
       "why": "",
       "pick": false,
@@ -367,6 +436,54 @@
       ],
       "glyph": "superres",
       "summary": "Introduction: Nociception can contribute to adverse physiological responses. It activates the autonomic nervous system and changes the microcirculation. It is unclear whether this effect can be detected by the use of hyperspectral imaging (HSI). Hyperspectral imaging is an emerging technology which captures reflected and remitted light from body tissue contact free within 20 seconds. Objectives: We explore whether HSI detects nociception-induced changes in microcirculatory indices in the palm. Methods: We conducted a prospective, exploratory study with 20 healthy, awake volunteers (Registry: DRKS00034934, Ethics: S-482/2024). …",
+      "why": "",
+      "pick": false,
+      "feature": false,
+      "fig": null,
+      "source": "crossref"
+    },
+    {
+      "id": "10-1016-j-chemolab-2026-105979-12116a",
+      "date": "2027-02-01",
+      "title": "A novel method for detecting Lonicerae Japonicae Flos categories and chlorogenic acid content based on Vis-NIR hyperspectral imaging and Bayesian optimization approach",
+      "authors": "Chunlin Ji, Xueyong Qi, Xin Zhou",
+      "institutions": [],
+      "journal": "Chemometrics and Intelligent Laboratory Systems",
+      "doi": "10.1016/j.chemolab.2026.105979",
+      "url": "https://doi.org/10.1016/j.chemolab.2026.105979",
+      "oa": false,
+      "license": "",
+      "categories": [
+        "Fluorescence Lifetime & Spectral",
+        "Quantitative Analysis & Modeling"
+      ],
+      "glyph": "flim",
+      "summary": "",
+      "why": "",
+      "pick": false,
+      "feature": false,
+      "fig": null,
+      "source": "crossref"
+    },
+    {
+      "id": "10-22266-ijies2027-0131-73-3898f3",
+      "date": "2027-01-31",
+      "title": "A Hybrid GSS-CNN Pipeline for Efficient Autofocus in Robotic Bright-Field Microscopy",
+      "authors": "Heny Yuniarti, Chastine Fatichah, Riyanto Sigit, Muhammad Irfan Tam Tomo, Ratna Kusumawati",
+      "institutions": [
+        "Institut Teknologi Sepuluh Nopember",
+        "Clinical Microbiology Department"
+      ],
+      "journal": "International Journal of Intelligent Engineering and Systems",
+      "doi": "10.22266/ijies2027.0131.73",
+      "url": "https://doi.org/10.22266/ijies2027.0131.73",
+      "oa": true,
+      "license": "CC BY-SA 4.0",
+      "categories": [
+        "Miniaturized & Wearable"
+      ],
+      "glyph": "mini",
+      "summary": "Passive autofocus on low-cost robotic microscopes should find the focal plane with few motor movements. Golden section search (GSS) is reliable on unimodal focus curves but needs thirteen steps per field of view. This study adds a second stopping signal: a classifier ends the search once it recognises a focused frame with high confidence. Fifteen classifiers were compared on 71 held-out fields of view by replaying recorded focus stacks, with thresholds selected on validation data. The rule reduced search steps by 34 to 62 percent, an estimated 3.1 to 5.5 s per field instead of 8.3 s at 0.65 s per step, while 87 to 97 percent of fields were focused within 1.0 degree of the Brenner peak. …",
       "why": "",
       "pick": false,
       "feature": false,
@@ -650,6 +767,104 @@
       ],
       "glyph": "qpi",
       "summary": "Sensitive detection of microRNAs (miRNAs) without enzymatic amplification or Raman reporters remains challenging, particularly in biological samples. Here, we report an intrinsic surface-enhanced Raman scattering (SERS) method that exploits the...",
+      "why": "",
+      "tier": "notable",
+      "pick": false,
+      "feature": false,
+      "fig": null,
+      "source": "crossref"
+    },
+    {
+      "id": "10-1016-j-culher-2026-12-004-e88de8",
+      "date": "2027-01-01",
+      "title": "The HyperdocApp: Hyperspectral imaging software for the non-invasive analysis of historical documents",
+      "authors": "Francisco Moronta-Montero, Yannick Lefier, Ana Belén López-Baldomero, Miguel Ángel Martínez-Domingo, Javier Hernández-Andrés, Eva M. Valero",
+      "institutions": [],
+      "journal": "Journal of Cultural Heritage",
+      "doi": "10.1016/j.culher.2026.12.004",
+      "url": "https://doi.org/10.1016/j.culher.2026.12.004",
+      "oa": true,
+      "license": "CC BY 4.0",
+      "categories": [
+        "Fluorescence Lifetime & Spectral"
+      ],
+      "glyph": "flim",
+      "summary": "",
+      "why": "",
+      "pick": false,
+      "feature": false,
+      "fig": null,
+      "source": "crossref"
+    },
+    {
+      "id": "10-20965-jrm-2026-p1700-6edbae",
+      "date": "2026-12-20",
+      "title": "AI-Assisted In-Process Optical Imaging for Screening the Final Morphology of Laser-Induced Periodic Surface Structures",
+      "authors": "Shuhei Kodama, Taisuke Seino, Tsuzuku Hosokawa",
+      "institutions": [
+        "Tokyo City University"
+      ],
+      "journal": "Journal of Robotics and Mechatronics",
+      "doi": "10.20965/jrm.2026.p1700",
+      "url": "https://doi.org/10.20965/jrm.2026.p1700",
+      "oa": false,
+      "license": "",
+      "categories": [
+        "AI, Denoising & Restoration",
+        "Protocols & Resources"
+      ],
+      "glyph": "ai",
+      "summary": "Laser-induced periodic surface structures (LIPSSs) formed using femtosecond laser irradiation are evaluated post-process using scanning electron microscopy (SEM), which limits their direct use in measurement-driven process control. This paper proposes an artificial intelligence (AI)-assisted in-process optical image-analysis framework for screening the final LIPSS morphology on SUS304 stainless steel from images acquired during femtosecond laser irradiation. The in-process image frames were standardized through annotation removal, percentile-based intensity normalization, and fixed region-of-interest extraction after manual confirmation. …",
+      "why": "",
+      "pick": false,
+      "feature": false,
+      "fig": null,
+      "source": "crossref"
+    },
+    {
+      "id": "https-europepmc-org-article-pmc-pmc13885004-02c8c2",
+      "date": "2026-12-19",
+      "title": "Seeing in the Dark: Intelligent Fourier Light Field Imaging for Bioluminescence Microscopy",
+      "authors": "",
+      "institutions": [],
+      "journal": "ACS photonics",
+      "doi": null,
+      "url": "https://europepmc.org/article/PMC/PMC13885004",
+      "oa": true,
+      "license": "CC BY",
+      "categories": [
+        "Other Imaging"
+      ],
+      "glyph": "cell",
+      "summary": "",
+      "why": "",
+      "pick": false,
+      "feature": false,
+      "fig": null,
+      "source": "europepmc"
+    },
+    {
+      "id": "10-1021-acs-analchem-6c03488-bb88a1",
+      "date": "2026-12-19",
+      "title": "A General Framework for Low-Dose Point-Scanning Fluorescence Microscopy via Self-Supervised Sparse-Sampling Reconstruction",
+      "authors": "Wenjing Tang, Xiangcong Xu, Yiqiang Wang, Tianting Zhong, Chi Man Woo, Chuqi Yuan, Puxiang Lai, Jia Li, Junle Qu",
+      "institutions": [
+        "Shenzhen University",
+        "The Hong Kong Polytechnic University"
+      ],
+      "journal": "Analytical Chemistry",
+      "doi": "10.1021/acs.analchem.6c03488",
+      "url": "https://doi.org/10.1021/acs.analchem.6c03488",
+      "oa": false,
+      "license": "",
+      "categories": [
+        "Multiphoton Microscopy",
+        "Super-Resolution & Nanoscopy",
+        "AI, Denoising & Restoration",
+        "Neuroscience"
+      ],
+      "glyph": "multiphoton",
+      "summary": "Photodamage remains a fundamental limitation in fluorescence microscopy, restricting long-term, high-resolution, and in vivo imaging. Here, we present a self-supervised framework for low-dose point-scanning fluorescence microscopy that combines random sparse sampling with Swin Transformer masked autoencoder (Swin MAE)-based reconstruction. Using only 25% of the sampling points, the method reconstructs high-fidelity images from sparsely sampled inputs. Physical implementation of this sampling strategy would reduce the number of excitation events and may therefore reduce cumulative light exposure. …",
       "why": "",
       "tier": "notable",
       "pick": false,
@@ -1195,6 +1410,59 @@
       "feature": false,
       "fig": null,
       "source": "crossref"
+    },
+    {
+      "id": "10-1002-cyto-a-70087-c33c72",
+      "date": "2026-12-18",
+      "title": "Label-Free Characterization of Peripheral Blood Eosinophils in Eosinophilic Esophagitis Using Quantitative Phase Imaging",
+      "authors": "Bezalel I, Barnea I, Eindor-Abarbanel A, Shalem T, Moss-Ophir N, Agajany N, Broide E, Shaked NT",
+      "institutions": [
+        "School of Electrical and Computer Engineering",
+        "Shamir Medical Center",
+        "Gray Faculty of Medical and Health Sciences"
+      ],
+      "journal": "Cytometry. Part A : the journal of the International Society for Analytical Cytology",
+      "doi": "10.1002/cyto.a.70087",
+      "url": "https://doi.org/10.1002/cyto.a.70087",
+      "oa": true,
+      "license": "CC BY-NC 4.0",
+      "categories": [
+        "Endoscopy & Fiber Imaging",
+        "Label-Free Phase & Holographic",
+        "AI, Denoising & Restoration",
+        "Oncology & Pathology"
+      ],
+      "glyph": "endo",
+      "summary": "Eosinophilic esophagitis (EoE) is a chronic immune-mediated disease of the esophagus that currently requires endoscopy with biopsy for diagnosis and monitoring, creating a substantial burden in pediatric patients. Peripheral blood eosinophils are readily accessible and may carry disease-associated cellular information, yet their biophysical properties have not been explored using label-free quantitative phase imaging (QPI) in the context of EoE. In this study, we investigated whether optical path difference (OPD)-based features extracted from QPI images of peripheral blood eosinophils can reveal EoE-associated optical signatures. …",
+      "why": "",
+      "pick": false,
+      "feature": false,
+      "fig": null,
+      "source": "europepmc"
+    },
+    {
+      "id": "10-17863-cam-138034-f4ca87",
+      "date": "2026-12-18",
+      "title": "Morphology-aware super-resolution tracking reveals opposing architectures of exo-endocytic coupling",
+      "authors": "Zuzana Kadlecová, David C. Gershlick, Nicholas Bright, Alexander D Dagg, Dilip Menon, Daniel J. Fazakerley, Tiffany Lai, Conceição Pereira",
+      "institutions": [],
+      "journal": "Apollo (University of Cambridge)",
+      "doi": "10.17863/cam.138034",
+      "url": "https://doi.org/10.17863/cam.138034",
+      "oa": false,
+      "license": "",
+      "categories": [
+        "Super-Resolution & Nanoscopy",
+        "Quantitative Analysis & Modeling",
+        "Neuroscience"
+      ],
+      "glyph": "superres",
+      "summary": "Plasma membrane homeostasis requires balanced exocytosis and endocytosis, yet their coordination at the single-event level in non-neuronal cells remains unresolved. Here we present Shape2Fate, a morphology-aware deep-learning framework that detects, tracks and classifies individual exocytic and endocytic carriers in live-cell total internal reflection fluorescence structured illumination microscopy (TIRF-SIM) movies at ~100 nm resolution. Shape2Fate integrates carrier morphology and temporal dynamics to infer productive and non-productive trafficking outcomes. …",
+      "why": "",
+      "pick": false,
+      "feature": false,
+      "fig": null,
+      "source": "openalex"
     },
     {
       "id": "https-europepmc-org-article-pmc-pmc13874987-1f3c3b",
@@ -2121,6 +2389,58 @@
       "feature": false,
       "fig": null,
       "source": "arxiv"
+    },
+    {
+      "id": "10-1016-j-pdpdt-2026-105753-4e2fd9",
+      "date": "2026-12-17",
+      "title": "Longitudinal Changes in Choroidal Structure, Vascularity, and Ultra-Widefield Retinal Curvature after Small-Incision Lenticule Extraction: A Swept-Source OCT Angiography Study",
+      "authors": "Aihemaiti S, Li Y, Gao Y, Yi X",
+      "institutions": [
+        "Hospital of Xinjiang Uyghur Autonomous Region"
+      ],
+      "journal": "Photodiagnosis and photodynamic therapy",
+      "doi": "10.1016/j.pdpdt.2026.105753",
+      "url": "https://doi.org/10.1016/j.pdpdt.2026.105753",
+      "oa": true,
+      "license": "CC BY-NC-ND",
+      "categories": [
+        "OCT & OCM",
+        "Ophthalmology"
+      ],
+      "glyph": "oct",
+      "summary": "Purpose To characterise longitudinal changes in choroidal structure, choroidal vascularity, and retinal curvature during the first 3 months after small-incision lenticule extraction (SMILE). Methods Seventy-four myopic eyes (74 patients) underwent 24 × 20 mm swept-source OCT angiography (SS-OCTA) before SMILE and at 1 day, 1 week, 1 month, and 3 months postoperatively. Outcomes included choroidal thickness, three-dimensional choroidal vascular metrics, choriocapillaris vessel density, and regional Gaussian retinal curvature. Longitudinal changes were analysed using linear mixed-effects models, Bonferroni-adjusted postoperative-versus-baseline contrasts, and sensitivity analyses. …",
+      "why": "",
+      "pick": false,
+      "feature": false,
+      "fig": null,
+      "source": "europepmc"
+    },
+    {
+      "id": "10-35848-1347-4065-aed06b-b3637a",
+      "date": "2026-12-17",
+      "title": "Fabrication of void-free α-MnTe thin films by heat-assisted deposition and structural analysis",
+      "authors": "Shota Awazuhara, Isamu Arai, Shogo Kakimoto, Joe Sakai, Kunio Okimura, Hiroyuki TSUDA, Satoshi Katano, Masashi Kuwahara",
+      "institutions": [
+        "Toyo University - Kawagoe Campus",
+        "Ltd",
+        "Tokai University School of Engineering Graduate School of Engineering"
+      ],
+      "journal": "Japanese Journal of Applied Physics",
+      "doi": "10.35848/1347-4065/aed06b",
+      "url": "https://doi.org/10.35848/1347-4065/aed06b",
+      "oa": false,
+      "license": "",
+      "categories": [
+        "Other Imaging"
+      ],
+      "glyph": "cell",
+      "summary": "Optical switching devices for optical communications that utilize phase-change materials are expected to consume extremely low power because they are nonvolatile. We focused on MnTe, which exhibits low optical absorption in the communication wavelength band, and aimed to apply it as a material for such devices. In this paper, we report a sputtering method to prepare void-free α-MnTe thin films. Substrate heating during deposition was found to be effective for achieving void-free, dense α-MnTe thin films. The films were evaluated by X-ray diffraction (XRD) and scanning electron microscopy (SEM).",
+      "why": "",
+      "tier": "notable",
+      "pick": false,
+      "feature": false,
+      "fig": null,
+      "source": "crossref"
     },
     {
       "id": "10-1038-s41598-026-84227-2-4c939d",
@@ -3274,6 +3594,29 @@
       ],
       "glyph": "ai",
       "summary": "Laser Doppler Holography (LDH) is an emerging interferometric imaging technique of the choroid and the retina, that captures the dynamic behavior of blood flow with high temporal resolution, enabling quantitative assessment of retinal hemodynamics. It relies on a high acquisition frame rate (37 kHz) with a low exposure time, making each individual rendered frames strongly subjected to noise. This disturbs vascular signals and their analysis, especially for small vessels, which may be hardly visible with a signal almost indiscernible from the noise. …",
+      "why": "",
+      "tier": "notable",
+      "pick": false,
+      "feature": false,
+      "fig": null,
+      "source": "openalex"
+    },
+    {
+      "id": "10-48550-arxiv-2612-27633-50d91a",
+      "date": "2026-12-16",
+      "title": "Imaging-based contrast source inversion for biharmonic inverse scattering with phased and phaseless data",
+      "authors": "Dinh-Liem Nguyen, Nhung H. Nguyen, Thi-Phong Nguyen",
+      "institutions": [],
+      "journal": "arXiv",
+      "doi": "10.48550/arxiv.2612.27633",
+      "url": "https://doi.org/10.48550/arxiv.2612.27633",
+      "oa": false,
+      "license": "",
+      "categories": [
+        "Other Imaging"
+      ],
+      "glyph": "cell",
+      "summary": "We propose an imaging-based contrast source inversion (IB-CSI) method for quantitative reconstruction in two-dimensional biharmonic inverse scattering with phased and phaseless measurements. The key idea is to employ the imaging function not only to localize the scatterers and initialize the iterative reconstruction but also to formulate a new data equation for quantitative inversion. For phaseless measurements, we derive in closed form the leading interference term in the imaging function, which is usually treated as an error of order \\mathcal O(R-1/2). Incorporating this term into the data equation improves the asymptotic accuracy to \\mathcal O(R-1), where R is the measurement radius. …",
       "why": "",
       "tier": "notable",
       "pick": false,
@@ -7593,6 +7936,175 @@
       "source": "crossref"
     },
     {
+      "id": "10-1167-tvst-15-12-25-de28af",
+      "date": "2026-12-01",
+      "title": "Optical Coherence Tomography Angiography-Derived Depth Contrast Index for Exploratory Corneal Neovascularization Phenotyping: Proof-of-Concept Study",
+      "authors": "Liu Y, Wang Z, Wen X, Wang W, Tan Y, Feng C, Lin T, Gong L",
+      "institutions": [
+        "Eye Institute and Department of Ophthalmology",
+        "NHC Key Laboratory of Myopia and Related Eye Diseases",
+        "Shanghai Research Center of Ophthalmology and Optometry"
+      ],
+      "journal": "Translational vision science & technology",
+      "doi": "10.1167/tvst.15.12.25",
+      "url": "https://doi.org/10.1167/tvst.15.12.25",
+      "oa": false,
+      "license": "",
+      "categories": [
+        "OCT & OCM",
+        "Ophthalmology"
+      ],
+      "glyph": "oct",
+      "summary": "",
+      "why": "",
+      "pick": false,
+      "feature": false,
+      "fig": null,
+      "source": "europepmc"
+    },
+    {
+      "id": "10-1167-tvst-15-12-28-cba072",
+      "date": "2026-12-01",
+      "title": "OCT Radiomics Texture Analysis Reveals Distinct Choroidal Biomarkers in Dry and Wet Age-Related Macular Degeneration",
+      "authors": "Krusz ED, Williamson RC, Sadeghi E, Vupparaboina KK, Bollepalli SC, Ibrahim MN, Valsecchi N, Zarnegar A, Sahel JA, Chhablani J",
+      "institutions": [
+        "University of Pittsburgh",
+        "University of Pittsburgh Medical Center"
+      ],
+      "journal": "Translational vision science & technology",
+      "doi": "10.1167/tvst.15.12.28",
+      "url": "https://doi.org/10.1167/tvst.15.12.28",
+      "oa": false,
+      "license": "",
+      "categories": [
+        "OCT & OCM",
+        "Ophthalmology"
+      ],
+      "glyph": "oct",
+      "summary": "",
+      "why": "",
+      "pick": false,
+      "feature": false,
+      "fig": null,
+      "source": "europepmc"
+    },
+    {
+      "id": "10-1167-tvst-15-12-7-2e80fa",
+      "date": "2026-12-01",
+      "title": "Cross-Device Field-of-View Scale Differences in Clinical OCT Angiography: Phantom Calibration and Large-Scale Clinical Validation",
+      "authors": "Zhang Y, Gong Z, Le VH, Kumar BS, Shi Y, Wang S, Jiang Y, Duong C, Henry S, Yun CS, Wu Y, Lee AY, Lee CS, Wang RK",
+      "institutions": [
+        "University of Washington",
+        "Washington University in St. Louis"
+      ],
+      "journal": "Translational vision science & technology",
+      "doi": "10.1167/tvst.15.12.7",
+      "url": "https://doi.org/10.1167/tvst.15.12.7",
+      "oa": true,
+      "license": "CC BY-NC-ND",
+      "categories": [
+        "OCT & OCM",
+        "Cardiovascular & Hemodynamics"
+      ],
+      "glyph": "oct",
+      "summary": "",
+      "why": "",
+      "pick": false,
+      "feature": false,
+      "fig": null,
+      "source": "europepmc"
+    },
+    {
+      "id": "10-1016-j-micron-2026-104165-636e44",
+      "date": "2026-12-01",
+      "title": "Waveguide-based Darkfield (WDF) Microscopy for Wafer Edge Metrology and Inspection",
+      "authors": "Heebum Chun, Kuan Lu, ChaBum Lee",
+      "institutions": [],
+      "journal": "Micron",
+      "doi": "10.1016/j.micron.2026.104165",
+      "url": "https://doi.org/10.1016/j.micron.2026.104165",
+      "oa": false,
+      "license": "",
+      "categories": [
+        "Label-Free Phase & Holographic"
+      ],
+      "glyph": "qpi",
+      "summary": "",
+      "why": "",
+      "pick": false,
+      "feature": false,
+      "fig": null,
+      "source": "crossref"
+    },
+    {
+      "id": "10-1016-j-mimet-2026-107823-5506f7",
+      "date": "2026-12-01",
+      "title": "Automated quantification of microcystis cells using sonication pretreatment and high-throughput microscopy with mask R-CNN instance segmentation",
+      "authors": "Younseong Kim, Minji Park, Jonguk Choi, In-Chan Choi, Hyunji Joo, Yoonhae Cho, JayJung Lee, Su Min Sohn, Taein Kim, Chang-Min Kim, Sungjong Lee",
+      "institutions": [],
+      "journal": "Journal of Microbiological Methods",
+      "doi": "10.1016/j.mimet.2026.107823",
+      "url": "https://doi.org/10.1016/j.mimet.2026.107823",
+      "oa": false,
+      "license": "",
+      "categories": [
+        "AI, Denoising & Restoration"
+      ],
+      "glyph": "ai",
+      "summary": "",
+      "why": "",
+      "pick": false,
+      "feature": false,
+      "fig": null,
+      "source": "crossref"
+    },
+    {
+      "id": "10-1016-j-oooo-2026-12-009-19aad7",
+      "date": "2026-12-01",
+      "title": "Diagnostic Accuracy of Optical Coherence Tomography (OCT) For Detection of Oral Epithelial Dysplasia in Oral Potentially Malignant Disorders (OPMDs): A Systematic Review and Exploratory Meta-Analysis",
+      "authors": "Kumar Chandan Srivastava, Deepti Shrivastava, Saibaba Mahalakshmi, Mohammad Khursheed Alam, Khalid AlJohani",
+      "institutions": [],
+      "journal": "Oral Surgery, Oral Medicine, Oral Pathology and Oral Radiology",
+      "doi": "10.1016/j.oooo.2026.12.009",
+      "url": "https://doi.org/10.1016/j.oooo.2026.12.009",
+      "oa": false,
+      "license": "",
+      "categories": [
+        "OCT & OCM"
+      ],
+      "glyph": "oct",
+      "summary": "",
+      "why": "",
+      "pick": false,
+      "feature": false,
+      "fig": null,
+      "source": "crossref"
+    },
+    {
+      "id": "10-1016-j-ejrad-2026-113401-678145",
+      "date": "2026-12-01",
+      "title": "Beyond the AI algorithm: a snapshot review of the OpenAI-Mixpanel security incident and implications for clinical imaging systems",
+      "authors": "Albert D Piersson, MaryJane Obijuru, Casper David van Laar, Oluwatomiwa Kukoyi, Anthony K. Nkwocha",
+      "institutions": [],
+      "journal": "European Journal of Radiology",
+      "doi": "10.1016/j.ejrad.2026.113401",
+      "url": "https://doi.org/10.1016/j.ejrad.2026.113401",
+      "oa": false,
+      "license": "",
+      "categories": [
+        "AI, Denoising & Restoration",
+        "Clinical Translation",
+        "Reviews"
+      ],
+      "glyph": "ai",
+      "summary": "",
+      "why": "",
+      "pick": false,
+      "feature": false,
+      "fig": null,
+      "source": "crossref"
+    },
+    {
       "id": "10-1364-boe-619830-d3f03f",
       "date": "2026-11-05",
       "title": "Extraction of thin orthokeratology lens surfaces in spectral-domain OCT using prior-guided signed-distance regression",
@@ -7834,8 +8346,39 @@
       "feature": false,
       "fig": null,
       "source": "europepmc"
+    },
+    {
+      "id": "10-1186-s13040-026-00592-8-feb78e",
+      "date": "2026-08-04",
+      "title": "Optical coherence tomographic retinal differences across stages of chronic kidney disease",
+      "authors": "Ghosh SK, Malik R, Khandoker AH",
+      "institutions": [
+        "Khalifa University",
+        "King Khaled Eye Specialist Hospital & Research Centre"
+      ],
+      "journal": "BioData mining",
+      "doi": "10.1186/s13040-026-00592-8",
+      "url": "https://doi.org/10.1186/s13040-026-00592-8",
+      "oa": true,
+      "license": "CC BY",
+      "categories": [
+        "OCT & OCM",
+        "Probes & Contrast Agents",
+        "Ophthalmology"
+      ],
+      "glyph": "oct",
+      "summary": "Objective To investigate the association between chronic kidney disease (CKD) severity and macular retinal structural differences measured by spectral-domain optical coherence tomography (SD-OCT), and to determine whether layer- and sector-specific retinal thinning patterns reflect systemic microvascular involvement. Methods In this cross-sectional study of 1,515 participants with CKD from the UK Biobank, individuals were classified as CKD stages 1-2 or stages 3-5 according to KDIGO guidelines. Macular thickness was assessed across Early Treatment of Diabetic Retinopathy Study (ETDRS) sectors and segmented retinal layers. …",
+      "why": "",
+      "pick": false,
+      "feature": false,
+      "fig": {
+        "src": "figs/10-1186-s13040-026-00592-8-feb78e.jpg",
+        "kind": "figure",
+        "credit": "CC BY · via link.springer.com"
+      },
+      "source": "europepmc"
     }
   ],
   "removed": [],
-  "updated": "2026-12-19"
+  "updated": "2026-12-20"
 }
