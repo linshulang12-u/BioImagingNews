@@ -1,0 +1,164 @@
+{
+  "id": "2026-12-21",
+  "number": 8,
+  "date": "2026-12-21",
+  "window": [
+    "2026-12-21",
+    "2026-12-21"
+  ],
+  "articles": [
+    {
+      "id": "10-1177-11206721261518012-55e864",
+      "date": "2026-12-19",
+      "title": "An exploratory OCT-based severity scoring system for type 2 macular telangiectasia",
+      "authors": "Ramesh Venkatesh, Karishma Tendulkar, Priyanka Gandhi, Prathiba Hande, Vishma Prabhu, Sumit Randhir Singh",
+      "institutions": [
+        "Narayana Nethralaya",
+        "University of Pittsburgh"
+      ],
+      "journal": "European Journal of Ophthalmology",
+      "doi": "10.1177/11206721261518012",
+      "url": "https://doi.org/10.1177/11206721261518012",
+      "oa": false,
+      "license": "",
+      "categories": [
+        "OCT & OCM",
+        "Ophthalmology"
+      ],
+      "glyph": "oct",
+      "summary": "Purpose To develop an exploratory optical coherence tomography (OCT)-based structural score for type 2 macular telangiectasia (MacTel) and examine its association with concurrent best-corrected visual acuity (BCVA) in a development cohort and an independent cohort. Methods This retrospective dual-center study used a cross-sectional analysis of repeated observations collected during longitudinal follow-up. The development cohort in India comprised 973 OCT examinations from 110 eyes of 55 patients. Fourteen predefined OCT features were evaluated to derive a weighted structural score and three proposed severity categories. …",
+      "why": "",
+      "pick": false,
+      "feature": false,
+      "fig": null,
+      "source": "openalex"
+    },
+    {
+      "id": "10-1021-acs-inorgchem-6c02185-fcf71f",
+      "date": "2026-12-19",
+      "title": "Distinguishing Plasmonic Hot-Carrier Generation and Photothermal Heating Effects in Plasmonic Nanoantennas",
+      "authors": "Sivalingam Muthu Mariappan, C. Kanagaraj, Nandana Sadanandan, O. K. Athulya, Navaneethan Mani, J Archana",
+      "institutions": [
+        "SRM Institute of Science and Technology"
+      ],
+      "journal": "Inorganic Chemistry",
+      "doi": "10.1021/acs.inorgchem.6c02185",
+      "url": "https://doi.org/10.1021/acs.inorgchem.6c02185",
+      "oa": false,
+      "license": "",
+      "categories": [
+        "Probes & Contrast Agents"
+      ],
+      "glyph": "probe",
+      "summary": "In this work, we present a framework to qualitatively distinguish (i) hot-carrier-driven and (ii) photothermal heating effects in different plasmonic nanostructures through contact potential difference (CPD) obtained from Kelvin probe force microscopy (KPFM) and wavelength-dependent I–V measurements. The markedly enhanced CPD in Ag{111} nanoprisms (547 mV) compared with Ag nanoparticles (220 mV) is consistent with the higher density of surface electrons available for potential conversion of LSPR into hot carriers. Furthermore, the asymmetric charge distribution at the sharp edges of Ag{111} facets confines intense electromagnetic hot spots, thereby favoring hot-carrier-driven processes. …",
+      "why": "",
+      "tier": "notable",
+      "pick": false,
+      "feature": false,
+      "fig": null,
+      "source": "openalex"
+    },
+    {
+      "id": "10-64898-2026-12-11-773408-a5fc16",
+      "date": "2026-12-15",
+      "title": "Intravital imaging reveals intermittent sperm transport and luminal dynamics in the mouse testis and proximal epididymis",
+      "authors": "Liu S, Sakai T, Cao G, Akiyama K, Omotehara T, Itoh M, Takashima S, Hirashima T",
+      "institutions": [
+        "National University of Singapore",
+        "Shinshu University",
+        "Tokyo Medical University"
+      ],
+      "journal": "bioRxiv",
+      "doi": "10.64898/2026.12.11.773408",
+      "url": "https://doi.org/10.64898/2026.12.11.773408",
+      "oa": false,
+      "license": "",
+      "categories": [
+        "Multiphoton Microscopy"
+      ],
+      "glyph": "multiphoton",
+      "summary": "Before acquiring progressive motility, sperm are transported by luminal fluid, yet how this process takes place within living reproductive tissues remains poorly understood. Here, using intravital two-photon microscopy and quantitative image analysis, we characterize sperm transport and associated tissue dynamics in mouse seminiferous tubules and the epididymal initial segment. In seminiferous tubules, contractions coincide with sperm flagellar reorientation, with distinct responses between convoluted and relatively straight regions. …",
+      "why": "",
+      "pick": false,
+      "feature": false,
+      "fig": null,
+      "source": "europepmc"
+    },
+    {
+      "id": "10-1167-tvst-15-12-21-7cd646",
+      "date": "2026-12-01",
+      "title": "Early Retinal and Peripapillary Microvascular Changes in Thyroid Eye Disease With Preserved Visual Fields Using OCT Angiography",
+      "authors": "Lai YF, Lin TY, Yang YT, Lee LC, Chien KH",
+      "institutions": [
+        "Tri-Service General Hospital Penghu Branch",
+        "Tri-Service General Hospital",
+        "College of Medicine"
+      ],
+      "journal": "Translational vision science & technology",
+      "doi": "10.1167/tvst.15.12.21",
+      "url": "https://doi.org/10.1167/tvst.15.12.21",
+      "oa": true,
+      "license": "CC BY-NC-ND",
+      "categories": [
+        "OCT & OCM",
+        "Ophthalmology"
+      ],
+      "glyph": "oct",
+      "summary": "",
+      "why": "",
+      "pick": false,
+      "feature": false,
+      "fig": null,
+      "source": "europepmc"
+    },
+    {
+      "id": "10-1016-j-aiia-2026-12-004-b5ca0b",
+      "date": "2026-12-01",
+      "title": "A review: deep learning application on early-stage plant disease identification through close-range hyperspectral imaging",
+      "authors": "Braja Manggala, Sehun Jang, Muhammad Akbar Andi Arief, Hangi Kim, Byoung-Kwan Cho",
+      "institutions": [],
+      "journal": "Artificial Intelligence in Agriculture",
+      "doi": "10.1016/j.aiia.2026.12.004",
+      "url": "https://doi.org/10.1016/j.aiia.2026.12.004",
+      "oa": true,
+      "license": "CC BY-NC-ND 4.0",
+      "categories": [
+        "Fluorescence Lifetime & Spectral",
+        "AI, Denoising & Restoration",
+        "Microbiology & Plants",
+        "Reviews"
+      ],
+      "glyph": "flim",
+      "summary": "",
+      "why": "",
+      "pick": false,
+      "feature": false,
+      "fig": null,
+      "source": "crossref"
+    },
+    {
+      "id": "10-1016-j-cclet-2026-113819-9bfde6",
+      "date": "2026-12-01",
+      "title": "Near-infrared excitable persistent phosphorescence nanoclusters for deep-tissue bioimaging",
+      "authors": "Weijia Huang, Kaimin Zhang, Qirui Zhang, Xiaoyu Ji, Tingting Wang, Wenqing Yan, Zhen Zhang, Zhiyong Yang, Huahua Huang, Wei Qin",
+      "institutions": [],
+      "journal": "Chinese Chemical Letters",
+      "doi": "10.1016/j.cclet.2026.113819",
+      "url": "https://doi.org/10.1016/j.cclet.2026.113819",
+      "oa": false,
+      "license": "",
+      "categories": [
+        "Adaptive Optics & Deep Tissue"
+      ],
+      "glyph": "ao",
+      "summary": "",
+      "why": "",
+      "pick": false,
+      "feature": false,
+      "fig": null,
+      "source": "crossref"
+    }
+  ],
+  "removed": [],
+  "updated": "2026-12-21"
+}
