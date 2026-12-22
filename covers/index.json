@@ -568,5 +568,25 @@
     "src": "covers/nature-computational-science.jpg",
     "kind": "cover",
     "credit": "Journal cover · Nature Computational Science"
+  },
+  "jetp letters": {
+    "src": "covers/jetp-letters.jpg",
+    "kind": "cover",
+    "credit": "Journal cover · JETP Letters"
+  },
+  "combustion, explosion, and shock waves": {
+    "src": "covers/combustion-explosion-and-shock-waves.jpg",
+    "kind": "cover",
+    "credit": "Journal cover · Combustion, Explosion, and Shock Waves"
+  },
+  "light: advanced manufacturing": {
+    "src": "covers/light-advanced-manufacturing.jpg",
+    "kind": "cover",
+    "credit": "Journal cover · Light: Advanced Manufacturing"
+  },
+  "materials advances": {
+    "src": "covers/materials-advances.jpg",
+    "kind": "cover",
+    "credit": "Journal cover · Materials Advances"
   }
 }
