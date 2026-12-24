@@ -588,5 +588,10 @@
     "src": "covers/materials-advances.jpg",
     "kind": "cover",
     "credit": "Journal cover · Materials Advances"
+  },
+  "advances in experimental medicine and biology": {
+    "src": "covers/advances-in-experimental-medicine-and-biology.jpg",
+    "kind": "cover",
+    "credit": "Journal cover · Advances in experimental medicine and biology"
   }
 }
