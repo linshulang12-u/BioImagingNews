@@ -4,7 +4,7 @@
   "date": "2026-12-21",
   "window": [
     "2026-12-21",
-    "2026-12-25"
+    "2026-12-26"
   ],
   "articles": [
     {
@@ -419,6 +419,33 @@
       "feature": false,
       "fig": null,
       "source": "crossref"
+    },
+    {
+      "id": "10-1021-acs-analchem-6c04902-8cc864",
+      "date": "2026-12-25",
+      "title": "RNA Imaging and Spatial Distribution Analysis by Expansion Microscopy Using an All-in-One Switchable FISH Platform",
+      "authors": "Wan Y, Li Y, Xia W, Hu Z, Lin J, Li D, Hu W, Du S, Zou Z, Yang R",
+      "institutions": [
+        "Institute of Interdisciplinary Studies"
+      ],
+      "journal": "Analytical chemistry",
+      "doi": "10.1021/acs.analchem.6c04902",
+      "url": "https://doi.org/10.1021/acs.analchem.6c04902",
+      "oa": false,
+      "license": "",
+      "categories": [
+        "Super-Resolution & Nanoscopy",
+        "Confocal & Widefield Fluorescence",
+        "Probes & Contrast Agents",
+        "Cell Biology"
+      ],
+      "glyph": "superres",
+      "summary": "Expansion microscopy (ExM) enables spatially resolved RNA imaging using conventional fluorescence microscopes by physically expanding biological specimens. Nevertheless, efficient RNA anchoring and background fluorescence remain important considerations for ExM-based RNA imaging. Here, we present a post-expansion fluorescent in situ hybridization strategy, termed TexFISH, for spatial imaging of RNA in cells and tissue. A multifunctional triple-helix DNA molecular switch is constructed by integrating acrylamide-mediated gel anchoring, sequence-programmable target recognition, and target-activated fluorescence switching within a unified molecular scaffold. …",
+      "why": "",
+      "pick": false,
+      "feature": false,
+      "fig": null,
+      "source": "europepmc"
     },
     {
       "id": "10-1021-acsnano-6c19744-8394c0",
@@ -929,6 +956,120 @@
       ],
       "glyph": "multiphoton",
       "summary": "Efficient second-order frequency conversion in thin-film lithium niobate (TFLN) is a cornerstone of integrated nonlinear photonics. However, high-efficiency TFLN nonlinear devices typically rely on poling or direct lithium niobate etching, which increases fabrication complexity and limits process compatibility. Here, a refractive-index-engineered silicon-rich nitride (SRN)-loaded etchless TFLN waveguide is demonstrated for efficient poling-free second-harmonic generation (SHG) and sum-frequency generation (SFG). …",
+      "why": "",
+      "pick": false,
+      "feature": false,
+      "fig": null,
+      "source": "crossref"
+    },
+    {
+      "id": "10-1364-opticaopen-35484868-v1-42c623",
+      "date": "2026-12-24",
+      "title": "Agent-Supervised Closed-Loop Control of a Deformable Mirror Based on Shack-Hartmann Wavefront Sensing",
+      "authors": "Donghan Ma, Xudong Sun, Rongxue Quan, Zhaochao Xu, Xiangmin Hu",
+      "institutions": [
+        "Dalian University of Technology",
+        "Harbin Institute of Technology",
+        "Dalian Institute of Chemical Physics"
+      ],
+      "journal": "",
+      "doi": "10.1364/opticaopen.35484868.v1",
+      "url": "https://doi.org/10.1364/opticaopen.35484868.v1",
+      "oa": false,
+      "license": "",
+      "categories": [
+        "Adaptive Optics & Deep Tissue",
+        "Neuroscience"
+      ],
+      "glyph": "ao",
+      "summary": "In adaptive-optics (AO)-assisted biological microscopy, precise control of deformable mirrors (DMs) remains a persistent challenge. Moreover, sensor failures and actuation-voltage overrange pose risks to DM hardware, necessitating sophisticated programming for automatic state monitoring and real-time correction. Here, we present an agent-supervised closed-loop control framework for a 61-actuator piezoelectric DM based on Shack-Hartmann wavefront sensing. …",
+      "why": "",
+      "tier": "notable",
+      "pick": false,
+      "feature": false,
+      "fig": {
+        "src": "covers/journal.jpg",
+        "kind": "cover",
+        "credit": "Journal cover · "
+      },
+      "source": "openalex"
+    },
+    {
+      "id": "10-1093-nsr-nwag792-433001",
+      "date": "2026-12-24",
+      "title": "Ultrafast dynamic computing for machine vision with nonlinear analog network",
+      "authors": "Huanyu Zhang, Ziwei Zhang, Yinhui Qiao, Songyu Li, Peng Zhou, Xiaoyong Xue, Hangwen Guo, Weichao Yu, Jian Shen",
+      "institutions": [
+        "Fudan University",
+        "State Key Laboratory of Surface Physics",
+        "Shanghai Research Center for Quantum Sciences"
+      ],
+      "journal": "National Science Review",
+      "doi": "10.1093/nsr/nwag792",
+      "url": "https://doi.org/10.1093/nsr/nwag792",
+      "oa": true,
+      "license": "CC BY",
+      "categories": [
+        "AI, Denoising & Restoration",
+        "Neuroscience"
+      ],
+      "glyph": "ai",
+      "summary": "With the continuous enhancement of image resolution and video frame rate, machine vision technology has become a typical data-intensive application, posing significant challenges to processing speed and efficiency [1–5]. To achieve modern advanced applications such as edge-preserving denoising, details enhancement and high dynamic range (HDR) imaging, dynamic computing based on edge-preserved filters plays a vital role. However, owing to the high computing complexity, current hardware platforms can only achieve millisecond-level computing speed at megapixel level. …",
+      "why": "",
+      "pick": false,
+      "feature": false,
+      "fig": null,
+      "source": "openalex"
+    },
+    {
+      "id": "10-3390-a0004785503-bab913",
+      "date": "2026-12-24",
+      "title": "An Exemplar-Pair Algorithm for Label-Free Calibrated Uncertainty in Zero-Shot Microscopy Denoising",
+      "authors": "Shahzada Nafees ur Rehman, Fawad Salam Khan, Wai Yie Leong, Muhammad Habib",
+      "institutions": [
+        "Air University",
+        "INTI International University",
+        "University Institute of Information Technology"
+      ],
+      "journal": "Algorithms",
+      "doi": "10.3390/a0004785503",
+      "url": "https://doi.org/10.3390/a0004785503",
+      "oa": true,
+      "license": "CC BY 4.0",
+      "categories": [
+        "Confocal & Widefield Fluorescence",
+        "Label-Free Phase & Holographic",
+        "AI, Denoising & Restoration",
+        "Protocols & Resources"
+      ],
+      "glyph": "qpi",
+      "summary": "Deep denoisers restore fluorescence microscopy images well. Their error bars, however, fail when the microscope changes and recalibrating them needs ground truth that biologists cannot collect. We show that a few extra frames of the same field are enough. Their mean is an independent target and their spread measures the noise, so together they give an unbiased estimate of the squared error of any restoration, for pixels and for regions. We turn this into exemplar-pair calibration (EPC), a registered version (EPC-R) robust to drift and bleaching and an m-frame version whose number of frames is chosen without labels. …",
+      "why": "",
+      "pick": false,
+      "feature": false,
+      "fig": null,
+      "source": "crossref"
+    },
+    {
+      "id": "10-1021-acsami-6c21357-cbefb5",
+      "date": "2026-12-24",
+      "title": "Universal Salt-Assisted Chemical Vapor Deposition of Transition Metal Dichalcogenides and Their Residue-Free van der Waals Heterostructure via a Two-Step Wet Transfer",
+      "authors": "Bing Liu, Zhenyu Liu, Zhenyu Yang, Jueyu Liang, Jing Ma, Siguang Ma",
+      "institutions": [
+        "Ji Hua Laboratory",
+        "Northeastern University",
+        "Aerospace Information Technology University"
+      ],
+      "journal": "ACS Applied Materials &amp; Interfaces",
+      "doi": "10.1021/acsami.6c21357",
+      "url": "https://doi.org/10.1021/acsami.6c21357",
+      "oa": false,
+      "license": "",
+      "categories": [
+        "Probes & Contrast Agents"
+      ],
+      "glyph": "probe",
+      "summary": "Two-dimensional (2D) transition metal dichalcogenides (TMDs) and their van der Waals (vdW) vertical heterostructures are promising for new electronics and optoelectronics, yet the controlled synthesis and clean interfaces remain challenging. Here, we report a universal single-zone salt-assisted chemical vapor deposition (SACVD) method using Na2MoO4 (or Na2WO4) and ZnS (or ZnSe) to grow MoSe2, WSe2, MoS2, and WS2. Switching the substrate configuration from vertical to horizontal increases the local chalcogen concentration and boosts TMD nucleation and spatial uniformity, yielding high coverage. …",
       "why": "",
       "pick": false,
       "feature": false,
@@ -1664,6 +1805,59 @@
       "glyph": "qpi",
       "summary": "Immune cells in blood change in response to tumors, which makes peripheral blood mononuclear cells (PBMCs) an attractive target for liquid biopsy. Reading their molecular state usually requires sorting and labeling, which can alter the cells. Here, we report a sensor that captures immune cells directly from unsorted PBMCs and reads them in place by label-free surface-enhanced Raman spectroscopy (SERS). Black silicon (b-Si) made by metal-assisted chemical etching was decorated with gold nanoparticles (AuNPs; 24.1 ± 8.8 nm, 113 particles/µm2) by galvanic displacement and functionalized with anti-CD4 or anti-CD86 antibodies through a thiol-PEG layer. …",
       "why": "",
+      "pick": false,
+      "feature": false,
+      "fig": null,
+      "source": "crossref"
+    },
+    {
+      "id": "10-48550-arxiv-2612-38098-369a01",
+      "date": "2026-12-23",
+      "title": "MIMIR: Self-Supervised Whole-Slide Image Registration in Foundation-Model Feature Space",
+      "authors": "Roman Kinakh, Irene Felipe, Francisco X. Real, Dariusz Lachowski, Arrate Muñoz‐Barrutia",
+      "institutions": [
+        "Universidad Carlos III de Madrid"
+      ],
+      "journal": "arXiv",
+      "doi": "10.48550/arxiv.2612.38098",
+      "url": "https://doi.org/10.48550/arxiv.2612.38098",
+      "oa": false,
+      "license": "",
+      "categories": [
+        "AI, Denoising & Restoration",
+        "Oncology & Pathology"
+      ],
+      "glyph": "ai",
+      "summary": "We present MIMIR (Multiple Instance Microscopy Image Registration), a deep learning method that registers whole-slide images in the feature space of a frozen pathology foundation model (UNI). Its clone-warp-re-embed (CWR) training recipe creates registration pairs with known deformations from single slides, so training needs no serial sections or landmark annotations. Trained on 843 hematoxylin and eosin slides, MIMIR lowers the mean target registration error on the Kartasalo prostate stack from 27.3 micrometers after affine pre-registration to 13.6 micrometers, and without its stack prior the accumulated error from 323 to 107 micrometers. …",
+      "why": "",
+      "pick": false,
+      "feature": false,
+      "fig": null,
+      "source": "openalex"
+    },
+    {
+      "id": "10-3390-asi0004672353-75b6b1",
+      "date": "2026-12-23",
+      "title": "A Lifecycle-Based Governance, Risk, and Compliance Framework for Trustworthy AI in U.S. Digital Health Systems",
+      "authors": "Aanuoluwapo Adekoya, Ashiat Adeogun, Misa Faezipour",
+      "institutions": [
+        "College of Basic and Applied Sciences",
+        "Middle Tennessee State University"
+      ],
+      "journal": "Applied System Innovation",
+      "doi": "10.3390/asi0004672353",
+      "url": "https://doi.org/10.3390/asi0004672353",
+      "oa": true,
+      "license": "CC BY 4.0",
+      "categories": [
+        "AI, Denoising & Restoration",
+        "Clinical Translation",
+        "Reviews"
+      ],
+      "glyph": "ai",
+      "summary": "Healthcare organizations adopting artificial intelligence (AI) need to bring clinical validation, cybersecurity, privacy, and regulatory evidence together when deciding whether and how to deploy a system. We developed a governance, risk, and compliance (GRC) framework for U.S. digital health systems through a targeted narrative synthesis of research literature, regulations, standards, and guidance. The framework maps six domains—governance, risk management, cybersecurity, privacy, compliance, and AI trustworthiness—to five lifecycle stages: data collection, development and data preparation, validation, deployment, and post-deployment monitoring. …",
+      "why": "",
+      "tier": "notable",
       "pick": false,
       "feature": false,
       "fig": null,
@@ -3831,6 +4025,34 @@
       "source": "crossref"
     },
     {
+      "id": "10-48550-arxiv-2612-35691-57662b",
+      "date": "2026-12-21",
+      "title": "High-speed volumetric measurement in transparent soft solids with application to fracture",
+      "authors": "Xinyue Wei, Chenzhuo Li, John Martin Kolinski",
+      "institutions": [
+        "École Polytechnique Fédérale de Lausanne",
+        "Aix-Marseille Université",
+        "Institut Universitaire des Systèmes Thermiques Industriels"
+      ],
+      "journal": "arXiv",
+      "doi": "10.48550/arxiv.2612.35691",
+      "url": "https://doi.org/10.48550/arxiv.2612.35691",
+      "oa": false,
+      "license": "",
+      "categories": [
+        "Light-Sheet & Oblique Plane",
+        "Quantitative Analysis & Modeling"
+      ],
+      "glyph": "lightsheet",
+      "summary": "Many rapidly evolving processes in soft materials involve three-dimensional geometry and mechanical fields that cannot be fully resolved by conventional imaging methods. This challenge is particularly critical in fracture, where crack surfaces, surrounding displacement fields, and mechanical response evolve simultaneously during propagation. This study aims to design and validate an integrated platform for high-speed volumetric measurement of transparent soft solids, with application to fracture experiments. The platform combines scanning light-sheet microscopy and controlled mechanical loading to acquire high-speed volumetric image stacks of transparent soft samples during deformation. …",
+      "why": "",
+      "tier": "notable",
+      "pick": false,
+      "feature": false,
+      "fig": null,
+      "source": "openalex"
+    },
+    {
       "id": "10-1002-advs-79286-7d0488",
       "date": "2026-12-20",
       "title": "Soft Snakes in Complex Three‐Dimensional Environments: A Computational Framework for Bio‐Inspired Learning and Navigation",
@@ -4219,6 +4441,35 @@
       "source": "crossref"
     },
     {
+      "id": "10-2478-forj-2026-0019-dae0e8",
+      "date": "2026-12-15",
+      "title": "Methodological considerations in close-range hyperspectral imaging for high-throughput phenotyping of drought responses in Populus tremula",
+      "authors": "Olusegun Olaitan Akinyemi, Lars Granlund, Sari Kontunen-Soppela, Kristiina Himanen, Jaroslav Čepl, Jan Stejskal, Jiří Korecký, Ivana Tomášková, Milan Lstibůrek, Markku Keinänen",
+      "institutions": [
+        "Norwegian University of Life Sciences",
+        "University of Eastern Finland",
+        "Helsinki Institute of Life Science"
+      ],
+      "journal": "Central European Forestry Journal",
+      "doi": "10.2478/forj-2026-0019",
+      "url": "https://doi.org/10.2478/forj-2026-0019",
+      "oa": true,
+      "license": "CC BY 4.0",
+      "categories": [
+        "Fluorescence Lifetime & Spectral",
+        "Miniaturized & Wearable",
+        "Instrumentation & Optical Design",
+        "Microbiology & Plants"
+      ],
+      "glyph": "flim",
+      "summary": "High-throughput plant phenotyping (HTPP) has become a valuable tool for evaluating the performance and stress resilience of crops and forest tree species. The application of imaging techniques in HTPP allows for non-invasive, time-resolved monitoring of stress-related phenotypic traits, early stress detection, and the selection of tolerant geno-types. This study presents a methodological approach to complement an existing high-throughput plant phenotyping facility by integrating a portable hyperspectral camera with a 400–1,000 nm wavelength range for drought stress and recovery monitoring. …",
+      "why": "",
+      "pick": false,
+      "feature": false,
+      "fig": null,
+      "source": "crossref"
+    },
+    {
       "id": "10-26434-chemrxiv-15013788-v2-c1e4c5",
       "date": "2026-12-10",
       "title": "Limits of the Photon-Assisted Tunneling Model for Lightwave-Driven Scanning Tunneling Microscopy of Adsorbates",
@@ -4241,6 +4492,36 @@
       "pick": false,
       "feature": false,
       "fig": null,
+      "source": "openalex"
+    },
+    {
+      "id": "https-ph04-tci-thaijo-org-index-php-tee-j-article-view-16512-75c434",
+      "date": "2026-12-09",
+      "title": "Multilevel Operating-Condition Assessment of an Educational Building’s Electrical Distribution System Using Integrated IoT Monitoring and Thermal Imaging",
+      "authors": "Jakkaphan Chuphuean, Sasitorn Tangorn, Santi Karisan",
+      "institutions": [
+        "Rajamangala University of Technology Srivijaya"
+      ],
+      "journal": "Thailand Electrical Engineering Journal (TEEJ)",
+      "doi": null,
+      "url": "https://ph04.tci-thaijo.org/index.php/TEE_J/article/view/16512",
+      "oa": true,
+      "license": "CC BY-NC-ND",
+      "categories": [
+        "Probes & Contrast Agents",
+        "Neuroscience"
+      ],
+      "glyph": "probe",
+      "summary": "This study proposes a multilevel framework for assessing an electrical distribution system in an industrial technology teaching building at Rajamangala University of Technology Srivijaya. Buildinglevel Internet of Things (IoT) data were integrated with voltage, current, and temperature measurements at five main circuit breaker locations from 13 August to 8 September 2026. Of 196 field observations, 177 (90.3%) were matched with IoT data within ±5 min. Maximum phase currents for phases A, B, and C were 77.2, 84.1, and 89.0A, respectively, with a maximum voltage deviation of 4.93%. …",
+      "why": "",
+      "tier": "notable",
+      "pick": false,
+      "feature": false,
+      "fig": {
+        "src": "covers/thailand-electrical-engineering-journal-teej.jpg",
+        "kind": "cover",
+        "credit": "Journal cover · Thailand Electrical Engineering Journal (TEEJ)"
+      },
       "source": "openalex"
     },
     {
@@ -5023,6 +5304,32 @@
       "source": "crossref"
     },
     {
+      "id": "10-3724-ope-20263423-3639-3a2ed4",
+      "date": "2026-12-01",
+      "title": "Registration-based UV-visible dual-channel imaging and cross-distance quantitative characterization of air discharges",
+      "authors": "Wenrong SI, ZHAO Yingying, Chenzhao FU, Rong Xiao, LI Ben, Yang LI, Yiting YU",
+      "institutions": [
+        "Northwestern Polytechnical University"
+      ],
+      "journal": "Optics and Precision Engineering",
+      "doi": "10.3724/ope.20263423.3639",
+      "url": "https://doi.org/10.3724/ope.20263423.3639",
+      "oa": false,
+      "license": "",
+      "categories": [
+        "Instrumentation & Optical Design",
+        "Neuroscience"
+      ],
+      "glyph": "instrument",
+      "summary": "To address the lack of structural context in single-channel ultraviolet （UV） images and the distance-dependent registration between two independent UV and visible cameras， this study develops a UV-visible dual-channel air-discharge imaging system and proposes a distance-dependent registration and quantitative characterization method. During calibration， the UV filter is removed to acquire chessboard textures using the broadband visible response of the UV camera. During discharge detection， a band-pass filter centered at approximately 340 nm is installed to extract the UV response. …",
+      "why": "",
+      "tier": "notable",
+      "pick": false,
+      "feature": false,
+      "fig": null,
+      "source": "openalex"
+    },
+    {
       "id": "10-3724-j-asems-2026-0011-593a61",
       "date": "2026-11-11",
       "title": "Efficient reactants&rsquo; regeneration-enhanced dynamic electrochemiluminescence imaging system via thin layer flow cell for bioanalysis",
@@ -5331,5 +5638,5 @@
     }
   ],
   "removed": [],
-  "updated": "2026-12-25"
+  "updated": "2026-12-26"
 }
