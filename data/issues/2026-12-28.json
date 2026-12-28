@@ -1,0 +1,211 @@
+{
+  "id": "2026-12-28",
+  "number": 9,
+  "date": "2026-12-28",
+  "window": [
+    "2026-12-28",
+    "2026-12-28"
+  ],
+  "articles": [
+    {
+      "id": "10-22214-ijraset-2026-86249-766423",
+      "date": "2026-12-31",
+      "title": "Linnik Interferometer and Its Applications in Advanced Optical Microscopy and Precision Metrology",
+      "authors": "Muhammad Arif Bin Jalil, Abubakar Sahabi",
+      "institutions": [],
+      "journal": "International Journal for Research in Applied Science and Engineering Technology",
+      "doi": "10.22214/ijraset.2026.86249",
+      "url": "https://doi.org/10.22214/ijraset.2026.86249",
+      "oa": false,
+      "license": "",
+      "categories": [
+        "Instrumentation & Optical Design"
+      ],
+      "glyph": "instrument",
+      "summary": "The Linnik interferometer is an important optical configuration used in precision interferometry, surface characterisation and high-resolution microscopy. Based on the principle of amplitude division, the instrument separates incident light into two optical paths through a beam-splitting element. One path illuminates the specimen, while the other provides a reference wave through a reference mirror. The returning optical fields are recombined to produce an interference pattern that contains information about the optical path difference between the two arms. A distinctive feature of the Linnik arrangement is the use of separate objective lenses in the measurement and reference paths. …",
+      "why": "",
+      "pick": false,
+      "feature": false,
+      "fig": null,
+      "source": "crossref"
+    },
+    {
+      "id": "10-1117-1-ap-9-1-010503-676a0d",
+      "date": "2026-12-27",
+      "title": "Chem-SIM resolves vibrational contrast in cellular compartments",
+      "authors": "Xu Liu, Qing Yang",
+      "institutions": [
+        "Zhejiang University"
+      ],
+      "journal": "Advanced Photonics",
+      "doi": "10.1117/1.ap.9.1.010503",
+      "url": "https://doi.org/10.1117/1.ap.9.1.010503",
+      "oa": true,
+      "license": "CC BY 4.0",
+      "categories": [
+        "Coherent Raman & Vibrational",
+        "Confocal & Widefield Fluorescence",
+        "Cell Biology"
+      ],
+      "glyph": "raman",
+      "summary": "Fluorescence microscopy resolves cellular structures and their dynamics but provides limited information about the molecular composition of labeled compartments. Fluorescence-detected mid-infrared photothermal microscopy adds vibrational contrast although weak modulation and water absorption complicate chemical measurements at high spatial resolution. Ji-Xin Cheng’s group addresses these constraints with Chem-SIM, combining structured illumination with Poisson maximum-likelihood demodulation, spectral normalization and photothermal relaxation gating. The method recovers compartment-resolved spectra from cells in aqueous media and supports selected-band imaging of moving lipid droplets. …",
+      "why": "",
+      "pick": false,
+      "feature": false,
+      "fig": null,
+      "source": "crossref"
+    },
+    {
+      "id": "10-1016-j-actbio-2026-12-056-a8a8b2",
+      "date": "2026-12-26",
+      "title": "Integrative multimodal analysis of phosphorylation-associated remodeling in engineered collagen gels via SHG and mid-IR spectroscopic imaging",
+      "authors": "Zheng T, Winkel ND, Adi W, Robinson BP, Patankar MS, Yesilkoy F, Campagnola PJ",
+      "institutions": [
+        "University of Wisconsin–Madison"
+      ],
+      "journal": "Acta biomaterialia",
+      "doi": "10.1016/j.actbio.2026.12.056",
+      "url": "https://doi.org/10.1016/j.actbio.2026.12.056",
+      "oa": false,
+      "license": "",
+      "categories": [
+        "Harmonic Generation",
+        "Label-Free Phase & Holographic",
+        "Probes & Contrast Agents",
+        "Oncology & Pathology"
+      ],
+      "glyph": "shg",
+      "summary": "Post-translational modifications (PTMs) of collagen have been implicated in extracellular matrix remodeling associated with progression of cancer and other diseases yet their effects on collagen organization remain incompletely understood. Here we use a controlled engineered collagen model with a multimodal imaging approach to investigate structural and biochemical changes associated with incorporation of synthetic serine- and phosphorylated-serine (p-serine) host-guest peptides to investigate phosphorylation driven perturbations in collagen organization. …",
+      "why": "",
+      "tier": "notable",
+      "pick": false,
+      "feature": false,
+      "fig": null,
+      "source": "europepmc"
+    },
+    {
+      "id": "10-1364-opticaopen-35485525-0c1843",
+      "date": "2026-12-26",
+      "title": "CLEAR: Clustering and background elimination with attention and reliability for single-molecule localization microscopy",
+      "authors": "Osagie Okhuegbe, Sayed Oli, Sunil Kumar Gaire",
+      "institutions": [
+        "North Carolina Agricultural and Technical State University"
+      ],
+      "journal": "",
+      "doi": "10.1364/opticaopen.35485525",
+      "url": "https://doi.org/10.1364/opticaopen.35485525",
+      "oa": false,
+      "license": "",
+      "categories": [
+        "Super-Resolution & Nanoscopy",
+        "Quantitative Analysis & Modeling"
+      ],
+      "glyph": "superres",
+      "summary": "Single-molecule localization microscopy (SMLM) localization lists contain background localizations that inflate or create clusters and bias quantification. We present CLEAR (CLustering and background Elimination with Attention and Reliability), which removes background from two-dimensional localization lists and identifies clusters in the remaining localizations. Its core, BGAT, a Bayesian graph attention network, classifies every localization as signal or background on a k-nearest-neighbor graph and estimates a per-localization uncertainty with Monte Carlo dropout, without user-set distance parameters. …",
+      "why": "",
+      "pick": false,
+      "feature": false,
+      "fig": {
+        "src": "covers/journal.jpg",
+        "kind": "cover",
+        "credit": "Journal cover · "
+      },
+      "source": "openalex"
+    },
+    {
+      "id": "10-1021-acs-langmuir-6c05974-8aa8cb",
+      "date": "2026-12-26",
+      "title": "Engineering Excited-State Proton Transfer through Rational Molecular Design for Highly Selective Ratiometric Boric Acid Recognition",
+      "authors": "Animesh Pal, Prabhat Kumar Singh, Nilanjan Dey",
+      "institutions": [
+        "Birla Institute of Technology and Science - Hyderabad Campus",
+        "Bhabha Atomic Research Centre",
+        "Homi Bhabha National Institute"
+      ],
+      "journal": "Langmuir",
+      "doi": "10.1021/acs.langmuir.6c05974",
+      "url": "https://doi.org/10.1021/acs.langmuir.6c05974",
+      "oa": false,
+      "license": "",
+      "categories": [
+        "Probes & Contrast Agents",
+        "Cell Biology"
+      ],
+      "glyph": "probe",
+      "summary": "Herein, we report a systematic structure–activity investigation of five hydroxyl-containing receptors designed to elucidate how donor orientation, linker chemistry, molecular preorganization, and binding-site multiplicity regulate excited-state intramolecular proton transfer (ESIPT) and boric acid recognition. Among the receptor library, only the parent Schiff-base receptor possessing an optimally oriented phenolic hydroxyl–azomethine hydrogen-bonding motif exhibited a pronounced ratiometric fluorescence response toward boric acid. …",
+      "why": "",
+      "pick": false,
+      "feature": false,
+      "fig": null,
+      "source": "openalex"
+    },
+    {
+      "id": "10-1117-1-jbo-31-12-129802-fd6be1",
+      "date": "2026-12-26",
+      "title": "Effect of ambient temperature and intracellular pigmentation on photothermal damage rate kinetics (Erratum)",
+      "authors": "",
+      "institutions": [],
+      "journal": "Journal of Biomedical Optics",
+      "doi": "10.1117/1.jbo.31.12.129802",
+      "url": "https://doi.org/10.1117/1.jbo.31.12.129802",
+      "oa": true,
+      "license": "CC BY 4.0",
+      "categories": [
+        "Cell Biology"
+      ],
+      "glyph": "cell",
+      "summary": "The erratum notes a correction to Table 1.",
+      "why": "",
+      "pick": false,
+      "feature": false,
+      "fig": null,
+      "source": "crossref"
+    },
+    {
+      "id": "10-1016-j-nima-2026-172363-bae2d6",
+      "date": "2026-12-01",
+      "title": "Probing radiation damage in SiPMs with emission microscopy",
+      "authors": "A. Paladino, R. Preghenella, L. Rainero, B.R. Achari, N. Agrawal, P. Antonioli, C. Baldanza, D. Falchieri, M. Garbini, S. Geminiani, T. Marinelli, R. Ricci, L. Rignanese, E. Rovati, N. Rubini, G. Torromeo",
+      "institutions": [],
+      "journal": "Nuclear Instruments and Methods in Physics Research Section A: Accelerators, Spectrometers, Detectors and Associated Equipment",
+      "doi": "10.1016/j.nima.2026.172363",
+      "url": "https://doi.org/10.1016/j.nima.2026.172363",
+      "oa": false,
+      "license": "",
+      "categories": [
+        "Other Imaging"
+      ],
+      "glyph": "cell",
+      "summary": "",
+      "why": "",
+      "pick": false,
+      "feature": false,
+      "fig": null,
+      "source": "crossref"
+    },
+    {
+      "id": "10-1016-j-snb-2026-141492-deeed1",
+      "date": "2026-12-01",
+      "title": "A Resonance-Tuned Fiber-Optic Photoacoustic Methane Sensor Based on a T-Shaped Interdigital Cantilever",
+      "authors": "Jiashuo Zhang, Chaofan Li, Xupu Chen, Lu Cai, Qiaoyun Wang, Yong Zhao",
+      "institutions": [],
+      "journal": "Sensors and Actuators B: Chemical",
+      "doi": "10.1016/j.snb.2026.141492",
+      "url": "https://doi.org/10.1016/j.snb.2026.141492",
+      "oa": false,
+      "license": "",
+      "categories": [
+        "Photoacoustic & Optoacoustic"
+      ],
+      "glyph": "pa",
+      "summary": "",
+      "why": "",
+      "pick": false,
+      "feature": false,
+      "fig": null,
+      "source": "crossref"
+    }
+  ],
+  "removed": [],
+  "updated": "2026-12-28"
+}
