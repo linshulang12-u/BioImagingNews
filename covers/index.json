@@ -598,5 +598,25 @@
     "src": "covers/thailand-electrical-engineering-journal-teej.jpg",
     "kind": "cover",
     "credit": "Journal cover · Thailand Electrical Engineering Journal (TEEJ)"
+  },
+  "nanoscale advances": {
+    "src": "covers/nanoscale-advances.jpg",
+    "kind": "cover",
+    "credit": "Journal cover · Nanoscale Advances"
+  },
+  "photonic sensors": {
+    "src": "covers/photonic-sensors.jpg",
+    "kind": "cover",
+    "credit": "Journal cover · Photonic Sensors"
+  },
+  "vessel plus": {
+    "src": "covers/vessel-plus.jpg",
+    "kind": "cover",
+    "credit": "Journal cover · Vessel Plus"
+  },
+  "tạp chí khoa học công nghệ hàng hải": {
+    "src": "covers/t-p-ch-khoa-h-c-c-ng-ngh-h-ng-h-i.jpg",
+    "kind": "cover",
+    "credit": "Journal cover · Tạp chí Khoa học Công nghệ Hàng hải"
   }
 }
