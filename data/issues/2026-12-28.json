@@ -4,7 +4,7 @@
   "date": "2026-12-28",
   "window": [
     "2026-12-28",
-    "2027-01-01"
+    "2027-01-02"
   ],
   "articles": [
     {
@@ -571,6 +571,190 @@
       "source": "openalex"
     },
     {
+      "id": "10-1177-03635465261504953-749256",
+      "date": "2027-01-01",
+      "title": "High-Frequency Ultrasound-Guided Confocal Laser Endomicroscopy Enables In Vivo Optical Biopsy of Osteoarthritic Articular Cartilage",
+      "authors": "Niu H, Du C, He Q, Cui X, Lee JM, Xie X, Tang R, Wang H, Luo Y, Xu Y, Cui L",
+      "institutions": [
+        "Institute of Medical Technology",
+        "Peking University Third Hospital",
+        "Engineering Research Center of Sports Trauma Treatment Technology and Devices"
+      ],
+      "journal": "The American journal of sports medicine",
+      "doi": "10.1177/03635465261504953",
+      "url": "https://doi.org/10.1177/03635465261504953",
+      "oa": false,
+      "license": "",
+      "categories": [
+        "Confocal & Widefield Fluorescence",
+        "Endoscopy & Fiber Imaging",
+        "Oncology & Pathology"
+      ],
+      "glyph": "endo",
+      "summary": "Background Current imaging modalities cannot visualize cartilage microstructure at the cellular level in vivo in knee osteoarthritis (KOA). Purpose To establish and validate a high-frequency ultrasound (HFUS)-guided confocal laser endomicroscopy (CLE) platform for real-time in vivo optical biopsy of osteoarthritic cartilage and the quantitative assessment of cartilage microstructural changes. Study design Controlled laboratory study. Methods This study included 27 male rabbits. KOA was induced by transection of the medial collateral ligament and partial medial meniscectomy. …",
+      "why": "",
+      "pick": false,
+      "feature": false,
+      "fig": null,
+      "source": "europepmc"
+    },
+    {
+      "id": "10-1126-sciadv-aei5806-47a8f2",
+      "date": "2027-01-01",
+      "title": "Monitoring sphingomyelin biosynthesis at nanoscale resolution by expansion microscopy",
+      "authors": "Wagner F, Mohanty A, Schumacher F, Fink J, Kersting L, Kleuser B, Seibel J, Kozjak-Pavlovic V, Rudel T, Rühling M",
+      "institutions": [
+        "Julius-Maximilians-University Würzburg",
+        "Institute of Pharmacy",
+        "Institute of Organic Chemistry"
+      ],
+      "journal": "Science advances",
+      "doi": "10.1126/sciadv.aei5806",
+      "url": "https://doi.org/10.1126/sciadv.aei5806",
+      "oa": false,
+      "license": "",
+      "categories": [
+        "Super-Resolution & Nanoscopy",
+        "Oncology & Pathology"
+      ],
+      "glyph": "superres",
+      "summary": "Sphingomyelin, the most abundant mammalian sphingolipid, is synthesized by two isoenzymes, sphingomyelin synthase 1 and 2. Abnormal sphingomyelin synthesis is associated with infections and diseases such as diabetes and cancer. Measuring cellular sphingomyelin synthesis fosters our understanding of how these enzymes are involved in pathological processes. We have developed a fluorometric assay that enables microscopic detection of cellular sphingomyelin synthase activity. …",
+      "why": "",
+      "pick": false,
+      "feature": false,
+      "fig": null,
+      "source": "europepmc"
+    },
+    {
+      "id": "10-2118-0127-0011-jpt-f8f719",
+      "date": "2027-01-01",
+      "title": "Fluid Modeling of Nanoparticles Aids Carbonate Reservoir Development",
+      "authors": "Chris Carpenter",
+      "institutions": [],
+      "journal": "Journal of Petroleum Technology",
+      "doi": "10.2118/0127-0011-jpt",
+      "url": "https://doi.org/10.2118/0127-0011-jpt",
+      "oa": false,
+      "license": "",
+      "categories": [
+        "Probes & Contrast Agents"
+      ],
+      "glyph": "probe",
+      "summary": "_ This article, written by JPT Technology Editor Chris Carpenter, contains highlights of paper SPE 229937, “Advanced Fluid Modeling of Nanoparticles in Heterogeneous Rocks: Paving the Path for Sustainable Carbonate Reservoir Development,” by Luky Hendraningrat, SPE, Petronas; Wiwiek Jumiati, Bandung Institute of Technology; and Seyed Mousavimirkalaei, Computer Modelling Group, et al. The paper has not been peer-reviewed. _ The use of nanoparticles (NPs) in improved and enhanced oil recovery (IOR/EOR) has emerged as a promising approach to address challenges posed by carbonate reservoirs. …",
+      "why": "",
+      "pick": false,
+      "feature": false,
+      "fig": null,
+      "source": "openalex"
+    },
+    {
+      "id": "10-1109-jsen-2026-3768031-ca6ee6",
+      "date": "2027-01-01",
+      "title": "Multimode Fiber Imaging and Associated Methods Against Bending-Induced Perturbations: A Review",
+      "authors": "Rong-hua Fan, Yong-jian Liu, Ru-gang Wang, Wei Ke, Xiang Zhong, Yue Zheng",
+      "institutions": [
+        "Yancheng Institute of Technology",
+        "Beihang University",
+        "National Institute of Metrology"
+      ],
+      "journal": "IEEE Sensors Journal",
+      "doi": "10.1109/jsen.2026.3768031",
+      "url": "https://doi.org/10.1109/jsen.2026.3768031",
+      "oa": false,
+      "license": "",
+      "categories": [
+        "Endoscopy & Fiber Imaging",
+        "Reviews"
+      ],
+      "glyph": "endo",
+      "summary": "",
+      "why": "",
+      "pick": false,
+      "feature": false,
+      "fig": null,
+      "source": "crossref"
+    },
+    {
+      "id": "10-1109-tns-2026-3770057-e01229",
+      "date": "2027-01-01",
+      "title": "Development and Performance Evaluation of an Imaging Module for a High-Sensitivity, Portable Hybrid Gamma-Ray Imager",
+      "authors": "G. Lee, T. Eom, J. Cho, S. Jang, H. S. Lee, J. Lee, C. H. Kim",
+      "institutions": [
+        "Hanyang University",
+        "Yonsei University"
+      ],
+      "journal": "IEEE Transactions on Nuclear Science",
+      "doi": "10.1109/tns.2026.3770057",
+      "url": "https://doi.org/10.1109/tns.2026.3770057",
+      "oa": false,
+      "license": "",
+      "categories": [
+        "Miniaturized & Wearable"
+      ],
+      "glyph": "mini",
+      "summary": "",
+      "why": "",
+      "pick": false,
+      "feature": false,
+      "fig": null,
+      "source": "crossref"
+    },
+    {
+      "id": "10-1021-acs-langmuir-6c06895-a7fe6c",
+      "date": "2027-01-01",
+      "title": "Silver–Titania Interfaces on Flexible Nanofibrous Membranes for Surface-Enhanced Raman Sensing and Photocatalytic Remediation",
+      "authors": "Fantai Kong, Yanru Li, Donglai Han, Ziwen Yang, Fangxin Deng, Jing Song, Cong Wang, Shuo Yang",
+      "institutions": [
+        "Changchun University of Science and Technology",
+        "Changchun University"
+      ],
+      "journal": "Langmuir",
+      "doi": "10.1021/acs.langmuir.6c06895",
+      "url": "https://doi.org/10.1021/acs.langmuir.6c06895",
+      "oa": false,
+      "license": "",
+      "categories": [
+        "Probes & Contrast Agents",
+        "Cell Biology"
+      ],
+      "glyph": "probe",
+      "summary": "Multifunctional SERS-active photocatalytic membranes enable integrated pollutant identification and removal, yet constructing flexible, recoverable substrates with efficient charge transport remains challenging. Herein, a PAN/TiO2/Ag ternary flexible nanofibrous membrane (PT/Ag) was fabricated through electrospinning, solvothermal TiO2 growth, and photoinduced Ag deposition. The optimized PT/Ag-0.1 membrane possesses a dense TiO2 coating and uniformly dispersed Ag nanoparticles, forming a rough mesoporous architecture with a specific surface area of 87.5 m2·g–1. …",
+      "why": "",
+      "tier": "notable",
+      "pick": false,
+      "feature": false,
+      "fig": null,
+      "source": "crossref"
+    },
+    {
+      "id": "10-1002-smmd-70069-807402",
+      "date": "2027-01-01",
+      "title": "Organelle‐Aware Representation Learning Enables Label‐Free Detection of Mitochondrial Perturbation in Live Human Neurons",
+      "authors": "SeungJu Yoo, Eunjin Yang, Jeonghyun Kim, Maria S. H. Kim, Hoewon Park, Daesoo Kim, Ki‐Jun Yoon, Minee L. Choi",
+      "institutions": [
+        "Graduate Institute of Biomedical Sciences Chang Gung University Taoyuan Taiwan",
+        "KAIST‐Formosa Bio R&amp"
+      ],
+      "journal": "Smart Medicine",
+      "doi": "10.1002/smmd.70069",
+      "url": "https://doi.org/10.1002/smmd.70069",
+      "oa": true,
+      "license": "CC BY 4.0",
+      "categories": [
+        "Label-Free Phase & Holographic",
+        "AI, Denoising & Restoration",
+        "Neuroscience"
+      ],
+      "glyph": "qpi",
+      "summary": "Label‐free imaging enables non‐invasive monitoring of living cells; however, extracting biologically meaningful structure from optical data remains challenging in the absence of explicit semantic cues. Optical diffraction tomography (ODT) provides quantitative three‐dimensional refractive‐index maps of live cells without exogenous labels, yet naïve deep learning applied to these volumes risks capturing biologically non‐informative features. Here, we introduce an organelle‐aware representation learning framework using correlative fluorescent imaging as training‐time supervision, yielding an embedding structured around biologically defined organelles. …",
+      "why": "",
+      "tier": "notable",
+      "pick": false,
+      "feature": false,
+      "fig": null,
+      "source": "crossref"
+    },
+    {
       "id": "10-22214-ijraset-2026-86249-766423",
       "date": "2026-12-31",
       "title": "Linnik Interferometer and Its Applications in Advanced Optical Microscopy and Precision Metrology",
@@ -1078,6 +1262,63 @@
       "feature": false,
       "fig": null,
       "source": "arxiv"
+    },
+    {
+      "id": "10-64898-2026-12-30-777507-fbe0a7",
+      "date": "2026-12-31",
+      "title": "Comparative imaging of dense fluorescence signals in polytene chromosomes using SIM and SMLM",
+      "authors": "Klaus Weißhart, Yauheni Novikau, Tatyana D. Kolesnikova, Veit Schubert",
+      "institutions": [
+        "Institute of Molecular and Cell Biology",
+        "Leibniz-Institut für Pflanzengenetik und Kulturpflanzenforschung (IPK)"
+      ],
+      "journal": "bioRxiv (Cold Spring Harbor Laboratory)",
+      "doi": "10.64898/2026.12.30.777507",
+      "url": "https://doi.org/10.64898/2026.12.30.777507",
+      "oa": false,
+      "license": "",
+      "categories": [
+        "Super-Resolution & Nanoscopy",
+        "Confocal & Widefield Fluorescence",
+        "Developmental Biology & Organoids"
+      ],
+      "glyph": "superres",
+      "summary": "Super-resolution fluorescence microscopy offers complementary ways to visualize densely distributed signals, but apparent feature separation, number and spatial arrangement depend on acquisition, reconstruction and analysis. We compared stripe-pattern spatial structured illumination microscopy (3D-SIM) acquisition, lattice 3D-SIM acquisition, linear 3D-SIM reconstructions of both acquisition types, iterative Lattice 3D-SIM2 reconstruction of the same lattice-acquired raw data, and three-dimensional single-molecule localization microscopy (3D-SMLM), using fluorescently labeled Drosophila polytene chromosomes as a complex test specimen. …",
+      "why": "",
+      "pick": false,
+      "feature": false,
+      "fig": null,
+      "source": "openalex"
+    },
+    {
+      "id": "10-64898-2026-12-23-26371323-d5cf8f",
+      "date": "2026-12-31",
+      "title": "CARS Cart Deployed with AI4Glioma Provides Point-of-Care Glioma Pathology",
+      "authors": "Wei Ju, Na Li, Shuai Wang, Yunshan Zhong, Zeya Yan, Lixing Yao, Shangyu Li, Zhiliang Huang, Yue Huang, Yiran Li, Jialin Wei, Shangbin Chen, Jiamin Chen, Mengda Liang, Shuai Yan, Lei Sun, Yinyan Wang, Xianwen Ren, Ping Wang, Xiangliang Yang et al.",
+      "institutions": [
+        "Changping Laboratory",
+        "Capital Medical University",
+        "Beijing Tian Tan Hospital"
+      ],
+      "journal": "medRxiv",
+      "doi": "10.64898/2026.12.23.26371323",
+      "url": "https://doi.org/10.64898/2026.12.23.26371323",
+      "oa": false,
+      "license": "",
+      "categories": [
+        "Coherent Raman & Vibrational",
+        "Label-Free Phase & Holographic",
+        "AI, Denoising & Restoration",
+        "Neuroscience",
+        "Protocols & Resources"
+      ],
+      "glyph": "raman",
+      "summary": "In brain tumour surgeries, rapid intraoperative frozen-section haematoxylin and eosin (H&E) staining is a routine and indispensable standard for achieving safe resection of gliomas. Unfortunately, a second or repeated H&E pathology for maximal glioma resection is rarely performed by operating surgeons due to the time constraints and imperfection of frozen-section diagnosis, resulting in potential for residual tumours and early recurrence. …",
+      "why": "",
+      "pick": false,
+      "feature": false,
+      "fig": null,
+      "source": "openalex"
     },
     {
       "id": "10-64898-2026-12-19-775468-32fad4",
@@ -4802,5 +5043,5 @@
     }
   ],
   "removed": [],
-  "updated": "2027-01-01"
+  "updated": "2027-01-02"
 }
